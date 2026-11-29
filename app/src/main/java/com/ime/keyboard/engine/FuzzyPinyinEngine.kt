@@ -36,11 +36,23 @@ class FuzzyPinyinEngine(
         val fuzzyRules = prefs.getEnabledFuzzyRules()
         val fullRawLen = rawInput.length
 
+        val isSingleSyllable = syllables.size == 1
+        val effectiveLimit = if (isSingleSyllable) maxOf(limit, 80) else limit
         val expandedCompacts = expandCompactQueries(syllables, fuzzyRules, maxVariants = 24)
-        val exactMatches = db.queryPinyinExact(expandedCompacts, includePersonal = includePersonal, limit = 35)
+        val exactMatches = db.queryPinyinExact(
+            expandedCompacts,
+            includePersonal = includePersonal,
+            limit = if (isSingleSyllable) 180 else 35
+        )
 
-        val prefixMatches = if (exactMatches.size < limit) {
-            db.queryPinyinPrefix(expandedCompacts.take(8), includePersonal = includePersonal, limit = 25)
+        val needsPrefix = exactMatches.size < effectiveLimit ||
+            (isSingleSyllable && syllables.first() !in PinyinSyllableTable.VALID_SYLLABLES)
+        val prefixMatches = if (needsPrefix) {
+            db.queryPinyinPrefix(
+                expandedCompacts.take(8),
+                includePersonal = includePersonal,
+                limit = if (isSingleSyllable) 140 else 25
+            )
         } else {
             emptyList()
         }
@@ -63,7 +75,7 @@ class FuzzyPinyinEngine(
                 val subMatches = db.queryPinyinExact(
                     subExpanded,
                     includePersonal = includePersonal,
-                    limit = if (k == 1) 12 else 6
+                    limit = if (k == 1) 40 else 6
                 )
                 for (entry in subMatches) {
                     partialCandidates.add(entry to rawConsumed)
@@ -90,7 +102,8 @@ class FuzzyPinyinEngine(
             }
             val bigramBonus = (bigramBoosts[entry.word] ?: 0.0) * 180.0
             val lengthMatchBonus = if (entry.pinyinCompact.length == clean.length) 200.0 else 0.0
-            val totalScore = tierBonus + exactBonus + userBonus + bigramBonus + lengthMatchBonus + entry.freq
+            val singleCharBonus = if (syllables.size == 1 && entry.word.length == 1) 900.0 else 0.0
+            val totalScore = tierBonus + exactBonus + userBonus + bigramBonus + lengthMatchBonus + singleCharBonus + entry.freq
 
             val existing = scoredMap[entry.word]
             if (existing == null || totalScore > existing.score) {
@@ -111,7 +124,7 @@ class FuzzyPinyinEngine(
 
         return scoredMap.values
             .sortedByDescending { it.score }
-            .take(limit)
+            .take(effectiveLimit)
     }
 
     fun expandSingleSyllable(syllable: String, rules: Set<String>): List<String> {

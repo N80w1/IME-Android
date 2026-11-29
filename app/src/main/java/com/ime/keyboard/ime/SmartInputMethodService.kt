@@ -32,7 +32,8 @@ import kotlinx.coroutines.withContext
  */
 class SmartInputMethodService : InputMethodService(),
     AntiMistouchKeyboardView.KeyListener,
-    CandidateBarView.CandidateListener {
+    CandidateBarView.CandidateListener,
+    EditPanelView.Listener {
 
     private lateinit var prefs: ImePreferences
     private lateinit var db: DictionaryDbHelper
@@ -41,6 +42,8 @@ class SmartInputMethodService : InputMethodService(),
 
     private var candidateBar: CandidateBarView? = null
     private var keyboardView: AntiMistouchKeyboardView? = null
+    private var editPanel: EditPanelView? = null
+    private var editMode: Boolean = false
 
     private val composingBuffer = StringBuilder()
     private var currentCandidates: List<CandidateItem> = emptyList()
@@ -83,13 +86,23 @@ class SmartInputMethodService : InputMethodService(),
         val kb = AntiMistouchKeyboardView(this).apply {
             listener = this@SmartInputMethodService
         }
+        val edit = EditPanelView(this).apply {
+            listener = this@SmartInputMethodService
+            visibility = View.GONE
+        }
         candidateBar = bar
         keyboardView = kb
+        editPanel = edit
+        editMode = false
         root.addView(bar, LinearLayout.LayoutParams(
             LinearLayout.LayoutParams.MATCH_PARENT,
             LinearLayout.LayoutParams.WRAP_CONTENT
         ))
         root.addView(kb, LinearLayout.LayoutParams(
+            LinearLayout.LayoutParams.MATCH_PARENT,
+            LinearLayout.LayoutParams.WRAP_CONTENT
+        ))
+        root.addView(edit, LinearLayout.LayoutParams(
             LinearLayout.LayoutParams.MATCH_PARENT,
             LinearLayout.LayoutParams.WRAP_CONTENT
         ))
@@ -108,9 +121,10 @@ class SmartInputMethodService : InputMethodService(),
 
         evaluateEditorPrivacyAndType(info)
 
-        candidateBar?.hideEditPanel()
+        exitEditMode()
         candidateBar?.refreshTheme()
         keyboardView?.refreshThemeAndLayout()
+        editPanel?.refreshTheme()
         // Never magnify/show key preview popups on password fields
         keyboardView?.setForceDisableKeyPreview(isPasswordField)
         candidateBar?.setComposingText("")
@@ -401,35 +415,50 @@ class SmartInputMethodService : InputMethodService(),
         startActivity(intent)
     }
 
-    override fun onQuickToggleTheme() {
-        val nextMode = if (prefs.isDarkKeyboardActive()) {
-            ImePreferences.THEME_LIGHT
+    override fun onToggleEditMode() {
+        if (editMode) {
+            exitEditMode()
         } else {
-            ImePreferences.THEME_DARK
+            enterEditMode()
         }
-        prefs.themeMode = nextMode
-        candidateBar?.hideEditPanel()
-        candidateBar?.refreshTheme()
-        keyboardView?.refreshThemeAndLayout()
+    }
+
+    override fun onCloseEditMode() {
+        exitEditMode()
+    }
+
+    private fun enterEditMode() {
+        prepareForEditAction()
+        editMode = true
+        keyboardView?.visibility = View.GONE
+        editPanel?.visibility = View.VISIBLE
+        editPanel?.resetClipboardPreview()
+        editPanel?.refreshTheme()
+    }
+
+    private fun exitEditMode() {
+        editMode = false
+        editPanel?.visibility = View.GONE
+        keyboardView?.visibility = View.VISIBLE
     }
 
     override fun onDismissKeyboard() {
         requestHideSelf(0)
     }
 
-    override fun onEditAction(action: CandidateBarView.EditAction) {
+    override fun onEditAction(action: EditPanelView.EditAction) {
         val ic = currentInputConnection ?: return
         prepareForEditAction()
         when (action) {
-            CandidateBarView.EditAction.LEFT -> sendCursorKey(KeyEvent.KEYCODE_DPAD_LEFT)
-            CandidateBarView.EditAction.RIGHT -> sendCursorKey(KeyEvent.KEYCODE_DPAD_RIGHT)
-            CandidateBarView.EditAction.UP -> sendCursorKey(KeyEvent.KEYCODE_DPAD_UP)
-            CandidateBarView.EditAction.DOWN -> sendCursorKey(KeyEvent.KEYCODE_DPAD_DOWN)
-            CandidateBarView.EditAction.TOP -> moveCursorToDocumentEdge(toStart = true)
-            CandidateBarView.EditAction.BOTTOM -> moveCursorToDocumentEdge(toStart = false)
-            CandidateBarView.EditAction.SELECT_ALL -> ic.performContextMenuAction(android.R.id.selectAll)
-            CandidateBarView.EditAction.COPY -> ic.performContextMenuAction(android.R.id.copy)
-            CandidateBarView.EditAction.PASTE -> {
+            EditPanelView.EditAction.LEFT -> sendCursorKey(KeyEvent.KEYCODE_DPAD_LEFT)
+            EditPanelView.EditAction.RIGHT -> sendCursorKey(KeyEvent.KEYCODE_DPAD_RIGHT)
+            EditPanelView.EditAction.UP -> sendCursorKey(KeyEvent.KEYCODE_DPAD_UP)
+            EditPanelView.EditAction.DOWN -> sendCursorKey(KeyEvent.KEYCODE_DPAD_DOWN)
+            EditPanelView.EditAction.TOP -> moveCursorToDocumentEdge(toStart = true)
+            EditPanelView.EditAction.BOTTOM -> moveCursorToDocumentEdge(toStart = false)
+            EditPanelView.EditAction.SELECT_ALL -> ic.performContextMenuAction(android.R.id.selectAll)
+            EditPanelView.EditAction.COPY -> ic.performContextMenuAction(android.R.id.copy)
+            EditPanelView.EditAction.PASTE -> {
                 if (!isPasswordField) {
                     ic.performContextMenuAction(android.R.id.paste)
                 }
@@ -441,7 +470,7 @@ class SmartInputMethodService : InputMethodService(),
 
     override fun onClipboardRequested() {
         if (isPasswordField) {
-            candidateBar?.setClipboardPreview("", enabled = false)
+            editPanel?.setClipboardPreview("", enabled = false)
             return
         }
         val clipboard = getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager
@@ -451,7 +480,7 @@ class SmartInputMethodService : InputMethodService(),
             ?.coerceToText(this)
             ?.toString()
             .orEmpty()
-        candidateBar?.setClipboardPreview(text, enabled = true)
+        editPanel?.setClipboardPreview(text, enabled = true)
     }
 
     override fun onClipboardInsert(text: String) {
