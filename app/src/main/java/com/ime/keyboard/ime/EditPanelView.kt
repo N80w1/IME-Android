@@ -5,7 +5,10 @@ import android.graphics.Color
 import android.graphics.drawable.GradientDrawable
 import android.util.AttributeSet
 import android.util.TypedValue
+import android.os.Handler
+import android.os.Looper
 import android.view.Gravity
+import android.view.MotionEvent
 import android.view.View
 import android.widget.LinearLayout
 import android.widget.TextView
@@ -174,7 +177,34 @@ class EditPanelView @JvmOverloads constructor(
             val lp = LayoutParams(0, LayoutParams.MATCH_PARENT, 1f)
             lp.setMargins(dp(4), dp(4), dp(4), dp(4))
             layoutParams = lp
-            setOnClickListener { onClick() }
+            if (large) {
+                // Direction keys repeat while held, like a real cursor pad.
+                val handler = Handler(Looper.getMainLooper())
+                var repeatRunnable: Runnable? = null
+                setOnTouchListener { _, event ->
+                    when (event.actionMasked) {
+                        MotionEvent.ACTION_DOWN -> {
+                            onClick()
+                            repeatRunnable = object : Runnable {
+                                override fun run() {
+                                    onClick()
+                                    handler.postDelayed(this, 110L)
+                                }
+                            }
+                            handler.postDelayed(repeatRunnable!!, 380L)
+                            true
+                        }
+                        MotionEvent.ACTION_UP, MotionEvent.ACTION_CANCEL -> {
+                            repeatRunnable?.let { handler.removeCallbacks(it) }
+                            repeatRunnable = null
+                            true
+                        }
+                        else -> true
+                    }
+                }
+            } else {
+                setOnClickListener { onClick() }
+            }
             buttons.add(this)
         }
     }

@@ -37,12 +37,12 @@ class FuzzyPinyinEngine(
         val fullRawLen = rawInput.length
 
         val isSingleSyllable = syllables.size == 1
-        val effectiveLimit = if (isSingleSyllable) maxOf(limit, 80) else limit
+        val effectiveLimit = if (isSingleSyllable) maxOf(limit, 300) else limit
         val expandedCompacts = expandCompactQueries(syllables, fuzzyRules, maxVariants = 24)
         val exactMatches = db.queryPinyinExact(
             expandedCompacts,
             includePersonal = includePersonal,
-            limit = if (isSingleSyllable) 180 else 35
+            limit = if (isSingleSyllable) 700 else 60
         )
 
         val needsPrefix = exactMatches.size < effectiveLimit ||
@@ -51,7 +51,7 @@ class FuzzyPinyinEngine(
             db.queryPinyinPrefix(
                 expandedCompacts.take(8),
                 includePersonal = includePersonal,
-                limit = if (isSingleSyllable) 140 else 25
+                limit = if (isSingleSyllable) 200 else 40
             )
         } else {
             emptyList()
@@ -102,7 +102,7 @@ class FuzzyPinyinEngine(
             }
             val bigramBonus = (bigramBoosts[entry.word] ?: 0.0) * 180.0
             val lengthMatchBonus = if (entry.pinyinCompact.length == clean.length) 200.0 else 0.0
-            val singleCharBonus = if (syllables.size == 1 && entry.word.length == 1) 900.0 else 0.0
+            val singleCharBonus = if (syllables.size == 1 && entry.word.length == 1) 5000.0 else 0.0
             val totalScore = tierBonus + exactBonus + userBonus + bigramBonus + lengthMatchBonus + singleCharBonus + entry.freq
 
             val existing = scoredMap[entry.word]
@@ -117,10 +117,11 @@ class FuzzyPinyinEngine(
             }
         }
 
-        exactMatches.forEach { consider(it, 3000.0, fullRawLen) }
-        prefixMatches.forEach { consider(it, 1500.0, fullRawLen) }
-        initialMatches.forEach { consider(it, 1200.0, fullRawLen) }
-        partialCandidates.forEach { (entry, consumedLen) -> consider(entry, 500.0, consumedLen) }
+        // Exact full-syllable matches must always outrank prefix matches (e.g. dan vs dang).
+        exactMatches.forEach { consider(it, 100000.0, fullRawLen) }
+        prefixMatches.forEach { consider(it, 2000.0, fullRawLen) }
+        initialMatches.forEach { consider(it, 1000.0, fullRawLen) }
+        partialCandidates.forEach { (entry, consumedLen) -> consider(entry, 0.0, consumedLen) }
 
         return scoredMap.values
             .sortedByDescending { it.score }

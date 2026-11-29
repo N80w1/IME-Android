@@ -133,7 +133,8 @@ class CandidateBarView @JvmOverloads constructor(
             return
         }
 
-        toolbarContainer.visibility = if (composingView.visibility == View.VISIBLE) View.GONE else View.VISIBLE
+        // Keep edit/settings reachable while composing.
+        toolbarContainer.visibility = View.VISIBLE
 
         val primaryText = if (isDark) Color.parseColor("#FFFFFF") else Color.parseColor("#111111")
         val accentText = if (isDark) Color.parseColor("#0A84FF") else Color.parseColor("#007AFF")

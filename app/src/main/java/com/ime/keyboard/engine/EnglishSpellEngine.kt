@@ -12,7 +12,7 @@ class EnglishSpellEngine(
     private val prefs: ImePreferences
 ) {
 
-    fun suggest(rawInput: String, includePersonal: Boolean = true, limit: Int = 8): List<CandidateItem> {
+    fun suggest(rawInput: String, includePersonal: Boolean = true, limit: Int = 12): List<CandidateItem> {
         val clean = rawInput.trim()
         if (clean.isEmpty()) return emptyList()
         val lower = clean.lowercase(Locale.US)
@@ -30,7 +30,7 @@ class EnglishSpellEngine(
         val candidates = LinkedHashMap<String, CandidateItem>()
 
         if (prefs.englishSmartCompletion) {
-            val completions = db.queryEnglishPrefix(lower, includePersonal = includePersonal, limit = 12)
+            val completions = db.queryEnglishPrefix(lower, includePersonal = includePersonal, limit = 20)
             for ((word, freq) in completions) {
                 val formatted = applyCase(word)
                 val isExact = word.equals(lower, ignoreCase = true)
@@ -45,7 +45,7 @@ class EnglishSpellEngine(
 
         val hasExactMatch = candidates.containsKey(lower)
         if (prefs.englishAutoCorrect && lower.length >= 2 && !hasExactMatch) {
-            val pool = db.queryEnglishCandidatesForCorrection(lower, includePersonal = includePersonal, limit = 260)
+            val pool = db.queryEnglishCandidatesForCorrection(lower, includePersonal = includePersonal, limit = 900)
             val maxDist = if (lower.length <= 4) 1.5 else 2.2
             for ((word, freq) in pool) {
                 val wLower = word.lowercase(Locale.US)
