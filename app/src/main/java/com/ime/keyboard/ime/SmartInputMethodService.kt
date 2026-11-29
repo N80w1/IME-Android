@@ -33,7 +33,8 @@ import kotlinx.coroutines.withContext
 class SmartInputMethodService : InputMethodService(),
     AntiMistouchKeyboardView.KeyListener,
     CandidateBarView.CandidateListener,
-    EditPanelView.Listener {
+    EditPanelView.Listener,
+    CandidateGridView.Listener {
 
     private lateinit var prefs: ImePreferences
     private lateinit var db: DictionaryDbHelper
@@ -44,6 +45,8 @@ class SmartInputMethodService : InputMethodService(),
     private var keyboardView: AntiMistouchKeyboardView? = null
     private var editPanel: EditPanelView? = null
     private var editMode: Boolean = false
+    private var candidateGrid: CandidateGridView? = null
+    private var gridExpanded: Boolean = false
 
     private val composingBuffer = StringBuilder()
     private var currentCandidates: List<CandidateItem> = emptyList()
@@ -90,10 +93,16 @@ class SmartInputMethodService : InputMethodService(),
             listener = this@SmartInputMethodService
             visibility = View.GONE
         }
+        val grid = CandidateGridView(this).apply {
+            listener = this@SmartInputMethodService
+            visibility = View.GONE
+        }
         candidateBar = bar
         keyboardView = kb
         editPanel = edit
+        candidateGrid = grid
         editMode = false
+        gridExpanded = false
         root.addView(bar, LinearLayout.LayoutParams(
             LinearLayout.LayoutParams.MATCH_PARENT,
             LinearLayout.LayoutParams.WRAP_CONTENT
@@ -103,6 +112,10 @@ class SmartInputMethodService : InputMethodService(),
             LinearLayout.LayoutParams.WRAP_CONTENT
         ))
         root.addView(edit, LinearLayout.LayoutParams(
+            LinearLayout.LayoutParams.MATCH_PARENT,
+            LinearLayout.LayoutParams.WRAP_CONTENT
+        ))
+        root.addView(grid, LinearLayout.LayoutParams(
             LinearLayout.LayoutParams.MATCH_PARENT,
             LinearLayout.LayoutParams.WRAP_CONTENT
         ))
@@ -125,6 +138,7 @@ class SmartInputMethodService : InputMethodService(),
         candidateBar?.refreshTheme()
         keyboardView?.refreshThemeAndLayout()
         editPanel?.refreshTheme()
+        candidateGrid?.refreshTheme()
         // Never magnify/show key preview popups on password fields
         keyboardView?.setForceDisableKeyPreview(isPasswordField)
         candidateBar?.setComposingText("")
@@ -427,8 +441,39 @@ class SmartInputMethodService : InputMethodService(),
         exitEditMode()
     }
 
+    override fun onToggleCandidateExpand() {
+        if (gridExpanded) {
+            closeCandidateGrid()
+        } else if (currentCandidates.isNotEmpty()) {
+            gridExpanded = true
+            editMode = false
+            editPanel?.visibility = View.GONE
+            keyboardView?.visibility = View.GONE
+            candidateGrid?.visibility = View.VISIBLE
+            candidateGrid?.setCandidates(currentCandidates)
+            candidateGrid?.refreshTheme()
+        }
+    }
+
+    override fun onGridCandidateSelected(item: CandidateItem) {
+        onCandidateSelected(item)
+    }
+
+    override fun onCloseCandidateGrid() {
+        closeCandidateGrid()
+    }
+
+    private fun closeCandidateGrid() {
+        gridExpanded = false
+        candidateGrid?.visibility = View.GONE
+        if (!editMode) {
+            keyboardView?.visibility = View.VISIBLE
+        }
+    }
+
     private fun enterEditMode() {
         prepareForEditAction()
+        closeCandidateGrid()
         editMode = true
         keyboardView?.visibility = View.GONE
         editPanel?.visibility = View.VISIBLE
@@ -463,6 +508,12 @@ class SmartInputMethodService : InputMethodService(),
                     ic.performContextMenuAction(android.R.id.paste)
                 }
             }
+            EditPanelView.EditAction.SEL_LEFT -> sendCursorKey(KeyEvent.KEYCODE_DPAD_LEFT, shift = true)
+            EditPanelView.EditAction.SEL_RIGHT -> sendCursorKey(KeyEvent.KEYCODE_DPAD_RIGHT, shift = true)
+            EditPanelView.EditAction.SEL_UP -> sendCursorKey(KeyEvent.KEYCODE_DPAD_UP, shift = true)
+            EditPanelView.EditAction.SEL_DOWN -> sendCursorKey(KeyEvent.KEYCODE_DPAD_DOWN, shift = true)
+            EditPanelView.EditAction.DELETE -> sendCursorKey(KeyEvent.KEYCODE_DEL)
+            EditPanelView.EditAction.ENTER -> sendCursorKey(KeyEvent.KEYCODE_ENTER)
         }
         resetChineseContext()
         updateAutoCapitalizeIfNeeded()
@@ -499,10 +550,16 @@ class SmartInputMethodService : InputMethodService(),
         clearCandidates()
     }
 
-    private fun sendCursorKey(keyCode: Int) {
+    private fun sendCursorKey(keyCode: Int, shift: Boolean = false) {
         val ic = currentInputConnection ?: return
-        ic.sendKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, keyCode))
-        ic.sendKeyEvent(KeyEvent(KeyEvent.ACTION_UP, keyCode))
+        if (shift) {
+            val meta = KeyEvent.META_SHIFT_ON or KeyEvent.META_SHIFT_LEFT_ON
+            ic.sendKeyEvent(KeyEvent(0L, 0L, KeyEvent.ACTION_DOWN, keyCode, 0, meta))
+            ic.sendKeyEvent(KeyEvent(0L, 0L, KeyEvent.ACTION_UP, keyCode, 0, meta))
+        } else {
+            ic.sendKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, keyCode))
+            ic.sendKeyEvent(KeyEvent(KeyEvent.ACTION_UP, keyCode))
+        }
     }
 
     private fun moveCursorToDocumentEdge(toStart: Boolean) {
@@ -569,6 +626,13 @@ class SmartInputMethodService : InputMethodService(),
                 candidatesForInput = snapshot
                 candidatesGeneration = gen
                 candidateBar?.setCandidates(results)
+                if (gridExpanded) {
+                    if (results.isEmpty()) {
+                        closeCandidateGrid()
+                    } else {
+                        candidateGrid?.setCandidates(results)
+                    }
+                }
             }
         }
     }
@@ -630,6 +694,7 @@ class SmartInputMethodService : InputMethodService(),
     }
 
     private fun clearCandidates() {
+        closeCandidateGrid()
         currentCandidates = emptyList()
         candidatesForInput = ""
         candidatesGeneration = -1L

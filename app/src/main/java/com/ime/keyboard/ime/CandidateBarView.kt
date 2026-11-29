@@ -27,6 +27,7 @@ class CandidateBarView @JvmOverloads constructor(
         fun onOpenSettings()
         fun onDismissKeyboard()
         fun onToggleEditMode()
+        fun onToggleCandidateExpand()
     }
 
     var listener: CandidateListener? = null
@@ -37,6 +38,7 @@ class CandidateBarView @JvmOverloads constructor(
     private val candidateContainer: LinearLayout
     private val toolbarContainer: LinearLayout
     private val editBtn: TextView
+    private val expandBtn: TextView
     private val settingsBtn: TextView
     private val hideBtn: TextView
 
@@ -75,10 +77,14 @@ class CandidateBarView @JvmOverloads constructor(
             gravity = Gravity.CENTER_VERTICAL
         }
         editBtn = makeToolbarChip("编辑") { listener?.onToggleEditMode() }
+        expandBtn = makeToolbarChip("⌄") { listener?.onToggleCandidateExpand() }.apply {
+            visibility = View.GONE
+        }
         settingsBtn = makeToolbarChip("设置") { listener?.onOpenSettings() }
         hideBtn = makeToolbarChip("收起") { listener?.onDismissKeyboard() }
 
         toolbarContainer.addView(editBtn)
+        toolbarContainer.addView(expandBtn)
         toolbarContainer.addView(settingsBtn)
         toolbarContainer.addView(hideBtn)
         bottomRow.addView(toolbarContainer)
@@ -108,7 +114,7 @@ class CandidateBarView @JvmOverloads constructor(
 
         val chipBg = if (isDark) Color.parseColor("#3A3A3C") else Color.parseColor("#FFFFFF")
         val chipText = if (isDark) Color.parseColor("#F5F5F7") else Color.parseColor("#1C1C1E")
-        listOf(editBtn, settingsBtn, hideBtn).forEach { btn ->
+        listOf(editBtn, expandBtn, settingsBtn, hideBtn).forEach { btn ->
             btn.background = roundedPill(chipBg, dp(8))
             btn.setTextColor(chipText)
         }
@@ -131,6 +137,7 @@ class CandidateBarView @JvmOverloads constructor(
             for (tv in pillPool) tv.visibility = View.GONE
             toolbarContainer.visibility = View.VISIBLE
             editBtn.visibility = View.VISIBLE
+            expandBtn.visibility = View.GONE
             settingsBtn.visibility = View.VISIBLE
             hideBtn.visibility = View.VISIBLE
             return
@@ -139,6 +146,7 @@ class CandidateBarView @JvmOverloads constructor(
         // With candidates on screen, collapse settings/hide so the candidate strip gets the width.
         toolbarContainer.visibility = View.VISIBLE
         editBtn.visibility = View.VISIBLE
+        expandBtn.visibility = View.VISIBLE
         settingsBtn.visibility = View.GONE
         hideBtn.visibility = View.GONE
 

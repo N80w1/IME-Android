@@ -37,7 +37,7 @@ class FuzzyPinyinEngine(
         val fullRawLen = rawInput.length
 
         val isSingleSyllable = syllables.size == 1
-        val effectiveLimit = if (isSingleSyllable) maxOf(limit, 300) else limit
+        val effectiveLimit = if (isSingleSyllable) maxOf(limit, 300) else maxOf(limit, 60)
         val expandedCompacts = expandCompactQueries(syllables, fuzzyRules, maxVariants = 24)
         val exactMatches = db.queryPinyinExact(
             expandedCompacts,
@@ -75,11 +75,12 @@ class FuzzyPinyinEngine(
                 val subMatches = db.queryPinyinExact(
                     subExpanded,
                     includePersonal = includePersonal,
-                    limit = if (k == 1) 40 else 6
+                    limit = when (k) { 1 -> 80; 2 -> 40; else -> 20 }
                 )
                 for (entry in subMatches) {
                     partialCandidates.add(entry to rawConsumed)
                 }
+                // Longer consumed prefixes rank above shorter ones via tier below.
             }
         }
 
@@ -102,7 +103,7 @@ class FuzzyPinyinEngine(
             }
             val bigramBonus = (bigramBoosts[entry.word] ?: 0.0) * 180.0
             val lengthMatchBonus = if (entry.pinyinCompact.length == clean.length) 200.0 else 0.0
-            val singleCharBonus = if (syllables.size == 1 && entry.word.length == 1) 5000.0 else 0.0
+            val singleCharBonus = if (entry.word.length == 1 && (syllables.size == 1 || entry.pinyinCompact == syllables.firstOrNull())) 5000.0 else 0.0
             val totalScore = tierBonus + exactBonus + userBonus + bigramBonus + lengthMatchBonus + singleCharBonus + entry.freq
 
             val existing = scoredMap[entry.word]
@@ -121,7 +122,10 @@ class FuzzyPinyinEngine(
         exactMatches.forEach { consider(it, 100000.0, fullRawLen) }
         prefixMatches.forEach { consider(it, 2000.0, fullRawLen) }
         initialMatches.forEach { consider(it, 1000.0, fullRawLen) }
-        partialCandidates.forEach { (entry, consumedLen) -> consider(entry, 0.0, consumedLen) }
+        partialCandidates.forEach { (entry, consumedLen) ->
+            val consumedSyls = PinyinSyllableTable.segment(entry.pinyin).size
+            consider(entry, 10000.0 * consumedSyls, consumedLen)
+        }
 
         return scoredMap.values
             .sortedByDescending { it.score }

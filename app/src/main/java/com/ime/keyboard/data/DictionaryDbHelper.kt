@@ -358,7 +358,7 @@ class DictionaryDbHelper private constructor(private val appContext: Context) :
         val sources = getEnabledSources(includePersonal)
         val compactPlaceholders = compacts.joinToString(",") { "?" }
         val sourcePlaceholders = sources.joinToString(",") { "?" }
-        val args = (compacts.toList() + sources + limit.toString()).toTypedArray()
+        val args = (compacts.toList() + sources + listOf(compacts.first()) + limit.toString()).toTypedArray()
 
         val sql = if (includePersonal) {
             """
@@ -367,6 +367,7 @@ class DictionaryDbHelper private constructor(private val appContext: Context) :
             WHERE pinyin_compact IN ($compactPlaceholders)
               AND source IN ($sourcePlaceholders)
             ORDER BY
+              CASE WHEN pinyin_compact = ? THEN 0 ELSE 1 END,
               CASE source WHEN 'user' THEN 0 WHEN 'imported' THEN 1 ELSE 2 END,
               freq DESC
             LIMIT ?
@@ -377,7 +378,9 @@ class DictionaryDbHelper private constructor(private val appContext: Context) :
             FROM user_words
             WHERE pinyin_compact IN ($compactPlaceholders)
               AND origin_source IN ($sourcePlaceholders)
-            ORDER BY origin_freq DESC
+            ORDER BY
+              CASE WHEN pinyin_compact = ? THEN 0 ELSE 1 END,
+              origin_freq DESC
             LIMIT ?
             """.trimIndent()
         }
@@ -442,6 +445,7 @@ class DictionaryDbHelper private constructor(private val appContext: Context) :
             WHERE initials IN ($initPlaceholders)
               AND source IN ($sourcePlaceholders)
             ORDER BY
+              CASE WHEN pinyin_compact = ? THEN 0 ELSE 1 END,
               CASE source WHEN 'user' THEN 0 WHEN 'imported' THEN 1 ELSE 2 END,
               freq DESC
             LIMIT ?
@@ -452,7 +456,9 @@ class DictionaryDbHelper private constructor(private val appContext: Context) :
             FROM user_words
             WHERE initials IN ($initPlaceholders)
               AND origin_source IN ($sourcePlaceholders)
-            ORDER BY origin_freq DESC
+            ORDER BY
+              CASE WHEN pinyin_compact = ? THEN 0 ELSE 1 END,
+              origin_freq DESC
             LIMIT ?
             """.trimIndent()
         }
@@ -1118,7 +1124,9 @@ class DictionaryDbHelper private constructor(private val appContext: Context) :
             WHERE LENGTH(word_lower) BETWEEN ? AND ?
               AND (SUBSTR(word_lower, 1, 1) = ? OR SUBSTR(word_lower, 1, 1) = ? OR word_lower LIKE ? ESCAPE '\')
               AND origin_source = 'base'
-            ORDER BY origin_freq DESC
+            ORDER BY
+              CASE WHEN pinyin_compact = ? THEN 0 ELSE 1 END,
+              origin_freq DESC
             LIMIT ?
             """.trimIndent()
         }
@@ -1188,7 +1196,7 @@ class DictionaryDbHelper private constructor(private val appContext: Context) :
         private const val DB_NAME = "ime_local_dict.db"
         private const val DB_VERSION = 4
         private const val META_BASE_DICT_VERSION = "base_dict_version"
-        private const val CURRENT_BASE_DICT_VERSION = 5
+        private const val CURRENT_BASE_DICT_VERSION = 6
 
         const val MAX_IMPORT_BYTES = 5 * 1024 * 1024
         const val MAX_IMPORT_ENTRIES = 50_000
