@@ -257,14 +257,14 @@ class EditPanelView @JvmOverloads constructor(
         }
     }
 
-    private fun arrowButton(label: String, gravity: Int, onClick: () -> Unit): TextView {
+    private fun arrowButton(label: String, layoutGravity: Int, onClick: () -> Unit): TextView {
         return TextView(context).apply {
             text = label
             contentDescription = label
             textSize = 26f
             gravity = Gravity.CENTER
             val size = dp(64)
-            layoutParams = FrameLayout.LayoutParams(size, size, gravity)
+            layoutParams = FrameLayout.LayoutParams(size, size, layoutGravity)
             val handler = Handler(Looper.getMainLooper())
             var repeatRunnable: Runnable? = null
             setOnTouchListener { _, event ->
