@@ -24,6 +24,7 @@
 来	lai	8550
 上	shang	8500
 什么	shen me	8500
+一个	yi ge	8500
 大	da	8450
 为	wei	8400
 怎么	zen me	8400
@@ -49,6 +50,7 @@
 今天	jin tian	7850
 可	ke	7800
 明天	ming tian	7800
+自己	zi ji	7752
 也	ye	7750
 昨天	zuo tian	7750
 你	ni	7700
@@ -59,6 +61,7 @@
 工作	gong zuo	7600
 能	neng	7550
 学习	xue xi	7550
+国家	guo jia	7530
 而	er	7500
 生活	sheng huo	7500
 子	zi	7450
@@ -77,517 +80,4587 @@
 英文	ying wen	7150
 之	zhi	7100
 词典	ci dian	7100
+这个	zhe ge	7099
 年	nian	7050
 词库	ci ku	7050
+主要	zhu yao	7007
 过	guo	7000
 设置	she zhi	7000
 发	fa	6950
 下载	xia zai	6950
 后	hou	6900
 导出	dao chu	6900
+进行	jin xing	6900
 作	zuo	6850
 导入	dao ru	6850
+地方	di fang	6847
 里	li	6800
 删除	shan chu	6800
 用	yong	6750
 修改	xiu gai	6750
+这样	zhe yang	6725
+全国	quan guo	6724
 道	dao	6700
 保存	bao cun	6700
+这些	zhe xie	6673
 行	xing	6650
 取消	qu xiao	6650
 所	suo	6600
 确定	que ding	6600
 然	ran	6550
 问题	wen ti	6550
+人民	ren min	6539
 家	jia	6500
 方法	fang fa	6500
 种	zhong	6450
 结果	jie guo	6450
+这种	zhe zhong	6429
 事	shi	6400
 开始	kai shi	6400
+起来	qi lai	6383
+地区	di qu	6375
 成	cheng	6350
 结束	jie shu	6350
 方	fang	6300
 完成	wan cheng	6300
+重要	zhong yao	6287
 多	duo	6250
 大家	da jia	6250
+美国	mei guo	6221
+成为	cheng wei	6215
 经	jing	6200
 朋友	peng you	6200
+通过	tong guo	6173
+企业	qi ye	6162
 么	me	6150
 同学	tong xue	6150
+其中	qi zhong	6131
+天安门	tian an men	6123
+不能	bu neng	6119
 去	qu	6100
 老师	lao shi	6100
+一些	yi xie	6096
+生产	sheng chan	6068
+代表	dai biao	6062
+决定	jue ding	6061
+湖北	hu bei	6055
 法	fa	6050
 公司	gong si	6050
 学	xue	6000
 项目	xiang mu	6000
+一种	yi zhong	5988
+出来	chu lai	5970
+学生	xue sheng	5957
+以及	yi ji	5957
+石首	shi shou	5956
 如	ru	5950
 软件	ruan jian	5950
+同时	tong shi	5928
+认为	ren wei	5926
+由于	you yu	5925
 都	dou	5900
 系统	xi tong	5900
+不同	bu tong	5881
+这里	zhe li	5879
+学院	xue yuan	5873
+两个	liang ge	5856
 同	tong	5850
 安卓	an zhuo	5850
+作为	zuo wei	5834
+会议	hui yi	5822
 现	xian	5800
 苹果	ping guo	5800
+部分	bu fen	5778
+活动	huo dong	5772
 当	dang	5750
 天气	tian qi	5750
+方面	fang mian	5738
+市场	shi chang	5736
+组织	zu zhi	5736
+工业	gong ye	5727
+建设	jian she	5702
 没	mei	5700
 北京	bei jing	5700
+形成	xing cheng	5669
+其他	qi ta	5662
+出现	chu xian	5654
+许多	xu duo	5652
 动	dong	5650
 上海	shang hai	5650
+日本	ri ben	5633
+之间	zhi jian	5633
+具有	ju you	5628
+城市	cheng shi	5618
+以上	yi shang	5611
+政治	zheng zhi	5604
+人们	ren men	5602
+委员会	wei yuan hui	5602
 面	mian	5600
 深圳	shen zhen	5600
+记者	ji zhe	5589
+国际	guo ji	5586
+规定	gui ding	5584
+机关	ji guan	5580
+武汉	wu han	5566
+根据	gen ju	5560
+法律	fa lv	5560
 起	qi	5550
 广州	guang zhou	5550
+发生	fa sheng	5549
+包括	bao kuo	5549
+使用	shi yong	5548
+中心	zhong xin	5543
+要求	yao qiu	5541
+政府	zheng fu	5507
 看	kan	5500
 杭州	hang zhou	5500
+因此	yin ci	5496
+人口	ren kou	5492
+建立	jian li	5483
+参加	can jia	5462
+武汉市	wu han shi	5459
 定	ding	5450
 成都	cheng du	5450
+面积	mian ji	5435
+各种	ge zhong	5415
+提出	ti chu	5412
+我国	wo guo	5410
+皇帝	huang di	5405
 天	tian	5400
 开心	kai xin	5400
+必须	bi xu	5392
+行政	xing zheng	5390
+编辑	bian ji	5378
+职业	zhi ye	5369
 分	fen	5350
 快乐	kuai le	5350
+说道	shuo dao	5337
+世纪	shi ji	5332
+为了	wei le	5330
+之一	zhi yi	5328
+之后	zhi hou	5314
+主席	zhu xi	5313
 还	hai	5300
 健康	jian kang	5300
+有关	you guan	5290
+组成	zu cheng	5290
+民族	min zu	5286
+基本	ji ben	5282
+增长	zeng zhang	5281
+自然	zi ran	5265
 进	jin	5250
 平安	ping an	5250
+大学	da xue	5245
+如何	ru he	5232
+政体	zheng ti	5232
+各级	ge ji	5230
+人员	ren yuan	5227
+不会	bu hui	5202
+产生	chan sheng	5201
 好	hao	5200
 回家	hui jia	5200
+时期	shi qi	5194
+最后	zui hou	5189
+一次	yi ci	5180
+表示	biao shi	5179
+机构	ji gou	5176
+当时	dang shi	5175
+改革	gai ge	5160
+长江	chang jiang	5152
+那么	na me	5151
 小	xiao	5150
 吃饭	chi fan	5150
+这么	zhe me	5148
+东西	dong xi	5147
+能力	neng li	5147
+湖北省	hu bei sheng	5147
+革命	ge ming	5146
+基础	ji chu	5115
+还有	hai you	5113
+得到	de dao	5111
+进入	jin ru	5108
 部	bu	5100
 睡觉	shui jiao	5100
+对于	dui yu	5074
+举行	ju xing	5059
+群众	qun zhong	5055
 其	qi	5050
 上班	shang ban	5050
+第一	di yi	5043
+单位	dan wei	5025
+如此	ru ci	5024
+孩子	hai zi	5019
+所有	suo you	5018
+资源	zi yuan	5017
+过去	guo qu	5017
 些	xie	5000
 下班	xia ban	5000
+学校	xue xiao	4976
+提高	ti gao	4962
+工程	gong cheng	4961
+提供	ti gong	4954
+方式	fang shi	4954
 主	zhu	4950
 开会	kai hui	4950
+百科	bai ke	4947
+报告	bao gao	4946
+下来	xia lai	4936
+军事	jun shi	4930
+分别	fen bie	4928
+十分	shi fen	4917
+一切	yi qie	4910
+那些	na xie	4910
+最大	zui da	4904
 样	yang	4900
 休息	xiu xi	4900
+然后	ran hou	4898
+农业	nong ye	4897
+经过	jing guo	4896
+专业	zhuan ye	4895
+准备	zhun bei	4894
+增加	zeng jia	4893
+获得	huo de	4887
+一声	yi sheng	4875
+理论	li lun	4871
+中央	zhong yang	4869
+表现	biao xian	4860
 理	li	4850
 周末	zhou mo	4850
+国务院	guo wu yuan	4849
+科技	ke ji	4841
+亿元	yi yuan	4831
+有些	you xie	4830
+存在	cun zai	4829
+达到	da dao	4818
+内容	nei rong	4817
+实行	shi xing	4810
+思想	si xiang	4809
+事情	shi qing	4805
 心	xin	4800
 加油	jia you	4800
+实现	shi xian	4799
+甚至	shen zhi	4793
+人民政府	ren min zheng fu	4791
+任务	ren wu	4790
+选举	xuan ju	4789
+形式	xing shi	4787
+原来	yuan lai	4776
+有人	you ren	4767
+不断	bu duan	4763
+咱们	zan men	4761
+直接	zhi jie	4756
+心中	xin zhong	4756
 本	ben	4750
 好的	hao de	4750
+战争	zhan zheng	4747
+可是	ke shi	4746
+不知	bu zhi	4745
+政策	zheng ce	4743
+不要	bu yao	4743
+资本	zi ben	4737
+继续	ji xu	4732
+年代	nian dai	4728
+期间	qi jian	4728
+位于	wei yu	4728
+任何	ren he	4726
+权力	quan li	4720
+那个	na ge	4716
+先生	xian sheng	4707
 前	qian	4700
 收到	shou dao	4700
+建筑	jian zhu	4699
+能够	neng gou	4697
+自治区	zi zhi qu	4692
+称为	cheng wei	4691
+成立	cheng li	4662
+英国	ying guo	4658
+社会主义	she hui zhu yi	4652
+统一	tong yi	4651
 开	kai	4650
 明白	ming bai	4650
+先进	xian jin	4648
+投资	tou zi	4645
+后来	hou lai	4644
+水平	shui ping	4638
+保护	bao hu	4637
+主任	zhu ren	4635
+关于	guan yu	4624
+负责	fu ze	4622
+制定	zhi ding	4612
+艺术	yi shu	4607
 但	dan	4600
 没问题	mei wen ti	4600
+利用	li yong	4599
+于是	yu shi	4596
+合作	he zuo	4589
+看到	kan dao	4581
+不敢	bu gan	4556
+襄阳	xiang yang	4554
 因	yin	4550
 不好意思	bu hao yi si	4550
+几个	ji ge	4546
+那里	na li	4546
+公里	gong li	4540
+精神	jing shen	4524
+人大	ren da	4524
+全省	quan sheng	4516
 只	zhi	4500
 对不起	dui bu qi	4500
 什么时候	shen me shi hou	4500
+个人	ge ren	4496
+超过	chao guo	4495
+很多	hen duo	4489
+及其	ji qi	4486
+公民	gong min	4482
+新闻	xin wen	4473
+相关	xiang guan	4459
+国内	guo nei	4458
+分布	fen bu	4456
+最高	zui gao	4455
+部队	bu dui	4451
 从	cong	4450
 没关系	mei guan xi	4450
+它们	ta men	4446
+集团	ji tuan	4437
+信息	xin xi	4432
+重大	zhong da	4423
+采用	cai yong	4423
+回来	hui lai	4414
+范围	fan wei	4411
+引起	yin qi	4407
 想	xiang	4400
 非常感谢	fei chang gan xie	4400
 怎么样	zen me yang	4400
+实际	shi ji	4398
+不仅	bu jin	4382
+取得	qu de	4380
+丰富	feng fu	4378
+农民	nong min	4378
+整个	zheng ge	4374
+为主	wei zhu	4370
+了解	liao jie	4365
+价格	jia ge	4364
+甚么	shen me	4357
 实	shi	4350
 辛苦了	xin ku le	4350
 怎么办	zen me ban	4350
+地位	di wei	4349
+这时	zhe shi	4345
+劳动	lao dong	4340
+按照	an zhao	4334
+控制	kong zhi	4332
+基地	ji di	4324
+农村	nong cun	4323
+传统	chuan tong	4318
+受到	shou dao	4316
+全部	quan bu	4311
+法国	fa guo	4306
+比赛	bi sai	4302
 日	ri	4300
 晚安	wan an	4300
 在哪里	zai na li	4300
+军队	jun dui	4300
+土地	tu di	4288
+规模	gui mo	4288
+荆州	jing zhou	4284
+眼睛	yan jing	4281
+左右	zuo you	4278
+身上	shen shang	4271
+专家	zhuan jia	4267
+统治	tong zhi	4265
+加强	jia qiang	4265
+不到	bu dao	4263
+铁路	tie lu	4262
+百度	bai du	4254
 军	jun	4250
 早安	zao an	4250
 多少钱	duo shao qian	4250
+每年	mei nian	4250
+告诉	gao su	4246
+交通	jiao tong	4239
+处理	chu li	4228
+本级	ben ji	4224
+作战	zuo zhan	4224
+时代	shi dai	4222
+皇上	huang shang	4219
+只要	zhi yao	4203
 者	zhe	4200
 早上好	zao shang hao	4200
+办法	ban fa	4196
+随着	sui zhe	4193
+之中	zhi zhong	4191
+进一步	jin yi bu	4189
+心里	xin li	4187
+大量	da liang	4181
+人物	ren wu	4179
+共同	gong tong	4177
+下去	xia qu	4171
+多少	duo shao	4169
+来说	lai shuo	4168
+严重	yan zhong	4167
+词条	ci tiao	4166
+接受	jie shou	4162
+收入	shou ru	4160
+以来	yi lai	4160
 意	yi	4150
 晚上好	wan shang hao	4150
 不用谢	bu yong xie	4150
+城邦	cheng bang	4150
+声音	sheng yin	4150
+过来	guo lai	4139
+保持	bao chi	4137
+今日	jin ri	4137
+一条	yi tiao	4136
+发言人	fa yan ren	4134
+另外	ling wai	4134
+工人	gong ren	4129
+汽车	qi che	4126
+而是	er shi	4125
+敌人	di ren	4123
+商品	shang pin	4121
+说话	shuo hua	4119
+改变	gai bian	4118
+先后	xian hou	4114
+力量	li liang	4106
 无	wu	4100
 下午好	xia wu hao	4100
 不客气	bu ke qi	4100
+事业	shi ye	4099
+看见	kan jian	4098
+战略	zhan lve	4097
+是否	shi fou	4094
+出去	chu qu	4091
+今年	jin nian	4088
+报道	bao dao	4087
+程度	cheng du	4087
+国民党	guo min dang	4086
+平均	ping jun	4083
+独立	du li	4079
+注意	zhu yi	4074
+韦小宝	wei xiao bao	4072
+父亲	fu qin	4069
+这次	zhe ci	4067
+此外	ci wai	4067
+经验	jing yan	4062
+采取	cai qu	4060
+喜欢	xi huan	4058
+领域	ling yu	4056
+具体	ju ti	4056
+几乎	ji hu	4053
 力	li	4050
 再见	zai jian	4050
 一会儿	yi hui er	4050
+干部	gan bu	4047
+印度	yin du	4044
+如今	ru jin	4041
+大会	da hui	4041
+不可	bu ke	4040
+兄弟	xiong di	4035
+德国	de guo	4028
+阶段	jie duan	4023
+感到	gan dao	4020
+无法	wu fa	4020
+宪法	xian fa	4019
+似乎	si hu	4017
+真正	zhen zheng	4017
+法规	fa gui	4016
+斗争	dou zheng	4015
+人类	ren lei	4003
 知道	zhi dao	4000
 差不多	cha bu duo	4000
+目的	mu di	3999
+造成	zao cheng	3997
+一位	yi wei	3990
+反对	fan dui	3986
+相同	xiang tong	3986
+儿子	er zi	3986
+著名	zhu ming	3982
+众人	zhong ren	3980
+迅速	xun su	3979
+全面	quan mian	3978
+正是	zheng shi	3976
+明显	ming xian	3974
+欧洲	ou zhou	3967
+首先	shou xian	3965
+作品	zuo pin	3965
+集中	ji zhong	3962
+正式	zheng shi	3959
 与	yu	3950
 觉得	jue de	3950
 越来越	yue lai yue	3950
+第二	di er	3947
+召开	zhao kai	3945
+材料	cai liao	3945
+帮助	bang zhu	3944
+委员	wei yuan	3933
+行动	xing dong	3932
+保证	bao zheng	3931
+现象	xian xiang	3930
+特点	te dian	3929
+现代	xian dai	3927
+资料	zi liao	3924
+毛泽东	mao ze dong	3919
+同志	tong zhi	3919
+行为	xing wei	3913
+直辖市	zhi xia shi	3908
+介绍	jie shao	3906
+只见	zhi jian	3903
+胜利	sheng li	3902
+认识	ren shi	3902
 长	chang	3900
 希望	xi wang	3900
 一方面	yi fang mian	3900
+人数	ren shu	3894
+姑娘	gu niang	3893
+积极	ji ji	3891
+家庭	jia ting	3889
+之前	zhi qian	3888
+更加	geng jia	3887
+回答	hui da	3887
+那样	na yang	3885
+武器	wu qi	3885
+应用	ying yong	3882
+市长	shi zhang	3879
+来到	lai dao	3879
+设立	she li	3878
+产业	chan ye	3875
+公路	gong lu	3873
+人才	ren cai	3872
+台湾	tai wan	3861
+容易	rong yi	3859
+长期	chang qi	3857
+一句	yi ju	3854
 把	ba	3850
 需要	xu yao	3850
 另一方面	ling yi fang mian	3850
+大道	da dao	3847
+扩大	kuo da	3844
+官员	guan yuan	3843
+考虑	kao lv	3842
+联合	lian he	3839
+并且	bing qie	3838
+仍然	reng ran	3830
+拥有	yong you	3830
+民主	min zhu	3828
+专门	zhuan men	3828
+附近	fu jin	3825
+一天	yi tian	3820
+师父	shi fu	3819
+结合	jie he	3818
+清楚	qing chu	3816
+说明	shuo ming	3815
+古代	gu dai	3813
+三个	san ge	3808
+此时	ci shi	3802
 机	ji	3800
 应该	ying gai	3800
 与此同时	yu ci tong shi	3800
+物质	wu zhi	3797
+网络	wang luo	3796
+利益	li yi	3796
+然而	ran er	3796
+很大	hen da	3796
+不少	bu shao	3794
+中学	zhong xue	3794
+开放	kai fang	3792
+人家	ren jia	3789
+重新	chong xin	3785
+广泛	guang fan	3781
+分为	fen wei	3778
+知识	zhi shi	3777
+别人	bie ren	3776
+综合	zong he	3776
+出口	chu kou	3773
+动物	dong wu	3772
+速度	su du	3770
+总理	zong li	3766
+脸上	lian shang	3763
+用于	yong yu	3762
+设备	she bei	3761
+女人	nv ren	3761
+股东	gu dong	3761
+作出	zuo chu	3760
+措施	cuo shi	3758
+展开	zhan kai	3758
+电子	dian zi	3757
+导弹	dao dan	3755
+小时	xiao shi	3754
+平民	ping min	3753
+行业	hang ye	3751
 十	shi	3750
 可能	ke neng	3750
 换句话说	huan ju hua shuo	3750
+货币	huo bi	3744
+特色	te se	3744
+完善	wan shan	3742
+地理	di li	3739
+香港	xiang gang	3734
+巨大	ju da	3732
+发表	fa biao	3731
+性质	xing zhi	3729
+母亲	mu qin	3727
+命令	ming ling	3726
+和平	he ping	3725
+监督	jian du	3719
+一年	yi nian	3718
+身体	shen ti	3717
+面前	mian qian	3703
+武功	wu gong	3701
+位置	wei zhi	3701
 民	min	3700
 一定	yi ding	3700
 总的来说	zong de lai shuo	3700
+体系	ti xi	3699
+逐渐	zhu jian	3694
+指出	zhi chu	3693
+训练	xun lian	3689
+权利	quan li	3689
+考试	kao shi	3686
+指挥	zhi hui	3684
+却是	que shi	3682
+指导	zhi dao	3682
+除了	chu le	3680
+从而	cong er	3678
+机场	ji chang	3670
+业务	ye wu	3670
+植物	zhi wu	3669
+同样	tong yang	3669
+二人	er ren	3663
+书记	shu ji	3658
+治疗	zhi liao	3657
+一阵	yi zhen	3655
+所谓	suo wei	3652
+这位	zhe wei	3652
+反应	fan ying	3651
 第	di	3650
 已经	yi jing	3650
 无论如何	wu lun ru he	3650
+语言	yu yan	3650
+忽然	hu ran	3650
+当年	dang nian	3647
+以下	yi xia	3642
+找到	zhao dao	3641
+青年	qing nian	3641
+宣布	xuan bu	3641
+离开	li kai	3640
+恢复	hui fu	3640
+困难	kun nan	3640
+事件	shi jian	3635
+哪里	na li	3634
+实在	shi zai	3631
+见到	jian dao	3623
+装备	zhuang bei	3622
+某些	mou xie	3622
+其它	qi ta	3618
+问道	wen dao	3614
+万元	wan yuan	3613
+检察院	jian cha yuan	3611
+平原	ping yuan	3609
+经营	jing ying	3608
+多年	duo nian	3607
+苏联	su lian	3605
+往往	wang wang	3605
+广场	guang chang	3601
 公	gong	3600
 正在	zheng zai	3600
 不仅如此	bu jin ru ci	3600
+解释	jie shi	3600
+队伍	dui wu	3600
+因素	yin su	3600
+教授	jiao shou	3600
+怎样	zen yang	3572
+男人	nan ren	3571
+双方	shuang fang	3571
+减少	jian shao	3568
+考生	kao sheng	3567
+当地	dang di	3567
+多种	duo zhong	3563
+各地	ge di	3562
+生物	sheng wu	3559
+平方千米	ping fang qian mi	3558
+海军	hai jun	3557
+南京	nan jing	3557
+外交部	wai jiao bu	3556
+真是	zhen shi	3555
+心想	xin xiang	3552
+外国	wai guo	3551
+财产	cai chan	3551
 此	ci	3550
 一直	yi zhi	3550
 除此之外	chu ci zhi wai	3550
+全市	quan shi	3545
+本来	ben lai	3541
+两种	liang zhong	3540
+有效	you xiao	3539
+尤其	you qi	3535
+一边	yi bian	3530
+方案	fang an	3527
+进攻	jin gong	3525
+常委会	chang wei hui	3522
+机械	ji xie	3522
+参与	can yu	3518
+充分	chong fen	3516
+从事	cong shi	3512
+尽管	jin guan	3508
+特殊	te shu	3507
+又称	you cheng	3506
+一块	yi kuai	3504
+手段	shou duan	3502
 已	yi	3500
 一起	yi qi	3500
 事实上	shi shi shang	3500
+生命	sheng ming	3500
+便是	bian shi	3498
+体育	ti yu	3498
+居民	ju min	3491
+生长	sheng zhang	3489
+立即	li ji	3489
+内部	nei bu	3489
+简单	jian dan	3488
+一片	yi pian	3487
+数量	shu liang	3486
+有时	you shi	3484
+开展	kai zhan	3482
+文学	wen xue	3477
+进来	jin lai	3475
+决议	jue yi	3473
+显示	xian shi	3473
+属于	shu yu	3473
+气候	qi hou	3463
+一只	yi zhi	3459
+来自	lai zi	3456
+还要	hai yao	3453
+相信	xiang xin	3453
 工	gong	3450
 一样	yi yang	3450
 实际上	shi ji shang	3450
+投入	tou ru	3450
+一面	yi mian	3449
+普通	pu tong	3448
+看着	kan zhe	3447
+公元	gong yuan	3443
+去年	qu nian	3439
+文章	wen zhang	3438
+手中	shou zhong	3436
+心理	xin li	3435
+女儿	nv er	3431
+封建	feng jian	3430
+创造	chuang zao	3428
+总统	zong tong	3426
+促进	cu jin	3425
+大型	da xing	3424
+带来	dai lai	3424
+教师	jiao shi	3417
+较大	jiao da	3415
+看来	kan lai	3415
+若干	ruo gan	3414
+每个	mei ge	3411
+反映	fan ying	3411
+每天	mei tian	3409
+食品	shi pin	3409
+坐在	zuo zai	3406
+文明	wen ming	3402
 使	shi	3400
 一般	yi ban	3400
 基本上	ji ben shang	3400
+相当	xiang dang	3398
+资金	zi jin	3395
+变成	bian cheng	3395
+放在	fang zai	3393
+毫米	hao mi	3393
+中间	zhong jian	3393
+夫人	fu ren	3391
+大陆	da lu	3386
+职权	zhi quan	3386
+西方	xi fang	3385
+不再	bu zai	3384
+第一次	di yi ci	3383
+导致	dao zhi	3380
+对方	dui fang	3376
+应当	ying dang	3375
+人民法院	ren min fa yuan	3372
+即使	ji shi	3371
+金融	jin rong	3369
+爱国	ai guo	3367
+证明	zheng ming	3362
+制造	zhi zao	3360
+构成	gou cheng	3359
+担任	dan ren	3358
+区域	qu yu	3357
+一座	yi zuo	3355
+院长	yuan zhang	3354
+计算机	ji suan ji	3354
+家里	jia li	3353
 情	qing	3350
 一点	yi dian	3350
 原则上	yuan ze shang	3350
+错误	cuo wu	3350
+曾经	ceng jing	3348
+保障	bao zhang	3338
+创作	chuang zuo	3335
+强调	qiang diao	3334
+连续	lian xu	3334
+运输	yun shu	3331
+看看	kan kan	3328
+分钟	fen zhong	3325
+主张	zhu zhang	3325
+商业	shang ye	3324
+高速	gao su	3324
+有限公司	you xian gong si	3323
+真的	zhen de	3323
+只能	zhi neng	3319
+贸易	mao yi	3317
+天下	tian xia	3317
+不得	bu de	3315
+境内	jing nei	3315
+体制	ti zhi	3314
+因而	yin er	3312
+例如	li ru	3311
+财政	cai zheng	3310
+肯定	ken ding	3310
+成绩	cheng ji	3307
+一件	yi jian	3307
+建成	jian cheng	3307
+回去	hui qu	3305
+难道	nan dao	3305
+接着	jie zhe	3304
 明	ming	3300
 一下	yi xia	3300
 理论上	li lun shang	3300
+正确	zheng que	3294
+现代化	xian dai hua	3291
+石首市	shi shou shi	3289
+以为	yi wei	3285
+处于	chu yu	3282
+大臣	da chen	3281
+高度	gao du	3281
+复杂	fu za	3280
+社区	she qu	3280
+身子	shen zi	3278
+回到	hui dao	3277
+媒体	mei ti	3276
+俄罗斯	e luo si	3275
+地面	di mian	3275
+分子	fen zi	3274
+意思	yi si	3273
+东北	dong bei	3271
+销售	xiao shou	3270
+弟子	di zi	3268
+重视	zhong shi	3266
+等等	deng deng	3266
+良好	liang hao	3260
+到底	dao di	3260
+各个	ge ge	3256
+最终	zui zhong	3256
+战斗	zhan dou	3256
+航空	hang kong	3254
+之下	zhi xia	3252
 性	xing	3250
 非常	fei chang	3250
 总体上	zong ti shang	3250
+一级	yi ji	3250
+里面	li mian	3247
+毕业	bi ye	3245
+竞争	jing zheng	3244
+宗教	zong jiao	3243
+比例	bi li	3241
+适应	shi ying	3240
+她们	ta men	3239
+出版	chu ban	3238
+故事	gu shi	3235
+责任	ze ren	3233
+面对	mian dui	3231
+将军	jiang jun	3230
+粮食	liang shi	3227
+政权	zheng quan	3226
+各国	ge guo	3224
+类型	lei xing	3220
+发挥	fa hui	3217
+听说	ting shuo	3217
+遗址	yi zhi	3215
+南北	nan bei	3214
+亚洲	ya zhou	3210
+正常	zheng chang	3209
+女子	nv zi	3209
+培养	pei yang	3206
+就业	jiu ye	3206
+大小	da xiao	3204
 知	zhi	3200
 特别	te bie	3200
 目前	mu qian	3200
+秘书长	mi shu zhang	3198
+明确	ming que	3196
+优势	you shi	3195
+好像	hao xiang	3187
+一场	yi chang	3187
+至少	zhi shao	3185
+人士	ren shi	3185
+晚上	wan shang	3184
+确实	que shi	3183
+特征	te zheng	3183
+贡献	gong xian	3181
+实验	shi yan	3175
+高级	gao ji	3174
+想到	xiang dao	3173
+关键	guan jian	3169
+一眼	yi yan	3161
+难以	nan yi	3158
+周围	zhou wei	3158
+样子	yang zi	3156
+本报	ben bao	3156
+帝国主义	di guo zhu yi	3156
+自治州	zi zhi zhou	3154
+一张	yi zhang	3153
+相互	xiang hu	3153
 全	quan	3150
 比较	bi jiao	3150
 最近	zui jin	3150
+是不是	shi bu shi	3150
+部长	bu zhang	3150
+身边	shen bian	3146
+三年	san nian	3145
+之外	zhi wai	3144
+蒙古	meng gu	3143
+发出	fa chu	3142
+只有	zhi you	3140
+比如	bi ru	3140
+理解	li jie	3140
+不足	bu zu	3138
+南部	nan bu	3138
+程序	cheng xu	3137
+加上	jia shang	3135
+西北	xi bei	3133
+父母	fu mu	3132
+一中	yi zhong	3131
+适当	shi dang	3129
+留下	liu xia	3127
+李自成	li zi cheng	3127
+研制	yan zhi	3124
+省级	sheng ji	3123
+发达	fa da	3121
+全国人大	quan guo ren da	3119
+东部	dong bu	3119
+品种	pin zhong	3117
+愿意	yuan yi	3116
+道路	dao lu	3114
+类似	lei si	3112
+空军	kong jun	3111
+行使	xing shi	3110
+细胞	xi bao	3109
+空间	kong jian	3107
+形势	xing shi	3107
+西部	xi bu	3106
+小说	xiao shuo	3104
 三	san	3100
 其实	qi shi	3100
 以前	yi qian	3100
+妇女	fu nv	3100
+股份	gu fen	3098
+公布	gong bu	3097
+名称	ming cheng	3094
+只好	zhi hao	3094
+化学	hua xue	3091
+矛盾	mao dun	3091
+儿童	er tong	3091
+任期	ren qi	3091
+本身	ben shen	3088
+规划	gui hua	3087
+状况	zhuang kuang	3087
+实践	shi jian	3086
+一家	yi jia	3086
+成长	cheng zhang	3084
+需求	xu qiu	3081
+多次	duo ci	3077
+分配	fen pei	3077
+一致	yi zhi	3076
+西南	xi nan	3074
+贵族	gui zu	3070
+既然	ji ran	3070
+一时	yi shi	3070
+高兴	gao xing	3070
+美元	mei yuan	3068
+全体	quan ti	3068
+事务	shi wu	3068
+体现	ti xian	3065
+名字	ming zi	3061
+始终	shi zhong	3061
+产量	chan liang	3061
+不了	bu liao	3061
+长安	chang an	3060
+英雄	ying xiong	3060
+同意	tong yi	3058
+从此	cong ci	3058
+一步	yi bu	3057
+海拔	hai ba	3057
+掌握	zhang wo	3056
+普遍	pu bian	3056
+宜昌	yi chang	3054
+攻击	gong ji	3052
+招生	zhao sheng	3052
+天然	tian ran	3051
 又	you	3050
 当然	dang ran	3050
 以后	yi hou	3050
+不错	bu cuo	3050
+亲自	qin zi	3047
+相应	xiang ying	3047
+一旦	yi dan	3047
+观点	guan dian	3045
+实力	shi li	3044
+中部	zhong bu	3042
+听到	ting dao	3041
+再次	zai ci	3041
+更是	geng shi	3040
+突出	tu chu	3039
+条例	tiao li	3039
+全球	quan qiu	3039
+人大代表	ren da dai biao	3038
+公元前	gong yuan qian	3033
+经历	jing li	3032
+进步	jin bu	3032
+上述	shang shu	3031
+抗日	kang ri	3030
+优秀	you xiu	3029
+至于	zhi yu	3028
+河流	he liu	3027
+发动	fa dong	3026
+审议	shen yi	3023
+数据	shu ju	3021
+关注	guan zhu	3020
+女性	nv xing	3016
+职工	zhi gong	3015
+资本主义	zi ben zhu yi	3007
+必要	bi yao	3003
+朝廷	chao ting	3003
 关	guan	3000
 虽然	sui ran	3000
 刚才	gang cai	3000
+表明	biao ming	3000
+不肯	bu ken	3000
+委员长	wei yuan zhang	2997
+主持	zhu chi	2996
+常常	chang chang	2994
+遇到	yu dao	2993
+在于	zai yu	2992
+消费	xiao fei	2990
+欢迎	huan ying	2989
+想起	xiang qi	2985
+日子	ri zi	2983
+条约	tiao yue	2983
+协议	xie yi	2982
+公开	gong kai	2977
+行政区划	xing zheng qu hua	2977
+限制	xian zhi	2975
+现实	xian shi	2973
+武昌	wu chang	2972
+强烈	qiang lie	2971
+早已	zao yi	2969
+的话	de hua	2964
+衣服	yi fu	2963
+河南	he nan	2961
+太阳	tai yang	2961
+广大	guang da	2960
+胖子	pang zi	2959
+很快	hen kuai	2957
+不好	bu hao	2955
+万吨	wan dun	2955
+森林	sen lin	2954
+前面	qian mian	2954
+有所	you suo	2951
 点	dian	2950
 或者	huo zhe	2950
 马上	ma shang	2950
+闯王	chuang wang	2948
+撤销	che xiao	2946
+一部分	yi bu fen	2946
+千米	qian mi	2944
+破坏	po huai	2943
+双手	shuang shou	2943
+江南	jiang nan	2942
+阅读	yue du	2939
+工资	gong zi	2938
+上面	shang mian	2938
+纷纷	fen fen	2937
+北部	bei bu	2934
+种类	zhong lei	2930
+无论	wu lun	2925
+深入	shen ru	2924
+石油	shi you	2923
+进去	jin qu	2923
+地上	di shang	2921
+团体	tuan ti	2921
+核心	he xin	2919
+年轻	nian qing	2919
+倘若	tang ruo	2919
+纺织	fang zhi	2917
+形象	xing xiang	2916
+意识	yi shi	2915
+常务	chang wu	2915
+规律	gui lv	2909
+显得	xian de	2909
+平等	ping deng	2908
+山东	shan dong	2906
+加工	jia gong	2905
+只是	zhi shi	2904
+洪山区	hong shan qu	2903
 正	zheng	2900
 而且	er qie	2900
 立刻	li ke	2900
+两侧	liang ce	2900
+列为	lie wei	2898
+解放	jie fang	2897
+大部分	da bu fen	2897
+加入	jia ru	2897
+新华社	xin hua she	2897
+逐步	zhu bu	2895
+担心	dan xin	2892
+表面	biao mian	2890
+电视	dian shi	2890
+下降	xia jiang	2890
+第三	di san	2885
+网站	wang zhan	2884
+制作	zhi zuo	2880
+设施	she shi	2880
+天津	tian jin	2879
+成果	cheng guo	2879
+各项	ge xiang	2878
+寡头	gua tou	2876
+紧张	jin zhang	2875
+令狐冲	ling hu chong	2874
+势力	shi li	2874
+一系列	yi xi lie	2874
+记载	ji zai	2873
+外交	wai jiao	2872
+搜狐	sou hu	2871
+众多	zhong duo	2868
+一把	yi ba	2863
+年底	nian di	2861
+文物	wen wu	2860
+宣传	xuan chuan	2859
+日常	ri chang	2857
+检察长	jian cha zhang	2856
+一名	yi ming	2855
+高中	gao zhong	2855
+令人	ling ren	2854
+严格	yan ge	2854
+不管	bu guan	2853
+领导人	ling dao ren	2853
+满足	man zu	2852
 业	ye	2850
 不过	bu guo	2850
 突然	tu ran	2850
+推动	tui dong	2849
+下午	xia wu	2848
+地下	di xia	2847
+随后	sui hou	2846
+认真	ren zhen	2845
+大声	da sheng	2843
+生于	sheng yu	2840
+明代	ming dai	2839
+成员	cheng yuan	2839
+创新	chuang xin	2837
+遭到	zao dao	2836
+不久	bu jiu	2836
+持续	chi xu	2835
+培训	pei xun	2835
+数字	shu zi	2833
+游客	you ke	2826
+试验	shi yan	2825
+阶级	jie ji	2822
+似的	shi de	2821
+发射	fa she	2821
+文字	wen zi	2819
+天门	tian men	2818
+来看	lai kan	2815
+城楼	cheng lou	2813
+公园	gong yuan	2811
+空中	kong zhong	2811
+事实	shi shi	2806
+习惯	xi guan	2806
+地球	di qiu	2804
+一半	yi ban	2803
+刚刚	gang gang	2803
+手里	shou li	2802
 外	wai	2800
 还是	hai shi	2800
 终于	zhong yu	2800
+武装	wu zhuang	2800
+不但	bu dan	2799
+任免	ren mian	2796
+张居正	zhang ju zheng	2795
+不想	bu xiang	2795
+距离	ju li	2792
+意大利	yi da li	2792
+永远	yong yuan	2791
+年间	nian jian	2791
+互相	hu xiang	2788
+妻子	qi zi	2783
+一段	yi duan	2783
+妈妈	ma ma	2781
+眼前	yan qian	2778
+元年	yuan nian	2776
+对象	dui xiang	2776
+四个	si ge	2774
+听见	ting jian	2774
+变得	bian de	2771
+彻底	che di	2771
+毕竟	bi jing	2769
+快速	kuai su	2768
+朝鲜	chao xian	2767
+失败	shi bai	2767
+临时	lin shi	2765
+一批	yi pi	2763
+利润	li run	2761
+多数	duo shu	2761
+那时	na shi	2759
+路线	lu xian	2758
+其余	qi yu	2755
+划分	hua fen	2753
+唯一	wei yi	2752
+坦克	tan ke	2751
 将	jiang	2750
 就是	jiu shi	2750
 果然	guo ran	2750
+尚书	shang shu	2748
+概念	gai nian	2748
+来源	lai yuan	2747
+降低	jiang di	2746
+充满	chong man	2746
+四大	si da	2745
+慢慢	man man	2745
+老人	lao ren	2743
+符合	fu he	2742
+发布会	fa bu hui	2741
+小姐	xiao jie	2740
+哲学	zhe xue	2739
+轻轻	qing qing	2737
+北平	bei ping	2736
+老板	lao ban	2735
+这件	zhe jian	2734
+校名	xiao ming	2731
+美军	mei jun	2728
+山地	shan di	2728
+那种	na zhong	2726
+率领	shuai ling	2724
+办公室	ban gong shi	2724
+录取	lu qu	2723
+矿产	kuang chan	2721
+当下	dang xia	2719
+别的	bie de	2717
+小龙	xiao long	2712
+咨询	zi xun	2712
+几天	ji tian	2712
+伸手	shen shou	2711
+各自	ge zi	2708
+五年	wu nian	2708
+自身	zi shen	2706
+判断	pan duan	2706
+哥哥	ge ge	2705
+失去	shi qu	2703
 两	liang	2700
 不是	bu shi	2700
 竟然	jing ran	2700
+危机	wei ji	2700
+后面	hou mian	2699
+配合	pei he	2699
+大事	da shi	2697
+增强	zeng qiang	2696
+金属	jin shu	2692
+卫生	wei sheng	2692
+加以	jia yi	2691
+丈夫	zhang fu	2690
+财富	cai fu	2689
+首都	shou du	2688
+此后	ci hou	2687
+购买	gou mai	2687
+公共	gong gong	2685
+东南	dong nan	2685
+素质	su zhi	2682
+医生	yi sheng	2682
+改善	gai shan	2682
+打击	da ji	2682
+生态	sheng tai	2681
+广东	guang dong	2679
+人生	ren sheng	2679
+一带	yi dai	2679
+改为	gai wei	2678
+方针	fang zhen	2677
+红色	hong se	2674
+承认	cheng ren	2674
+象征	xiang zheng	2670
+少数	shao shu	2670
+爆发	bao fa	2668
+飞行	fei xing	2668
+具备	ju bei	2667
+学者	xue zhe	2662
+否则	fou ze	2661
+性命	xing ming	2660
+对外	dui wai	2660
+故道	gu dao	2657
+随即	sui ji	2655
+疾病	ji bing	2655
+不禁	bu jin	2653
 高	gao	2650
 居然	ju ran	2650
+大明	da ming	2650
+百姓	bai xing	2648
+缺乏	que fa	2646
+院校	yuan xiao	2645
+功夫	gong fu	2645
+成分	cheng fen	2643
+伟大	wei da	2637
+投票	tou piao	2637
+闭会	bi hui	2635
+完整	wan zheng	2634
+起义	qi yi	2633
+打开	da kai	2632
+国民经济	guo min jing ji	2632
+几年	ji nian	2632
+村委会	cun wei hui	2629
+考察	kao cha	2629
+皇城	huang cheng	2628
+答应	da ying	2628
+相比	xiang bi	2627
+演出	yan chu	2627
+最早	zui zao	2627
+观念	guan nian	2623
+营养	ying yang	2623
+运用	yun yong	2622
+行者	xing zhe	2622
+职务	zhi wu	2617
+面临	mian lin	2616
+本人	ben ren	2616
+第一个	di yi ge	2614
+吸收	xi shou	2613
+流通	liu tong	2610
+现场	xian chang	2608
+协调	xie tiao	2606
+抓住	zhua zhu	2605
+海洋	hai yang	2604
+对手	dui shou	2603
+承担	cheng dan	2602
+交易	jiao yi	2601
 间	jian	2600
 显然	xian ran	2600
+邓小平	deng xiao ping	2599
+自治县	zi zhi xian	2599
+原料	yuan liao	2599
+是从	shi cong	2599
+针对	zhen dui	2598
+外面	wai mian	2597
+争取	zheng qu	2596
+桃花	tao hua	2596
+发育	fa yu	2596
+事物	shi wu	2595
+奴隶	nu li	2593
+少年	shao nian	2593
+召集	zhao ji	2590
+叫做	jiao zuo	2589
+推出	tui chu	2588
+教学	jiao xue	2587
+作者	zuo zhe	2586
+化工	hua gong	2586
+论坛	lun tan	2580
+出席	chu xi	2577
+贷款	dai kuan	2576
+东方	dong fang	2574
+再也	zai ye	2572
+理想	li xiang	2572
+游行	you xing	2569
+究竟	jiu jing	2569
+下面	xia mian	2568
+危险	wei xian	2568
+年均	nian jun	2565
+平衡	ping heng	2564
+上来	shang lai	2564
+清代	qing dai	2564
+大规模	da gui mo	2562
+非洲	fei zhou	2560
+寻找	xun zhao	2560
+和尚	he shang	2559
+兴趣	xing qu	2558
+不必	bu bi	2558
+温度	wen du	2557
+转移	zhuan yi	2552
+团结	tuan jie	2552
+国民	guo min	2551
 由	you	2550
 支持	zhi chi	2550
 必然	bi ran	2550
+省长	sheng zhang	2550
+机器	ji qi	2548
+患者	huan zhe	2548
+中共中央	zhong gong zhong yang	2542
+病人	bing ren	2541
+宝玉	bao yu	2539
+威胁	wei xie	2538
+而言	er yan	2537
+两次	liang ci	2536
+奇怪	qi guai	2534
+相反	xiang fan	2532
+厘米	li mi	2532
+情绪	qing xu	2531
+密切	mi qie	2530
+出发	chu fa	2529
+招聘	zhao pin	2528
+大学生	da xue sheng	2526
+一道	yi dao	2526
+传播	chuan bo	2525
+合理	he li	2522
+民间	min jian	2520
+主人	zhu ren	2520
+点头	dian tou	2519
+长江大桥	chang jiang da qiao	2517
+大约	da yue	2517
+放心	fang xin	2516
+依据	yi ju	2516
+江夏区	jiang xia qu	2514
+国外	guo wai	2514
+厉害	li hai	2513
+北方	bei fang	2513
+改造	gai zao	2511
+明朝	ming chao	2511
+固定	gu ding	2511
+太监	tai jian	2510
+停止	ting zhi	2510
+移动	yi dong	2508
+强大	qiang da	2508
+一支	yi zhi	2508
+秘密	mi mi	2506
+前提	qian ti	2504
+避免	bi mian	2503
+高校	gao xiao	2502
+街道	jie dao	2502
+推荐	tui jian	2502
+夏天	xia tian	2501
 问	wen	2500
 发展	fa zhan	2500
 偶尔	ou er	2500
+伊朗	yi lang	2500
+产值	chan zhi	2497
+并非	bing fei	2497
+模式	mo shi	2495
+演习	yan xi	2495
+性能	xing neng	2495
+年龄	nian ling	2495
+感情	gan qing	2494
+审判	shen pan	2494
+维持	wei chi	2493
+费用	fei yong	2492
+志愿	zhi yuan	2492
+已有	yi you	2491
+尚未	shang wei	2491
+太庙	tai miao	2491
+极大	ji da	2490
+适合	shi he	2489
+王朝	wang chao	2488
+校长	xiao zhang	2488
+一页	yi ye	2488
+一口	yi kou	2487
+这儿	zhe er	2485
+首次	shou ci	2484
+宫廷	gong ting	2484
+整体	zheng ti	2483
+自治	zi zhi	2483
+四川	si chuan	2482
+资产阶级	zi chan jie ji	2476
+及时	ji shi	2475
+地方性	di fang xing	2474
+门外	men wai	2474
+左手	zuo shou	2473
+江陵	jiang ling	2472
+巴黎	ba li	2472
+早期	zao qi	2472
+员工	yuan gong	2469
+上升	shang sheng	2468
+成熟	cheng shu	2466
+几句	ji ju	2464
+南方	nan fang	2463
+涉及	she ji	2462
+空气	kong qi	2462
+两年	liang nian	2462
+旁边	pang bian	2460
+国防	guo fang	2460
+药物	yao wu	2459
+操作	cao zuo	2459
+近年来	jin nian lai	2458
+负责人	fu ze ren	2457
+全身	quan shen	2454
+门口	men kou	2453
+候选人	hou xuan ren	2451
 很	hen	2450
 社会	she hui	2450
 经常	jing chang	2450
+有点	you dian	2450
+不在	bu zai	2450
+银子	yin zi	2449
+局面	ju mian	2449
+突破	tu po	2447
+由此	you ci	2444
+建造	jian zao	2440
+各类	ge lei	2439
+士兵	shi bing	2439
+一份	yi fen	2437
+康熙	kang xi	2436
+转化	zhuan hua	2435
+两位	liang wei	2435
+议会	yi hui	2433
+开发区	kai fa qu	2432
+心情	xin qing	2430
+回头	hui tou	2427
+帝国	di guo	2427
+十年	shi nian	2424
+县级	xian ji	2423
+独特	du te	2419
+湖南	hu nan	2419
+公斤	gong jin	2418
+依然	yi ran	2415
+微笑	wei xiao	2413
+标志	biao zhi	2413
+棉花	mian hua	2411
+战士	zhan shi	2408
+十堰	shi yan	2407
+大多数	da duo shu	2406
+成就	cheng jiu	2401
 最	zui	2400
 经济	jing ji	2400
 通常	tong chang	2400
+新型	xin xing	2398
+交换	jiao huan	2392
+拒绝	ju jue	2391
+证券	zheng quan	2390
+大人	da ren	2389
+直播	zhi bo	2389
+合同	he tong	2389
+日期	ri qi	2389
+战场	zhan chang	2386
+高考	gao kao	2386
+统治者	tong zhi zhe	2384
+崇祯	chong zhen	2382
+喝道	he dao	2382
+股权	gu quan	2382
+渐渐	jian jian	2381
+明清	ming qing	2381
+军警	jun jing	2381
+一番	yi fan	2380
+废除	fei chu	2379
+走向	zou xiang	2379
+平时	ping shi	2377
+反而	fan er	2377
+多个	duo ge	2375
+举办	ju ban	2375
+算是	suan shi	2374
+装置	zhuang zhi	2371
+简称	jian cheng	2371
+公主	gong zhu	2370
+此次	ci ci	2369
+沿海	yan hai	2368
+痛苦	tong ku	2365
+重庆	chong qing	2364
+加速	jia su	2363
+主动	zhu dong	2362
+不行	bu xing	2362
+转变	zhuan bian	2360
+损失	sun shi	2360
+市民	shi min	2358
+共产党	gong chan dang	2358
+平方公里	ping fang gong li	2357
+之上	zhi shang	2357
+接近	jie jin	2354
+发行	fa xing	2354
+劳动力	lao dong li	2354
+重建	chong jian	2351
+备案	bei an	2351
 重	zhong	2350
 技术	ji shu	2350
 总是	zong shi	2350
+医疗	yi liao	2350
+一生	yi sheng	2350
+使得	shi de	2347
+湖泊	hu po	2347
+国有	guo you	2347
+加快	jia kuai	2346
+审查	shen cha	2345
+评价	ping jia	2344
+生存	sheng cun	2344
+工厂	gong chang	2336
+脸色	lian se	2335
+累计	lei ji	2335
+大大	da da	2334
+祖国	zu guo	2332
+阳光	yang guang	2332
+右手	you shou	2331
+时刻	shi ke	2330
+著作	zhu zuo	2330
+客人	ke ren	2329
+以外	yi wai	2325
+给予	ji yu	2323
+医学	yi xue	2323
+学科	xue ke	2323
+原始	yuan shi	2323
+典型	dian xing	2322
+仪式	yi shi	2321
+上去	shang qu	2317
+满意	man yi	2315
+医药	yi yao	2315
+到处	dao chu	2314
+做法	zuo fa	2313
+立场	li chang	2311
+进口	jin kou	2309
+害怕	hai pa	2309
+补充	bu chong	2307
+运行	yun xing	2304
+北京市	bei jing shi	2303
 并	bing	2300
 科学	ke xue	2300
 从来	cong lai	2300
+支付	zhi fu	2298
+资格	zi ge	2297
+优良	you liang	2296
+日军	ri jun	2296
+韩国	han guo	2295
+国家级	guo jia ji	2294
+博士	bo shi	2294
+传说	chuan shuo	2294
+少数民族	shao shu min zu	2293
+居住	ju zhu	2293
+采访	cai fang	2292
+食物	shi wu	2292
+目光	mu guang	2292
+占领	zhan ling	2290
+防止	fang zhi	2290
+太太	tai tai	2289
+异常	yi chang	2288
+土壤	tu rang	2288
+依照	yi zhao	2287
+作家	zuo jia	2287
+行情	hang qing	2286
+民族乡	min zu xiang	2286
+某种	mou zhong	2285
+恐怕	kong pa	2285
+人马	ren ma	2285
+接触	jie chu	2282
+有着	you zhe	2280
+种种	zhong zhong	2280
+动作	dong zuo	2280
+幸福	xing fu	2279
+江苏	jiang su	2276
+原种	yuan zhong	2276
+死亡	si wang	2275
+部署	bu shu	2274
+集体	ji ti	2274
+同一	tong yi	2271
+至今	zhi jin	2269
+毕业生	bi ye sheng	2269
+年纪	nian ji	2268
+武当山	wu dang shan	2266
+人体	ren ti	2266
+年度	nian du	2264
+国王	guo wang	2264
+观察	guan cha	2262
+所说	suo shuo	2261
+吸引	xi yin	2261
+做出	zuo chu	2261
+案件	an jian	2260
+手术	shou shu	2260
+道理	dao li	2260
+初步	chu bu	2259
+全年	quan nian	2259
+解放军	jie fang jun	2257
+最佳	zui jia	2256
+小学	xiao xue	2256
+相似	xiang si	2255
+总人口	zong ren kou	2255
+大桥	da qiao	2252
+极为	ji wei	2251
+仅仅	jin jin	2251
 物	wu	2250
 文化	wen hua	2250
 根本	gen ben	2250
+可惜	ke xi	2249
+总额	zong e	2249
+男子	nan zi	2245
+签订	qian ding	2244
+博物馆	bo wu guan	2244
+此刻	ci ke	2243
+不由得	bu you de	2243
+很少	hen shao	2242
+原理	yuan li	2241
+点亮	dian liang	2241
+高原	gao yuan	2240
+引用	yin yong	2240
+大门	da men	2239
+关心	guan xin	2238
+邀请	yao qing	2237
+等于	deng yu	2237
+转身	zhuan shen	2236
+授予	shou yu	2234
+陆军	lu jun	2234
+两者	liang zhe	2233
+水产	shui chan	2232
+一大	yi da	2231
+角度	jiao du	2231
+允许	yun xu	2231
+大多	da duo	2230
+早就	zao jiu	2229
+资产	zi chan	2229
+上级	shang ji	2229
+赶快	gan kuai	2228
+黄河	huang he	2228
+道德	dao de	2228
+眼见	yan jian	2227
+剩下	sheng xia	2227
+说法	shuo fa	2221
+春秋	chun qiu	2220
+电力	dian li	2220
+亿美元	yi mei yuan	2216
+值得	zhi de	2214
+海上	hai shang	2213
+职能	zhi neng	2213
+真实	zhen shi	2213
+改称	gai cheng	2212
+吩咐	fen fu	2211
+学术	xue shu	2210
+品牌	pin pai	2209
+科研	ke yan	2209
+交给	jiao gei	2209
+低声	di sheng	2208
+季节	ji jie	2207
+分类	fen lei	2207
+系列	xi lie	2206
+上市	shang shi	2206
+日益	ri yi	2205
+色彩	se cai	2204
+河北	he bei	2204
+房子	fang zi	2204
 手	shou	2200
 教育	jiao yu	2200
 完全	wan quan	2200
+设有	she you	2197
+微微	wei wei	2197
+放弃	fang qi	2197
+之所以	zhi suo yi	2196
+一会	yi hui	2195
+冠军	guan jun	2193
+此事	ci shi	2192
+选民	xuan min	2191
+万亩	wan mu	2191
+坚决	jian jue	2190
+研究所	yan jiu suo	2187
+远远	yuan yuan	2185
+打算	da suan	2183
+同年	tong nian	2183
+登时	deng shi	2181
+依靠	yi kao	2180
+皇后	huang hou	2179
+协会	xie hui	2178
+这场	zhe chang	2177
+适用	shi yong	2176
+谈判	tan pan	2176
+消费者	xiao fei zhe	2175
+云南	yun nan	2175
+队员	dui yuan	2174
+中共	zhong gong	2173
+太子	tai zi	2171
+当即	dang ji	2168
+个别	ge bie	2167
+仿佛	fang fu	2167
+命运	ming yun	2163
+仙桃	xian tao	2163
+小组	xiao zu	2163
+永乐	yong le	2162
+基金	ji jin	2162
+到达	dao da	2158
+颜色	yan se	2154
+头发	tou fa	2152
+不得不	bu de bu	2152
+投降	tou xiang	2151
+三峡	san xia	2151
 应	ying	2150
 数学	shu xue	2150
 绝对	jue dui	2150
+第四	di si	2150
+陕西	shan xi	2149
+分享	fen xiang	2149
+十堰市	shi yan shi	2148
+表演	biao yan	2148
+上午	shang wu	2148
+黄金	huang jin	2147
+访问	fang wen	2147
+而已	er yi	2146
+地图	di tu	2146
+种植	zhong zhi	2146
+建国	jian guo	2145
+荆州市	jing zhou shi	2145
+动手	dong shou	2145
+一股	yi gu	2145
+有利于	you li yu	2140
+华北	hua bei	2140
+走出	zou chu	2140
+罗马	luo ma	2139
+消失	xiao shi	2136
+周恩来	zhou en lai	2136
+网页	wang ye	2136
+抗战	kang zhan	2136
+追求	zhui qiu	2135
+再说	zai shuo	2135
+大哥	da ge	2134
+露出	lu chu	2132
+卫星	wei xing	2131
+熟悉	shu xi	2129
+动态	dong tai	2129
+今后	jin hou	2128
+人均	ren jun	2128
+流行	liu xing	2127
+合法	he fa	2126
+取出	qu chu	2126
+地势	di shi	2125
+本次	ben ci	2121
+用来	yong lai	2120
+过渡	guo du	2120
+美丽	mei li	2120
+第二次	di er ci	2117
+深刻	shen ke	2116
+向前	xiang qian	2115
+繁殖	fan zhi	2114
+风味	feng wei	2113
+浙江	zhe jiang	2112
+奶奶	nai nai	2110
+地质	di zhi	2108
+每次	mei ci	2106
+这般	zhe ban	2105
+小子	xiao zi	2102
+犯罪	fan zui	2101
 战	zhan	2100
 语文	yu wen	2100
 相对	xiang dui	2100
+老婆	lao po	2100
+午门	wu men	2100
+表达	biao da	2099
+通信	tong xin	2099
+等待	deng dai	2099
+家长	jia zhang	2099
+仔细	zi xi	2098
+最初	zui chu	2098
+遗产	yi chan	2097
+老百姓	lao bai xing	2097
+八年	ba nian	2095
+头上	tou shang	2093
+鱼类	yu lei	2093
+要是	yao shi	2092
+听取	ting qu	2091
+一部	yi bu	2090
+风景	feng jing	2089
+将领	jiang ling	2087
+联合国	lian he guo	2087
+衙门	ya men	2085
+批评	pi ping	2084
+侵略	qin lve	2083
+人民币	ren min bi	2082
+结婚	jie hun	2082
+正义	zheng yi	2080
+社稷	she ji	2079
+所在地	suo zai di	2079
+后者	hou zhe	2078
+门前	men qian	2078
+提名	ti ming	2076
+前进	qian jin	2076
+决策	jue ce	2074
+爹爹	die die	2073
+初期	chu qi	2073
+顺利	shun li	2071
+官兵	guan bing	2071
+最为	zui wei	2067
+袁承志	yuan cheng zhi	2067
+公众	gong zhong	2067
+首页	shou ye	2066
+高速公路	gao su gong lu	2066
+演员	yan yuan	2065
+包含	bao han	2065
+礼部	li bu	2065
+秩序	zhi xu	2064
+根据地	gen ju di	2062
+雷达	lei da	2061
+称号	cheng hao	2061
+广告	guang gao	2060
+编制	bian zhi	2058
+含量	han liang	2058
+客观	ke guan	2057
+股票	gu piao	2057
+贯彻	guan che	2056
+更为	geng wei	2056
+秘书	mi shu	2056
+合并	he bing	2056
+只得	zhi de	2056
+一路	yi lu	2056
+当选	dang xuan	2054
+游戏	you xi	2053
+前来	qian lai	2053
+注重	zhu zhong	2053
 向	xiang	2050
 英语	ying yu	2050
 大概	da gai	2050
+两岸	liang an	2050
+议案	yi an	2049
+激烈	ji lie	2048
+太后	tai hou	2047
+一类	yi lei	2047
+港口	gang kou	2046
+主意	zhu yi	2044
+多么	duo me	2043
+文艺	wen yi	2039
+模型	mo xing	2038
+据说	ju shuo	2038
+埃及	ai ji	2037
+西班牙	xi ban ya	2036
+银鱼	yin yu	2036
+药品	yao pin	2034
+潜艇	qian ting	2034
+主管	zhu guan	2034
+航线	hang xian	2033
+或是	huo shi	2033
+反复	fan fu	2033
+大军	da jun	2032
+观众	guan zhong	2030
+荣誉	rong yu	2030
+无人	wu ren	2029
+一项	yi xiang	2029
+刺激	ci ji	2028
+未必	wei bi	2028
+黄冈	huang gang	2026
+前后	qian hou	2026
+申请	shen qing	2026
+摇头	yao tou	2023
+最新	zui xin	2022
+宋江	song jiang	2022
+宜昌市	yi chang shi	2019
+大师	da shi	2018
+含有	han you	2018
+笔架	bi jia	2018
+本科	ben ke	2017
+绿色	lv se	2015
+主体	zhu ti	2015
+哪些	na xie	2014
+忍不住	ren bu zhu	2008
+得名	de ming	2008
+一套	yi tao	2007
+防御	fang yu	2005
+气温	qi wen	2003
+商人	shang ren	2003
+不用	bu yong	2003
+有限	you xian	2002
 头	tou	2000
 历史	li shi	2000
 也许	ye xu	2000
+流域	liu yu	2000
+中原	zhong yuan	2000
+红军	hong jun	1997
+大清	da qing	1997
+热情	re qing	1996
+自我	zi wo	1996
+将来	jiang lai	1996
+人工	ren gong	1995
+蒋介石	jiang jie shi	1993
+山区	shan qu	1991
+想着	xiang zhe	1990
+味道	wei dao	1990
+各部	ge bu	1990
+制成	zhi cheng	1988
+途径	tu jing	1986
+立法	li fa	1986
+片刻	pian ke	1986
+推广	tui guang	1986
+所在	suo zai	1986
+公安	gong an	1986
+好吃	hao chi	1985
+诗人	shi ren	1983
+省内	sheng nei	1983
+次数	ci shu	1983
 文	wen	1980
 估计	gu ji	1980
+积累	ji lei	1980
+享受	xiang shou	1980
+科学家	ke xue jia	1979
+流动	liu dong	1978
+授权	shou quan	1977
+战役	zhan yi	1977
+四周	si zhou	1977
+没想到	mei xiang dao	1975
+一招	yi zhao	1974
+一根	yi gen	1972
+其次	qi ci	1972
+一齐	yi qi	1967
+预计	yu ji	1966
+治理	zhi li	1965
+地处	di chu	1965
+享有	xiang you	1965
+课程	ke cheng	1965
+皮肤	pi fu	1963
+暂时	zan shi	1963
+经理	jing li	1962
+一层	yi ceng	1962
 体	ti	1960
 感觉	gan jue	1960
+发明	fa ming	1960
+白色	bai se	1959
+战术	zhan shu	1957
+县长	xian zhang	1957
+执政	zhi zheng	1956
+江湖	jiang hu	1956
+对付	dui fu	1956
+君主	jun zhu	1954
+出于	chu yu	1951
+走进	zou jin	1951
+姐姐	jie jie	1951
 音乐	yin yue	1950
+万公顷	wan gong qing	1950
+出身	chu shen	1949
+内阁	nei ge	1949
+排列	pai lie	1948
+冲突	chong tu	1948
+党中央	dang zhong yang	1948
+骑兵	qi bing	1947
+战国	zhan guo	1947
+夫妇	fu fu	1943
+军人	jun ren	1942
+袁世凯	yuan shi kai	1942
+少女	shao nv	1942
 政	zheng	1940
 印象	yin xiang	1940
+显著	xian zhu	1938
+太平洋	tai ping yang	1938
+全世界	quan shi jie	1938
+报纸	bao zhi	1937
+投诉	tou su	1937
+之际	zhi ji	1937
+校园	xiao yuan	1934
+婚姻	hun yin	1934
+落后	luo hou	1933
+人人	ren ren	1933
+黄石	huang shi	1931
+物理	wu li	1931
+长沙	chang sha	1930
+就算	jiu suan	1930
+路上	lu shang	1929
+商量	shang liang	1929
+只怕	zhi pa	1926
+不许	bu xu	1926
+激动	ji dong	1925
+大街	da jie	1923
+山西	shan xi	1923
+读者	du zhe	1922
+政协	zheng xie	1922
+古老	gu lao	1922
+企图	qi tu	1922
 美	mei	1920
 态度	tai du	1920
+能量	neng liang	1920
+污染	wu ran	1920
+工艺	gong yi	1920
+身份	shen fen	1920
+声明	sheng ming	1919
+做到	zuo dao	1918
+协定	xie ding	1917
+大典	da dian	1916
+纪念	ji nian	1914
+这话	zhe hua	1913
+现有	xian you	1912
+总面积	zong mian ji	1912
+养殖	yang zhi	1910
+主题	zhu ti	1909
+海外	hai wai	1908
+新疆	xin jiang	1908
+简介	jian jie	1907
+伊拉克	yi la ke	1907
+扩展	kuo zhan	1907
+汉白玉	han bai yu	1904
+到来	dao lai	1904
+盆地	pen di	1903
+地震	di zhen	1902
+正好	zheng hao	1901
+降水量	jiang shui liang	1901
 相	xiang	1900
 电影	dian ying	1900
 意见	yi jian	1900
+联盟	lian meng	1897
+四年	si nian	1897
+探索	tan suo	1896
+一度	yi du	1896
+富有	fu you	1896
+不够	bu gou	1895
+函数	han shu	1893
+主力	zhu li	1891
+胡秉宸	hu bing chen	1890
+图案	tu an	1890
+即将	ji jiang	1890
+面试	mian shi	1889
+万岁	wan sui	1889
+好好	hao hao	1888
+中华民族	zhong hua min zu	1888
+学会	xue hui	1887
+保险	bao xian	1885
+学位	xue wei	1884
+指示	zhi shi	1883
+王国	wang guo	1882
+信心	xin xin	1881
 见	jian	1880
 想法	xiang fa	1880
+储量	chu liang	1880
+要素	yao su	1880
+眼泪	yan lei	1880
+调节	tiao jie	1879
+俄国	e guo	1879
+情形	qing xing	1876
+感受	gan shou	1875
+气氛	qi fen	1875
+呼吸	hu xi	1874
+李鸿章	li hong zhang	1874
+半天	ban tian	1874
+修建	xiu jian	1873
+供应	gong ying	1872
+钢铁	gang tie	1869
+建有	jian you	1869
+组合	zu he	1868
+气体	qi ti	1868
+爱情	ai qing	1867
+自主	zi zhu	1866
+赶紧	gan jin	1865
+丝毫	si hao	1865
+提醒	ti xing	1863
+抵触	di chu	1863
+地带	di dai	1863
+紧急	jin ji	1863
+透露	tou lu	1861
+参考	can kao	1861
 被	bei	1860
 思路	si lu	1860
+西藏	xi zang	1860
+江西	jiang xi	1859
+佛教	fo jiao	1859
+洞庭湖	dong ting hu	1858
+进程	jin cheng	1856
+测量	ce liang	1856
+坐下	zuo xia	1856
+延伸	yan shen	1854
+热带	re dai	1853
+发动机	fa dong ji	1853
+十五	shi wu	1853
+禁止	jin zhi	1851
 旅游	lv you	1850
+继承	ji cheng	1850
+有力	you li	1849
+领袖	ling xiu	1849
+第二天	di er tian	1849
+西安	xi an	1847
+资本家	zi ben jia	1847
+循环	xun huan	1847
+兴奋	xing fen	1847
+武昌区	wu chang qu	1845
+近代	jin dai	1845
+事项	shi xiang	1845
+初中	chu zhong	1844
+表决	biao jue	1843
+友好	you hao	1842
+可见	ke jian	1842
+两只	liang zhi	1841
 利	li	1840
 逻辑	luo ji	1840
+足够	zu gou	1840
+总数	zong shu	1840
+希腊	xi la	1840
+做好	zuo hao	1840
+男性	nan xing	1838
+常见	chang jian	1837
+形态	xing tai	1836
+后期	hou qi	1835
+无不	wu bu	1834
+大叫	da jiao	1834
+讲话	jiang hua	1834
+连接	lian jie	1833
+收费	shou fei	1833
+提到	ti dao	1832
+症状	zheng zhuang	1829
+截止	jie zhi	1829
+吴三桂	wu san gui	1828
+记得	ji de	1827
+检察	jian cha	1825
+东京	dong jing	1825
+高新技术	gao xin ji shu	1822
+颁布	ban bu	1822
 什	shen	1820
 原因	yuan yin	1820
+几次	ji ci	1820
+详细	xiang xi	1819
+返回	fan hui	1816
+前往	qian wang	1816
+司法	si fa	1816
+大力	da li	1815
+战斗机	zhan dou ji	1814
+怀疑	huai yi	1814
+开国	kai guo	1814
+优质	you zhi	1814
+与其	yu qi	1813
+性格	xing ge	1812
+影片	ying pian	1810
+大批	da pi	1810
+不如	bu ru	1810
+手指	shou zhi	1808
+司令	si ling	1805
+提升	ti sheng	1804
+总量	zong liang	1804
+码头	ma tou	1803
+构造	gou zao	1802
+总体	zong ti	1802
 二	er	1800
 美食	mei shi	1800
 理由	li you	1800
+场所	chang suo	1795
+网上	wang shang	1794
+朱元璋	zhu yuan zhang	1794
+看法	kan fa	1792
+一回	yi hui	1792
+房间	fang jian	1790
+不让	bu rang	1788
+说完	shuo wan	1787
+毫无	hao wu	1786
+黑暗	hei an	1784
+顺治	shun zhi	1784
+职位	zhi wei	1783
+丘陵	qiu ling	1782
+随时	sui shi	1782
+自从	zi cong	1782
+之类	zhi lei	1781
 等	deng	1780
 条件	tiao jian	1780
+临床	lin chuang	1779
+正门	zheng men	1778
+之内	zhi nei	1778
+政党	zheng dang	1777
+任职	ren zhi	1776
+留在	liu zai	1775
+指标	zhi biao	1775
+董事会	dong shi hui	1772
+更好	geng hao	1772
+悠久	you jiu	1772
+市区	shi qu	1771
+县市	xian shi	1770
+爸爸	ba ba	1768
+辐射	fu she	1766
+总产值	zong chan zhi	1766
+兵力	bing li	1766
+杂志	za zhi	1765
+确立	que li	1764
+光绪	guang xu	1764
+总督	zong du	1762
+中华	zhong hua	1762
+保留	bao liu	1761
 产	chan	1760
 情况	qing kuang	1760
+私人	si ren	1760
+相继	xiang ji	1760
+局部	ju bu	1758
+小心	xiao xin	1758
+变革	bian ge	1758
+沉重	chen zhong	1758
+谈话	tan hua	1755
+景点	jing dian	1755
+木材	mu cai	1754
+乾隆	qian long	1754
+所属	suo shu	1753
+当前	dang qian	1753
+最低	zui di	1751
+予以	yu yi	1751
 运动	yun dong	1750
+当真	dang zhen	1748
+合适	he shi	1748
+此人	ci ren	1747
+镇压	zhen ya	1745
+灵魂	ling hun	1744
+扩张	kuo zhang	1743
+选手	xuan shou	1742
+分裂	fen lie	1742
+两天	liang tian	1742
+生气	sheng qi	1741
+主义	zhu yi	1741
 或	huo	1740
 状态	zhuang tai	1740
+江泽民	jiang ze min	1740
+将士	jiang shi	1740
+结论	jie lun	1739
+出售	chu shou	1739
+密度	mi du	1738
+轨道	gui dao	1737
+曹操	cao cao	1737
+忘记	wang ji	1737
+一对	yi dui	1736
+无数	wu shu	1736
+李高成	li gao cheng	1735
+个体	ge ti	1735
+姑姑	gu gu	1734
+高手	gao shou	1734
+决心	jue xin	1734
+草原	cao yuan	1733
+出入	chu ru	1732
+受伤	shou shang	1731
+信号	xin hao	1731
+无产阶级	wu chan jie ji	1731
+品德	pin de	1729
+教主	jiao zhu	1727
+一遍	yi bian	1727
+伸出	shen chu	1725
+老爷	lao ye	1724
+共和国	gong he guo	1723
+上涨	shang zhang	1723
+迎接	ying jie	1722
+像是	xiang shi	1722
 新	xin	1720
 环境	huan jing	1720
+尊重	zun zhong	1718
+安装	an zhuang	1718
+腐败	fu bai	1714
+引进	yin jin	1713
+不论	bu lun	1711
+把握	ba wo	1710
+鼓励	gu li	1709
+随州	sui zhou	1709
+人群	ren qun	1709
+专题	zhuan ti	1707
+差别	cha bie	1705
+外资	wai zi	1704
+千万	qian wan	1703
+有没有	you mei you	1702
+依法	yi fa	1702
 己	ji	1700
 跑步	pao bu	1700
 背景	bei jing	1700
+地点	di dian	1700
+简直	jian zhi	1699
+国家机关	guo jia ji guan	1699
+命名	ming ming	1699
+始建	shi jian	1699
+慈禧	ci xi	1697
+何况	he kuang	1697
+有机	you ji	1697
+较为	jiao wei	1695
+被迫	bei po	1694
+读书	du shu	1693
+行政区	xing zheng qu	1692
+各省	ge sheng	1692
+领土	ling tu	1691
+倾向	qing xiang	1691
+有权	you quan	1690
+频率	pin lv	1690
+战胜	zhan sheng	1690
+病毒	bing du	1688
+布局	bu ju	1688
+黑色	hei se	1686
+生成	sheng cheng	1686
+传来	chuan lai	1686
+输出	shu chu	1685
+言语	yan yu	1685
+一处	yi chu	1685
+军阀	jun fa	1684
+荷兰	he lan	1683
+一下子	yi xia zi	1683
+黄石市	huang shi shi	1682
+洛阳	luo yang	1682
+想象	xiang xiang	1681
 制	zhi	1680
 过程	guo cheng	1680
+特产	te chan	1680
+就要	jiu yao	1680
+在内	zai nei	1680
+二年	er nian	1680
+陛下	bi xia	1678
+自行	zi xing	1678
+周期	zhou qi	1678
+科学技术	ke xue ji shu	1677
+军官	jun guan	1675
+岗位	gang wei	1675
+实验室	shi yan shi	1675
+城乡	cheng xiang	1671
+办事	ban shi	1670
+退出	tui chu	1669
+沉默	chen mo	1669
+法院	fa yuan	1668
+宇宙	yu zhou	1668
+指数	zhi shu	1668
+当中	dang zhong	1668
+诏书	zhao shu	1666
+分离	fen li	1666
+单独	dan du	1665
+消除	xiao chu	1664
+工作人员	gong zuo ren yuan	1664
+如同	ru tong	1664
+原子	yuan zi	1664
+剩余价值	sheng yu jia zhi	1664
+照片	zhao pian	1663
+意味着	yi wei zhe	1662
 身	shen	1660
 步骤	bu zhou	1660
+鄂西	e xi	1660
+接待	jie dai	1660
+一顿	yi dun	1660
+胸口	xiong kou	1659
+组成部分	zu cheng bu fen	1659
+竟是	jing shi	1659
+选出	xuan chu	1658
+牺牲	xi sheng	1658
+民政	min zheng	1658
+婆婆	po po	1656
+流通股	liu tong gu	1655
+文库	wen ku	1655
+身后	shen hou	1655
+布置	bu zhi	1654
+有利	you li	1653
+一身	yi shen	1653
+嘉靖	jia jing	1652
+描述	miao shu	1651
+他人	ta ren	1651
 咖啡	ka fei	1650
+混合	hun he	1649
+顿时	dun shi	1649
+原有	yuan you	1649
+感染	gan ran	1647
+障碍	zhang ai	1645
+桌上	zhuo shang	1644
+神色	shen se	1643
+一日	yi ri	1643
+签署	qian shu	1642
+收拾	shou shi	1641
+基督教	ji du jiao	1641
 果	guo	1640
 细节	xi jie	1640
+大厅	da ting	1640
+占有	zhan you	1639
+加大	jia da	1639
+故意	gu yi	1639
+下岗	xia gang	1638
+院子	yuan zi	1637
+唐代	tang dai	1637
+亚热带	ya re dai	1636
+合成	he cheng	1635
+脑袋	nao dai	1634
+城里	cheng li	1633
+代替	dai ti	1632
+历代	li dai	1631
+五一	wu yi	1631
+般的	ban de	1631
+两条	liang tiao	1631
+正阳门	zheng yang men	1629
+常用	chang yong	1629
+不见	bu jian	1628
+询问	xun wen	1628
+示威	shi wei	1628
+目录	mu lu	1628
+排名	pai ming	1628
+伦敦	lun dun	1627
+长老	zhang lao	1624
 加	jia	1620
 重点	zhong dian	1620
+哪儿	na er	1619
+住房	zhu fang	1617
+球队	qiu dui	1614
+分成	fen cheng	1614
+反抗	fan kang	1611
+半个	ban ge	1611
+转过	zhuan guo	1610
+能源	neng yuan	1610
+旅行社	lv xing she	1610
+反动	fan dong	1610
+批判	pi pan	1609
+昨日	zuo ri	1608
+思维	si wei	1606
+得以	de yi	1606
+冷笑	leng xiao	1606
+好处	hao chu	1605
+那天	na tian	1604
 西	xi	1600
 奶茶	nai cha	1600
 难点	nan dian	1600
+为何	wei he	1599
+思考	si kao	1598
+攻关	gong guan	1596
+遭受	zao shou	1595
+夫妻	fu qi	1595
+教训	jiao xun	1591
+适宜	shi yi	1590
+大夫	da fu	1590
+武林	wu lin	1589
+展示	zhan shi	1589
+门户	men hu	1587
+投资者	tou zi zhe	1587
+三分	san fen	1587
+千步	qian bu	1586
+愤怒	fen nu	1584
+意外	yi wai	1584
+起身	qi shen	1582
+深处	shen chu	1582
+当局	dang ju	1581
+城镇	cheng zhen	1581
+沙漠	sha mo	1581
 斯	si	1580
 亮点	liang dian	1580
+指着	zhi zhe	1580
+郧阳	yun yang	1579
+提前	ti qian	1579
+青岛	qing dao	1578
+紧紧	jin jin	1578
+评论	ping lun	1578
+见面	jian mian	1578
+消灭	xiao mie	1578
+赋予	fu yu	1575
+节目	jie mu	1575
+效益	xiao yi	1575
+懂得	dong de	1575
+水中	shui zhong	1574
+物资	wu zi	1573
+只不过	zhi bu guo	1573
+正当	zheng dang	1572
+宫女	gong nv	1572
+内地	nei di	1572
+福建	fu jian	1570
+尽量	jin liang	1570
+转向	zhuan xiang	1568
+戏剧	xi ju	1568
+一门	yi men	1566
+土司	tu si	1565
+孙中山	sun zhong shan	1564
+策略	ce lve	1563
+中期	zhong qi	1562
+体内	ti nei	1562
+以便	yi bian	1561
 月	yue	1560
 优点	you dian	1560
+反正	fan zheng	1560
+急忙	ji mang	1559
+彼此	bi ci	1559
+普查	pu cha	1558
+夺取	duo qu	1558
+江汉平原	jiang han ping yuan	1557
+引导	yin dao	1556
+创办	chuang ban	1556
+麋鹿	mi lu	1555
+尸体	shi ti	1555
+照顾	zhao gu	1553
+局长	ju zhang	1553
+暗暗	an an	1552
+模样	mu yang	1552
 火锅	huo guo	1550
+陆续	lu xu	1550
+无疑	wu yi	1550
+抗日战争	kang ri zhan zheng	1550
+如下	ru xia	1550
+城门	cheng men	1550
+口味	kou wei	1550
+荆门	jing men	1548
+请求	qing qiu	1547
+林区	lin qu	1547
+妹妹	mei mei	1547
+兴建	xing jian	1546
+不变	bu bian	1546
+主持人	zhu chi ren	1545
+说出	shuo chu	1544
+日前	ri qian	1543
+城内	cheng nei	1542
+汉子	han zi	1542
+办理	ban li	1542
+争夺	zheng duo	1542
+上下	shang xia	1542
+耳朵	er duo	1541
+名叫	ming jiao	1541
 话	hua	1540
 缺点	que dian	1540
+施工	shi gong	1540
+释放	shi fang	1539
+水面	shui mian	1538
+得知	de zhi	1538
+的确	di que	1536
+同比	tong bi	1536
+高等	gao deng	1535
+发起	fa qi	1535
+人力	ren li	1535
+乡村	xiang cun	1535
+开辟	kai pi	1533
+通道	tong dao	1532
+明星	ming xing	1532
+口径	kou jing	1532
+大都	da du	1532
+主权	zhu quan	1532
+战机	zhan ji	1531
+群岛	qun dao	1530
+凡是	fan shi	1530
+防空	fang kong	1524
+车程	che cheng	1524
+老子	lao zi	1524
+刑部	xing bu	1523
+效应	xiao ying	1521
+黄色	huang se	1521
+既有	ji you	1521
 合	he	1520
 风险	feng xian	1520
+神农架	shen nong jia	1520
+宫殿	gong dian	1520
+义和团	yi he tuan	1520
+联赛	lian sai	1519
+没什么	mei shen me	1518
+侦察	zhen cha	1517
+一方	yi fang	1516
+神秘	shen mi	1515
+走上	zou shang	1514
+节日	jie ri	1513
+导演	dao yan	1513
+前者	qian zhe	1513
+京城	jing cheng	1513
+服从	fu cong	1512
+官军	guan jun	1511
+官吏	guan li	1510
+孝感	xiao gan	1510
+国土	guo tu	1510
+一代	yi dai	1510
+整顿	zheng dun	1509
+低于	di yu	1509
+以北	yi bei	1509
+蛋白质	dan bai zhi	1506
+经典	jing dian	1506
+示范区	shi fan qu	1506
+考研	kao yan	1505
+考核	kao he	1504
+脚步	jiao bu	1503
+当初	dang chu	1503
+又名	you ming	1503
+棋盘	qi pan	1501
 回	hui	1500
 微信	wei xin	1500
 机会	ji hui	1500
+阿哥	a ge	1499
+光荣	guang rong	1499
+陈家洛	chen jia luo	1499
+南海	nan hai	1499
+季度	ji du	1498
+连忙	lian mang	1497
+蔬菜	shu cai	1497
+黑鱼	hei yu	1496
+也好	ye hao	1496
+繁荣	fan rong	1494
+内心	nei xin	1494
+下令	xia ling	1493
+覆盖	fu gai	1491
+缓缓	huan huan	1491
+历来	li lai	1491
+鱼肚	yu du	1491
+爷爷	ye ye	1491
+会上	hui shang	1490
+即便	ji bian	1489
+上年	shang nian	1489
+不免	bu mian	1488
+权威	quan wei	1487
+进士	jin shi	1487
+长剑	chang jian	1485
+庄严	zhuang yan	1485
+聪明	cong ming	1483
+全都	quan dou	1483
+加拿大	jia na da	1483
+特定	te ding	1482
+围绕	wei rao	1481
 特	te	1480
 支付宝	zhi fu bao	1480
 挑战	tiao zhan	1480
+本质	ben zhi	1480
+小小的	xiao xiao de	1478
+麻烦	ma fan	1476
+义务	yi wu	1476
+论述	lun shu	1475
+床上	chuang shang	1475
+平面	ping mian	1475
+随便	sui bian	1474
+航海	hang hai	1474
+一颗	yi ke	1473
+一个个	yi ge ge	1473
+北京大学	bei jing da xue	1471
+澳大利亚	ao da li ya	1471
+线路	xian lu	1469
+表情	biao qing	1468
+代码	dai ma	1468
+精彩	jing cai	1467
+桌子	zhuo zi	1467
+诞生	dan sheng	1466
+南京市	nan jing shi	1466
+收购	shou gou	1465
+课题	ke ti	1464
+足球	zu qiu	1462
+河道	he dao	1462
+以色列	yi se lie	1462
+意志	yi zhi	1461
 代	dai	1460
 快递	kuai di	1460
 压力	ya li	1460
+种子	zhong zi	1460
+旅游区	lv you qu	1460
+概况	gai kuang	1459
+一群	yi qun	1458
+不停	bu ting	1457
+瞧瞧	qiao qiao	1456
+回族	hui zu	1456
+万美元	wan mei yuan	1456
+近日	jin ri	1455
+生产力	sheng chan li	1455
+正要	zheng yao	1455
+想要	xiang yao	1454
+仅次于	jin ci yu	1454
+当日	dang ri	1454
+舞蹈	wu dao	1453
+不下	bu xia	1453
+汉族	han zu	1452
+干涉	gan she	1452
+声响	sheng xiang	1452
+中国队	zhong guo dui	1452
+岩石	yan shi	1451
+辛亥革命	xin hai ge ming	1450
+入侵	ru qin	1450
+职司	zhi si	1449
+双眼	shuang yan	1449
+总部	zong bu	1448
+沿革	yan ge	1447
+并未	bing wei	1447
+不住	bu zhu	1447
+进展	jin zhan	1446
+热闹	re nao	1446
+派出	pai chu	1446
+部落	bu luo	1445
+为首	wei shou	1445
+翻译	fan yi	1444
+巩固	gong gu	1442
+创建	chuang jian	1442
+预防	yu fang	1441
 内	nei	1440
 外卖	wai mai	1440
 动力	dong li	1440
+所长	suo zhang	1440
+形状	xing zhuang	1440
+祭祀	ji si	1440
+预测	yu ce	1439
+改名	gai ming	1439
+便宜	pian yi	1439
+等级	deng ji	1436
+各位	ge wei	1436
+眼光	yan guang	1435
+相连	xiang lian	1435
+海藻	hai zao	1434
+取代	qu dai	1434
+评为	ping wei	1432
+汉口	han kou	1432
+宣告	xuan gao	1432
+东汉	dong han	1432
+混乱	hun luan	1431
+列入	lie ru	1431
+嘴里	zui li	1430
+极其	ji qi	1429
+名牌	ming pai	1429
+老太太	lao tai tai	1428
+支援	zhi yuan	1428
+庆典	qing dian	1428
+太空	tai kong	1427
+爆炸	bao zha	1426
+基层	ji ceng	1426
+神经	shen jing	1426
+王琦瑶	wang qi yao	1426
+更名	geng ming	1425
+深深	shen shen	1424
+大致	da zhi	1421
+业绩	ye ji	1421
 信	xin	1420
 高铁	gao tie	1420
 效率	xiao lv	1420
+天地	tian di	1419
+冲击	chong ji	1416
+信任	xin ren	1416
+玻璃	bo li	1416
+基因	ji yin	1416
+部位	bu wei	1415
+遵守	zun shou	1413
+平方米	ping fang mi	1413
+场合	chang he	1413
+舞台	wu tai	1412
+人选	ren xuan	1412
+满脸	man lian	1411
+轻松	qing song	1411
+打破	da po	1411
+出生	chu sheng	1411
+参观	can guan	1410
+悬挂	xuan gua	1409
+委托	wei tuo	1409
+万平方米	wan ping fang mi	1409
+研发	yan fa	1408
+师傅	shi fu	1408
+局势	ju shi	1406
+任命	ren ming	1402
 表	biao	1400
 飞机	fei ji	1400
 质量	zhi liang	1400
+赶到	gan dao	1400
+步兵	bu bing	1400
+确保	que bao	1399
+市委	shi wei	1398
+神情	shen qing	1397
+热烈	re lie	1397
+带有	dai you	1397
+航运	hang yun	1396
+学说	xue shuo	1396
+南路	nan lu	1396
+光华	guang hua	1396
+三级	san ji	1396
+血液	xue ye	1395
+精品	jing pin	1394
+依次	yi ci	1394
+俱乐部	ju le bu	1393
+损害	sun hai	1392
+城墙	cheng qiang	1392
+图册	tu ce	1392
+鲜血	xian xue	1391
+石头	shi tou	1389
+李莫愁	li mo chou	1389
+集合	ji he	1388
+平日	ping ri	1388
+缺少	que shao	1387
+水力	shui li	1387
+剑法	jian fa	1387
+以往	yi wang	1387
+可怕	ke pa	1386
+兴起	xing qi	1386
+全长	quan zhang	1386
+侍卫	shi wei	1386
+理性	li xing	1385
+负担	fu dan	1384
+共和	gong he	1384
+那儿	na er	1384
+知识分子	zhi shi fen zi	1383
+直升机	zhi sheng ji	1383
+特性	te xing	1383
+平静	ping jing	1383
+代理	dai li	1383
+频繁	pin fan	1382
+手臂	shou bi	1381
+州长	zhou zhang	1381
 化	hua	1380
 地铁	di tie	1380
 成本	cheng ben	1380
+话题	hua ti	1380
+人间	ren jian	1379
+每日	mei ri	1378
+不良	bu liang	1378
+日月	ri yue	1378
+手上	shou shang	1378
+会见	hui jian	1378
+配套	pei tao	1377
+生产总值	sheng chan zong zhi	1375
+街头	jie tou	1374
+号称	hao cheng	1374
+不该	bu gai	1374
+拿出	na chu	1373
+这时候	zhe shi hou	1372
+一口气	yi kou qi	1372
+维生素	wei sheng su	1372
+边缘	bian yuan	1371
+整理	zheng li	1371
+深度	shen du	1369
+城中	cheng zhong	1368
+屋里	wu li	1367
+大气	da qi	1366
+为止	wei zhi	1366
+眼下	yan xia	1364
+姓名	xing ming	1364
+观看	guan kan	1363
+年轻人	nian qing ren	1363
+宋代	song dai	1363
+原本	yuan ben	1363
+通往	tong wang	1361
+漂亮	piao liang	1361
+推行	tui xing	1361
+却说	que shuo	1361
 老	lao	1360
 医院	yi yuan	1360
 预算	yu suan	1360
+画家	hua jia	1360
+携带	xie dai	1360
+广播	guang bo	1360
+对待	dui dai	1360
+那位	na wei	1360
+公告	gong gao	1360
+本地	ben di	1359
+帝王	di wang	1359
+家族	jia zu	1359
+法制	fa zhi	1358
+负责制	fu ze zhi	1357
+一头	yi tou	1357
+一副	yi fu	1357
+明日	ming ri	1356
+说不定	shuo bu ding	1355
+法庭	fa ting	1355
+元素	yuan su	1355
+视为	shi wei	1354
+山脉	shan mai	1354
+车辆	che liang	1353
+聚集	ju ji	1353
+澳门	ao men	1353
+侵略者	qin lve zhe	1353
+支配	zhi pei	1353
+信仰	xin yang	1352
+上海市	shang hai shi	1352
+炮弹	pao dan	1351
+相当于	xiang dang yu	1348
+可怜	ke lian	1348
+陷入	xian ru	1344
+面向	mian xiang	1343
+前辈	qian bei	1343
+经费	jing fei	1341
+渔业	yu ye	1341
+无比	wu bi	1341
+大米	da mi	1341
 给	gei	1340
 银行	yin hang	1340
 收益	shou yi	1340
+清朝	qing chao	1340
+省直	sheng zhi	1339
+总经理	zong jing li	1339
+带领	dai ling	1337
+沿岸	yan an	1336
+抬头	tai tou	1336
+回国	hui guo	1336
+关闭	guan bi	1336
+请愿	qing yuan	1335
+情报	qing bao	1334
+摆脱	bai tuo	1333
+国内外	guo nei wai	1333
+藏族	zang zu	1332
+承诺	cheng nuo	1332
+外贸	wai mao	1332
+手法	shou fa	1331
+事儿	shi er	1331
+两名	liang ming	1331
+送到	song dao	1330
+绘画	hui hua	1329
+宫中	gong zhong	1329
+贫困	pin kun	1327
+装甲	zhuang jia	1327
+心头	xin tou	1327
+利害	li hai	1327
+不满	bu man	1326
+纤维	xian wei	1325
+街上	jie shang	1323
+湖南省	hu nan sheng	1323
+伊斯兰教	yi si lan jiao	1323
+亲兵	qin bing	1323
+世上	shi shang	1323
+火箭	huo jian	1322
+服装	fu zhuang	1322
+何必	he bi	1322
+论文	lun wen	1321
 世	shi	1320
 超市	chao shi	1320
 价值	jia zhi	1320
+江夏	jiang xia	1320
+射击	she ji	1320
+哪个	na ge	1320
+协助	xie zhu	1319
+党员	dang yuan	1319
+那边	na bian	1318
+媳妇	xi fu	1318
+房屋	fang wu	1317
+器官	qi guan	1315
+角色	jue se	1314
+抵抗	di kang	1313
+东湖	dong hu	1313
+安徽	an hui	1311
+哈哈	ha ha	1311
+省委	sheng wei	1310
+二级	er ji	1310
+通用	tong yong	1309
+恩施	en shi	1309
+增加值	zeng jia zhi	1309
+不幸	bu xing	1309
+阿拉伯	a la bo	1308
+水系	shui xi	1308
+改建	gai jian	1308
+干净	gan jing	1308
+工匠	gong jiang	1308
+五个	wu ge	1308
+当作	dang zuo	1307
+十八年	shi ba nian	1307
+渠道	qu dao	1303
+当今	dang jin	1303
+天天	tian tian	1303
+遭遇	zao yu	1302
+我军	wo jun	1302
+古墓	gu mu	1301
 位	wei	1300
 酒店	jiu dian	1300
 意义	yi yi	1300
+达成	da cheng	1299
+接过	jie guo	1299
+或许	huo xu	1298
+天空	tian kong	1298
+什么样	shen me yang	1298
+才能	cai neng	1296
+管辖	guan xia	1295
+市场经济	shi chang jing ji	1295
+名城	ming cheng	1295
+中外	zhong wai	1295
+能否	neng fou	1294
+扩建	kuo jian	1294
+子女	zi nv	1294
+马朝旭	ma chao xu	1293
+采购	cai gou	1293
+职责	zhi ze	1292
+个个	ge ge	1292
+兵刃	bing ren	1291
+首领	shou ling	1290
+议事	yi shi	1290
+鱼苗	yu miao	1289
+舰队	jian dui	1289
+感动	gan dong	1289
+老者	lao zhe	1288
+光芒	guang mang	1288
+食用	shi yong	1286
+封锁	feng suo	1286
+可用	ke yong	1285
+疼痛	teng tong	1284
+尽快	jin kuai	1283
+买卖	mai mai	1283
+选拔	xuan ba	1282
+舆论	yu lun	1281
+武装力量	wu zhuang li liang	1281
 次	ci	1280
 密码	mi ma	1280
 作用	zuo yong	1280
+重复	chong fu	1280
+人为	ren wei	1280
+欣赏	xin shang	1278
+大学士	da xue shi	1278
+回过	hui guo	1278
+律师	lv shi	1277
+行省	xing sheng	1276
+号召	hao zhao	1276
+定义	ding yi	1274
+名单	ming dan	1274
+财务	cai wu	1274
+一辈子	yi bei zi	1273
+景观	jing guan	1270
+不利	bu li	1270
+莫斯科	mo si ke	1269
+宣言	xuan yan	1269
+十五年	shi wu nian	1269
+研究生	yan jiu sheng	1268
+边界	bian jie	1267
+经济特区	jing ji te qu	1267
+比重	bi zhong	1266
+政治部	zheng zhi bu	1265
+人民公社	ren min gong she	1265
+互联网	hu lian wang	1265
+阵地	zhen di	1264
+群体	qun ti	1264
+总裁	zong cai	1264
+内战	nei zhan	1264
+内外	nei wai	1264
+一个月	yi ge yue	1264
+脖子	bo zi	1263
+登记	deng ji	1263
+启动	qi dong	1263
+免费	mian fei	1263
+十三	shi san	1261
 度	du	1260
 账号	zhang hao	1260
 效果	xiao guo	1260
+点点头	dian dian tou	1260
+美术	mei shu	1259
+司令部	si ling bu	1259
+立时	li shi	1258
+孝感市	xiao gan shi	1258
+奠定	dian ding	1257
+复习	fu xi	1257
+地形	di xing	1254
+公子	gong zi	1254
+黄冈市	huang gang shi	1253
+树立	shu li	1253
+技艺	ji yi	1253
+对抗	dui kang	1253
+递增	di zeng	1252
+自觉	zi jue	1252
+增多	zeng duo	1252
+匾额	bian e	1252
+演变	yan bian	1251
+杀人	sha ren	1251
+伤害	shang hai	1251
+指挥部	zhi hui bu	1250
+皇家	huang jia	1249
+屋子	wu zi	1249
+船舶	chuan bo	1247
+民众	min zhong	1247
+生理	sheng li	1246
+代表团	dai biao tuan	1246
+乃是	nai shi	1246
+查看	cha kan	1243
+鼻子	bi zi	1241
+力度	li du	1241
 门	men	1240
 验证码	yan zheng ma	1240
 影响	ying xiang	1240
+出土	chu tu	1240
+其间	qi jian	1239
+危害	wei hai	1236
+截至	jie zhi	1235
+列车	lie che	1235
+上游	shang you	1235
+基于	ji yu	1232
+呈现	cheng xian	1231
+领先	ling xian	1230
+过于	guo yu	1230
+球员	qiu yuan	1227
+时机	shi ji	1227
+军民	jun min	1227
+情景	qing jing	1226
+野生	ye sheng	1224
+物体	wu ti	1224
+测定	ce ding	1224
+工部	gong bu	1224
+高于	gao yu	1222
+后果	hou guo	1222
+事故	shi gu	1222
+健全	jian quan	1221
 任	ren	1220
 模糊音	mo hu yin	1220
 关系	guan xi	1220
+兵团	bing tuan	1220
+胡同	hu tong	1218
+封闭	feng bi	1218
+治安	zhi an	1217
+变动	bian dong	1217
+决赛	jue sai	1217
+背上	bei shang	1216
+犯人	fan ren	1216
+一双	yi shuang	1216
+差距	cha ju	1215
+纽约	niu yue	1214
+紫禁城	zi jin cheng	1214
+肿瘤	zhong liu	1213
+微软	wei ruan	1213
+答案	da an	1212
+建筑群	jian zhu qun	1212
+低头	di tou	1212
+月份	yue fen	1211
+蒙古族	meng gu zu	1210
+火山	huo shan	1210
+刘备	liu bei	1210
+桥梁	qiao liang	1208
+权益	quan yi	1208
+正中	zheng zhong	1207
+添加	tian jia	1205
+提议	ti yi	1205
+弟兄	di xiong	1205
+官方	guan fang	1205
+初级	chu ji	1205
+全党	quan dang	1204
+风光	feng guang	1203
+抑制	yi zhi	1202
+家中	jia zhong	1202
+信用	xin yong	1202
+施行	shi xing	1201
 常	chang	1200
 防误触	fang wu chu	1200
 联系	lian xi	1200
+饮食	yin shi	1199
+地主	di zhu	1199
+开创	kai chuang	1198
+大将	da jiang	1196
+大国	da guo	1196
+边境	bian jing	1195
+高大	gao da	1194
+等候	deng hou	1194
+晶体	jing ti	1194
+境界	jing jie	1194
+几种	ji zhong	1194
+肚子	du zi	1193
+罢了	ba le	1193
+自成	zi cheng	1193
+打倒	da dao	1193
+五代	wu dai	1192
+辖区	xia qu	1191
+旁人	pang ren	1189
+名额	ming e	1189
+这方面	zhe fang mian	1187
+肌肉	ji rou	1187
+商议	shang yi	1187
+层次	ceng ci	1186
+此处	ci chu	1185
+广西	guang xi	1185
+各人	ge ren	1185
+推翻	tui fan	1184
+半晌	ban shang	1183
+毫不	hao bu	1182
+模拟	mo ni	1182
+支柱	zhi zhu	1181
 先	xian	1180
 深色模式	shen se mo shi	1180
 区别	qu bie	1180
+玉米	yu mi	1180
+周边	zhou bian	1180
+不顾	bu gu	1180
+奴才	nu cai	1179
+生意	sheng yi	1177
+次日	ci ri	1177
+传递	chuan di	1177
+精华	jing hua	1175
+波斯	bo si	1175
+口号	kou hao	1174
+占据	zhan ju	1174
+出门	chu men	1174
+年初	nian chu	1173
+南非	nan fei	1173
+诊断	zhen duan	1172
+张无忌	zhang wu ji	1172
+华表	hua biao	1172
+公社	gong she	1172
+名片	ming pian	1171
+感谢	gan xie	1168
+标语	biao yu	1168
+善于	shan yu	1166
+脱离	tuo li	1165
+景区	jing qu	1165
+必定	bi ding	1165
+老人家	lao ren jia	1162
+何处	he chu	1162
+团长	tuan zhang	1161
 海	hai	1160
 浅色模式	qian se mo shi	1160
 差异	cha yi	1160
+文献	wen xian	1160
+化石	hua shi	1160
+输入	shu ru	1159
+师兄	shi xiong	1159
+沿着	yan zhe	1158
+指定	zhi ding	1158
+会谈	hui tan	1158
+顾问	gu wen	1156
+眼里	yan li	1156
+无限	wu xian	1156
+引发	yin fa	1156
+开封	kai feng	1155
+各界	ge jie	1154
+草案	cao an	1152
+穷人	qiong ren	1152
+生效	sheng xiao	1152
+敏感	min gan	1152
+丧失	sang shi	1152
+证书	zheng shu	1150
+新鲜	xin xian	1150
+运动员	yun dong yuan	1149
+抬起	tai qi	1149
+锻炼	duan lian	1148
+队长	dui zhang	1147
+垄断	long duan	1146
+八戒	ba jie	1145
+称之为	cheng zhi wei	1144
+工商	gong shang	1143
+履行	lv xing	1143
+直径	zhi jing	1142
+小麦	xiao mai	1142
+城外	cheng wai	1142
+奋斗	fen dou	1141
 通	tong	1140
 自由	zi you	1140
 变化	bian hua	1140
+道教	dao jiao	1140
+西北部	xi bei bu	1140
+化合物	hua he wu	1139
+送给	song gei	1138
+单纯	dan chun	1138
+议论	yi lun	1137
+维修	wei xiu	1137
+正面	zheng mian	1137
+千克	qian ke	1137
+警察	jing cha	1136
+宏观	hong guan	1132
+名义	ming yi	1130
+统帅	tong shuai	1129
+参数	can shu	1129
+一一	yi yi	1129
+区长	qu zhang	1127
+格局	ge ju	1125
+钱谦益	qian qian yi	1124
+教练	jiao lian	1124
+一手	yi shou	1124
+用力	yong li	1123
+娱乐	yu le	1123
+合格	he ge	1123
+古城	gu cheng	1123
+万历	wan li	1123
+天子	tian zi	1122
+前景	qian jing	1122
+土家族	tu jia zu	1121
+一夜	yi ye	1121
 教	jiao	1120
 世界	shi jie	1120
 趋势	qu shi	1120
+依赖	yi lai	1119
+艰难	jian nan	1118
+少林	shao lin	1118
+行政区域	xing zheng qu yu	1117
+海底	hai di	1117
+变为	bian wei	1117
+上前	shang qian	1117
+直至	zhi zhi	1116
+派遣	pai qian	1116
+大地	da di	1116
+动员	dong yuan	1116
+佳肴	jia yao	1116
+预期	yu qi	1115
+适才	shi cai	1115
+大体	da ti	1115
+党委	dang wei	1115
+大队	da dui	1114
+不易	bu yi	1114
+世界杯	shi jie bei	1113
+难得	nan de	1112
+招呼	zhao hu	1112
+江汉	jiang han	1111
+小型	xiao xing	1111
+南湖	nan hu	1111
+丫头	ya tou	1111
+不难	bu nan	1111
+手续	shou xu	1110
+不算	bu suan	1110
+流传	liu chuan	1109
+严肃	yan su	1109
+当代	dang dai	1108
+转换	zhuan huan	1107
+东南亚	dong nan ya	1107
+非法	fei fa	1106
+清政府	qing zheng fu	1106
+提起	ti qi	1106
+总司令	zong si ling	1106
+袭击	xi ji	1105
+苏州	su zhou	1105
+淡水鱼	dan shui yu	1105
+公平	gong ping	1105
+看出	kan chu	1104
+数目	shu mu	1102
+打死	da si	1102
+愿望	yuan wang	1102
+总产量	zong chan liang	1102
+院士	yuan shi	1101
 儿	er	1100
 未来	wei lai	1100
 方向	fang xiang	1100
+花岗岩	hua gang yan	1100
+小人	xiao ren	1099
+父子	fu zi	1098
+黄宗羲	huang zong xi	1095
+跪下	gui xia	1095
+火炮	huo pao	1094
+网友	wang you	1093
+十四	shi si	1093
+产卵	chan luan	1093
+两边	liang bian	1093
+六年	liu nian	1092
+固然	gu ran	1091
+西汉	xi han	1090
+装饰	zhuang shi	1090
+中等	zhong deng	1089
+两代	liang dai	1089
+海峡	hai xia	1088
+汉人	han ren	1088
+外界	wai jie	1088
+活跃	huo yue	1087
+巴西	ba xi	1087
+产物	chan wu	1087
+水泥	shui ni	1086
+打听	da ting	1086
+环节	huan jie	1085
+交往	jiao wang	1085
+画像	hua xiang	1084
+怎地	zen di	1084
+弟弟	di di	1084
+会长	hui zhang	1084
+王爷	wang ye	1083
+被捕	bei bu	1082
+持有	chi you	1082
+八国联军	ba guo lian jun	1082
+海岸	hai an	1081
 原	yuan	1080
 成功	cheng gong	1080
 标准	biao zhun	1080
+半年	ban nian	1080
+阻止	zu zhi	1079
+说起	shuo qi	1079
+头顶	tou ding	1078
+多半	duo ban	1078
+十大	shi da	1078
+力学	li xue	1078
+一行	yi xing	1078
+历时	li shi	1077
+仍旧	reng jiu	1077
+煤炭	mei tan	1076
+岛屿	dao yu	1076
+口中	kou zhong	1076
+精细	jing xi	1075
+当天	dang tian	1075
+身旁	shen pang	1074
+南阳	nan yang	1074
+披露	pi lu	1072
+情感	qing gan	1071
+心思	xin si	1071
+庆祝	qing zhu	1071
+击败	ji bai	1071
+证实	zheng shi	1070
+汉语	han yu	1070
+大幅	da fu	1070
+伙伴	huo ban	1070
+重量	zhong liang	1069
+同期	tong qi	1069
+单行	dan xing	1069
+鄂州	e zhou	1067
+生涯	sheng ya	1067
+待遇	dai yu	1067
+包围	bao wei	1066
+例子	li zi	1066
+以南	yi nan	1066
+不怕	bu pa	1066
+温暖	wen nuan	1065
+报名	bao ming	1065
+咸宁	xian ning	1065
+赛季	sai ji	1063
+联邦	lian bang	1063
+激素	ji su	1063
+模范	mo fan	1062
+婴儿	ying er	1062
+清晰	qing xi	1061
+收集	shou ji	1061
+房地产	fang di chan	1061
 东	dong	1060
 努力	nu li	1060
 规范	gui fan	1060
+受命	shou ming	1060
+制约	zhi yue	1060
+场面	chang mian	1059
+事先	shi xian	1059
+殖民地	zhi min di	1058
+客运	ke yun	1057
+壮丽	zhuang li	1054
+规矩	gui ju	1052
+棺材	guan cai	1051
+紧密	jin mi	1049
+配置	pei zhi	1048
+海水	hai shui	1048
+检验	jian yan	1048
+去世	qu shi	1048
+半点	ban dian	1048
+小孩	xiao hai	1047
+杀死	sha si	1046
+报考	bao kao	1044
+北京城	bei jing cheng	1044
+瑞士	rui shi	1043
+现行	xian xing	1041
 声	sheng	1040
 坚持	jian chi	1040
 原则	yuan ze	1040
+庞大	pang da	1040
+智慧	zhi hui	1039
+远处	yuan chu	1037
+北大	bei da	1037
+冬季	dong ji	1037
+以致	yi zhi	1037
+人口数	ren kou shu	1037
+贡献者	gong xian zhe	1036
+建制	jian zhi	1036
+发掘	fa jue	1036
+王公	wang gong	1035
+和谐	he xie	1035
+下游	xia you	1035
+哈哈大笑	ha ha da xiao	1034
+黄州	huang zhou	1032
+记忆	ji yi	1031
+收回	shou hui	1031
+匆匆	cong cong	1031
+鱼种	yu zhong	1030
+波兰	bo lan	1030
+防守	fang shou	1029
+讲究	jiang jiu	1029
+白雪	bai xue	1029
+概览	gai lan	1029
+安陆	an lu	1029
+可能性	ke neng xing	1029
+农产品	nong chan pin	1029
+民国	min guo	1027
+诉讼	su song	1026
+工程师	gong cheng shi	1026
+兵器	bing qi	1026
+无奈	wu nai	1024
+感激	gan ji	1024
+往来	wang lai	1024
+团子	tuan zi	1024
+创立	chuang li	1024
+脚下	jiao xia	1023
+河口	he kou	1023
+本事	ben shi	1023
+援助	yuan zhu	1023
+暗中	an zhong	1022
+保卫	bao wei	1022
+一律	yi lv	1022
+深受	shen shou	1021
+注入	zhu ru	1021
+征服	zheng fu	1021
 提	ti	1020
 发现	fa xian	1020
 规则	gui ze	1020
+技巧	ji qiao	1020
+风景区	feng jing qu	1018
+诗歌	shi ge	1018
+墙上	qiang shang	1018
+品质	pin zhi	1018
+主席团	zhu xi tuan	1017
+不料	bu liao	1016
+长城	chang cheng	1015
+脾气	pi qi	1015
+干扰	gan rao	1015
+登上	deng shang	1014
+广阔	guang kuo	1014
+北纬	bei wei	1014
+誉为	yu wei	1013
+大为	da wei	1013
+内力	nei li	1013
+高峰	gao feng	1012
+短期	duan qi	1012
+溶液	rong ye	1012
+丐帮	gai bang	1011
+旅客	lv ke	1010
+鄂州市	e zhou shi	1009
+燃烧	ran shao	1009
+中华门	zhong hua men	1009
+荆门市	jing men shi	1008
+仙桃市	xian tao shi	1008
+核武器	he wu qi	1007
+木工	mu gong	1007
+图书馆	tu shu guan	1007
+分支	fen zhi	1007
+凭借	ping jie	1007
+屈家岭	qu jia ling	1006
+垂直	chui zhi	1006
+对面	dui mian	1005
+观测	guan ce	1002
+碰到	peng dao	1002
+冰川	bing chuan	1002
+一刀	yi dao	1002
+菩萨	pu sa	1001
+描写	miao xie	1001
+怀里	huai li	1001
+家伙	jia huo	1001
+可靠	ke kao	1001
+压迫	ya po	1001
 立	li	1000
 解决	jie jue	1000
 制度	zhi du	1000
+节度使	jie du shi	1000
+咸宁市	xian ning shi	1000
+齐声	qi sheng	999
+经济学	jing ji xue	999
+现存	xian cun	998
+满洲	man zhou	998
+长度	chang du	997
+百年	bai nian	997
+必备	bi bei	997
+命题	ming ti	997
+相等	xiang deng	996
+增大	zeng da	996
+越是	yue shi	994
+大胆	da dan	994
+华山	hua shan	994
+西晋	xi jin	993
+汉江	han jiang	992
+山上	shan shang	992
+勇气	yong qi	992
+综合性	zong he xing	991
+天鹅洲	tian e zhou	991
+匈奴	xiong nu	991
 流程	liu cheng	990
+极端	ji duan	990
+用作	yong zuo	989
+亿立方米	yi li fang mi	989
+周年	zhou nian	987
+越南	yue nan	986
+物品	wu pin	986
+个性	ge xing	985
+不安	bu an	985
+写作	xie zuo	984
+各族	ge zu	983
+可谓	ke wei	983
+制品	zhi pin	983
+甘肃	gan su	982
+创业	chuang ye	982
+伤口	shang kou	982
+时辰	shi chen	981
+悄悄	qiao qiao	981
 及	ji	980
 设计	she ji	980
 机制	ji zhi	980
+祖先	zu xian	980
+一体	yi ti	980
+文武	wen wu	979
+作业	zuo ye	979
+作风	zuo feng	978
+据悉	ju xi	977
+大众	da zhong	977
+大殿	da dian	975
+鲜明	xian ming	974
+防治	fang zhi	974
+海域	hai yu	974
+每当	mei dang	974
+手工业	shou gong ye	974
+发言	fa yan	974
+雕刻	diao ke	973
+简历	jian li	973
+孤立	gu li	973
+半岛	ban dao	973
+设想	she xiang	972
+要说	yao shuo	972
+石英	shi ying	972
+欧盟	ou meng	971
+大西洋	da xi yang	971
 结构	jie gou	970
+总之	zong zhi	970
+城区	cheng qu	970
+付出	fu chu	970
+从未	cong wei	970
+高温	gao wen	968
+零部件	ling bu jian	968
+难度	nan du	968
+精美	jing mei	968
+省会	sheng hui	968
+涌现	yong xian	967
+登陆	deng lu	966
+违反	wei fan	965
+缓慢	huan man	965
+气象	qi xiang	965
+眼中	yan zhong	963
+欧阳锋	ou yang feng	963
+天主教	tian zhu jiao	963
+水果	shui guo	962
+本月	ben yue	962
+纠正	jiu zheng	961
+第二个	di er ge	961
+椅子	yi zi	961
+完美	wan mei	961
+姊妹	zi mei	961
+今晚	jin wan	961
 比	bi	960
 开发	kai fa	960
 架构	jia gou	960
+鲁迅	lu xun	959
+打败	da bai	959
+拆除	chai chu	957
+起源	qi yuan	956
+水利	shui li	956
+得罪	de zui	956
+减轻	jian qing	956
+重伤	zhong shang	955
+粒子	li zi	955
+前去	qian qu	954
+冶金	ye jin	954
+造型	zao xing	952
+支撑	zhi cheng	952
+穴道	xue dao	951
+提问	ti wen	951
+山水	shan shui	951
+县城	xian cheng	951
+全国政协	quan guo zheng xie	951
 吧	ba	950
 模块	mo kuai	950
+这项	zhe xiang	950
+满族	man zu	950
+流量	liu liang	950
+友谊	you yi	950
+长大	zhang da	949
+大使	da shi	949
+不及	bu ji	949
+金殿	jin dian	948
+地貌	di mao	948
+以至	yi zhi	948
+茶叶	cha ye	947
+精力	jing li	947
+浑身	hun shen	947
+枢纽	shu niu	947
+三天	san tian	947
+知名	zhi ming	946
+国务委员	guo wu wei yuan	946
+依旧	yi jiu	946
+想想	xiang xiang	945
+万一	wan yi	945
+登基	deng ji	943
+泰国	tai guo	943
+夏季	xia ji	943
+纳入	na ru	941
 员	yuan	940
 测试	ce shi	940
 吗	ma	940
 组件	zu jian	940
+接到	jie dao	940
+侍郎	shi lang	940
+本市	ben shi	939
+终身	zhong shen	938
+特有	te you	937
+液体	ye ti	937
+沈阳	shen yang	937
+夜晚	ye wan	937
+一向	yi xiang	937
+额外	e wai	936
+证据	zheng ju	936
+生产资料	sheng chan zi liao	936
+勉强	mian qiang	936
+眼看	yan kan	935
+屋顶	wu ding	935
+试图	shi tu	934
+强化	qiang hua	934
+故里	gu li	932
+长安街	chang an jie	931
+货物	huo wu	931
+次年	ci nian	931
 啊	a	930
 工具	gong ju	930
+不妨	bu fang	930
+转头	zhuan tou	929
+纲领	gang ling	929
+用人	yong ren	929
+方言	fang yan	929
+航班	hang ban	928
+离子	li zi	927
+航母	hang mu	926
+积极性	ji ji xing	925
+周伯通	zhou bo tong	925
+斯巴达	si ba da	924
+轻易	qing yi	922
+美好	mei hao	922
+通讯	tong xun	921
+克服	ke fu	921
+会计	kuai ji	921
 解	jie	920
 发布	fa bu	920
 哦	o	920
 平台	ping tai	920
+黑龙江	hei long jiang	920
+目的地	mu di di	919
+火车	huo che	919
+有趣	you qu	919
+题材	ti cai	918
+这份	zhe fen	918
+有益	you yi	918
+手掌	shou zhang	918
+地域	di yu	918
+元代	yuan dai	918
+浏览	liu lan	917
+安慰	an wei	917
+进城	jin cheng	916
+出手	chu shou	916
+一本	yi ben	915
+开口	kai kou	913
+设在	she zai	912
+农作物	nong zuo wu	912
+认定	ren ding	911
+拿到	na dao	911
+一杯	yi bei	911
 嗯	en	910
 服务	fu wu	910
+恐怖	kong bu	910
+力气	li qi	910
+增添	zeng tian	909
+岛上	dao shang	908
+学历	xue li	907
+全境	quan jing	907
+促使	cu shi	907
+一幅	yi fu	907
+夜里	ye li	905
+否定	fou ding	905
+承受	cheng shou	904
+笑容	xiao rong	902
+白天	bai tian	902
+政治家	zheng zhi jia	902
+未能	wei neng	901
+司机	si ji	901
 水	shui	900
 更新	geng xin	900
 哈	ha	900
 产品	chan pin	900
+得意	de yi	900
+回顾	hui gu	900
+这天	zhe tian	899
+组建	zu jian	899
+武士	wu shi	899
+莲子	lian zi	897
+明永乐	ming yong le	894
+中午	zhong wu	894
+女士	nv shi	893
+国会	guo hui	892
+计划生育	ji hua sheng yu	891
+视察	shi cha	891
+借口	jie kou	891
 哇	wa	890
 用户	yong hu	890
+首辅	shou fu	889
+面貌	mian mao	889
+清醒	qing xing	889
+何以	he yi	889
+以此	yi ci	889
+灵活	ling huo	888
+消化	xiao hua	888
+出征	chu zheng	888
+户部	hu bu	887
+幅度	fu du	887
+师哥	shi ge	887
+利率	li lv	887
+汉奸	han jian	885
+每人	mei ren	885
+皇宫	huang gong	884
+已然	yi ran	884
+人心	ren xin	884
+不能不	bu neng bu	884
+教材	jiao cai	883
+尚无	shang wu	883
+旧址	jiu zhi	881
+先前	xian qian	881
 名	ming	880
 版本	ban ben	880
 呀	ya	880
 客户	ke hu	880
+驻地	zhu di	880
+耕地	geng di	880
+穿过	chuan guo	880
+水质	shui zhi	880
+展览	zhan lan	880
+喝酒	he jiu	880
+主导	zhu dao	880
+勇敢	yong gan	879
+利息	li xi	879
+高潮	gao chao	878
+英勇	ying yong	878
+正文	zheng wen	878
+对话	dui hua	876
+就此	jiu ci	875
+学派	xue pai	875
+分泌	fen mi	875
+分散	fen san	875
+侵入	qin ru	875
+注册	zhu ce	873
+龙头	long tou	872
+过分	guo fen	872
+解放区	jie fang qu	872
+尴尬	gan ga	872
+也就是说	ye jiu shi shuo	872
+菱花	ling hua	871
+至此	zhi ci	871
+仪器	yi qi	871
 啦	la	870
 团队	tuan dui	870
+本国	ben guo	870
+三层	san ceng	870
+论证	lun zheng	866
+深化	shen hua	866
+内蒙古	nei meng gu	866
+营销	ying xiao	865
+腹部	fu bu	865
+支出	zhi chu	865
+几何	ji he	865
+检测	jian ce	864
+同胞	tong bao	864
+春天	chun tian	862
+三种	san zhong	862
 真	zhen	860
 功能	gong neng	860
 嘛	ma	860
 部门	bu men	860
+笑脸	xiao lian	859
+沿用	yan yong	859
+昆明	kun ming	859
+手下	shou xia	859
+制订	zhi ding	859
+连连	lian lian	858
+客气	ke qi	858
+口气	kou qi	858
+别说	bie shuo	858
+中纺	zhong fang	858
+齐全	qi quan	857
+济南	ji nan	857
+定律	ding lv	857
+三月	san yue	857
+开采	kai cai	856
+义军	yi jun	856
+犹如	you ru	855
+水运	shui yun	855
+可不	ke bu	855
+北宋	bei song	855
+生死	sheng si	854
+声道	sheng dao	854
 谁	shei	850
 领导	ling dao	850
+心灵	xin ling	850
+答复	da fu	849
+欢喜	huan xi	849
+兑换	dui huan	848
+位居	wei ju	848
+揭露	jie lu	846
+增设	zeng she	846
+回忆	hui yi	846
+二十	er shi	846
+中方	zhong fang	846
+黄金周	huang jin zhou	845
+新加坡	xin jia po	845
+起到	qi dao	844
+罕见	han jian	844
+立法权	li fa quan	844
+故乡	gu xiang	844
+致使	zhi shi	843
+洪承畴	hong cheng chou	843
+江北	jiang bei	843
+机动	ji dong	843
+三次	san ci	843
+阴谋	yin mou	842
+开通	kai tong	842
+调动	diao dong	841
 论	lun	840
 体验	ti yan	840
 哪	na	840
 同事	tong shi	840
+实质	shi zhi	839
+处处	chu chu	839
+叙述	xu shu	838
+活着	huo zhe	837
+疯狂	feng kuang	836
+燕京	yan jing	836
+刘宗敏	liu zong min	836
+夜间	ye jian	835
+一线	yi xian	835
+零售	ling shou	834
+肩头	jian tou	834
+发放	fa fang	834
+恰好	qia hao	832
+少将	shao jiang	832
+十二	shi er	832
+两座	liang zuo	832
+颁发	ban fa	831
+逮捕	dai bu	831
 啥	sha	830
 合作伙伴	he zuo huo ban	830
+美洲	mei zhou	830
+珍贵	zhen gui	830
+迫使	po shi	829
+联想	lian xiang	829
+曲折	qu zhe	829
+融合	rong he	828
+第五	di wu	826
+女孩	nv hai	826
+体积	ti ji	825
+用以	yong yi	824
+期限	qi xian	824
+定期	ding qi	824
+伤心	shang xin	823
+电信	dian xin	822
+代表大会	dai biao da hui	822
 处	chu	820
 界面	jie mian	820
 咱	zan	820
 沟通	gou tong	820
+外汇	wai hui	820
+从不	cong bu	820
+民事	min shi	818
+日后	ri hou	818
+技能	ji neng	818
+前期	qian qi	818
+亲王	qin wang	818
+逝世	shi shi	817
+洪水	hong shui	817
+绝不	jue bu	816
+残酷	can ku	816
+公务员	gong wu yuan	816
+林彪	lin biao	814
+支流	zhi liu	814
+延安	yan an	814
+名贵	ming gui	814
+营造	ying zao	812
+船长	chuan zhang	812
+服役	fu yi	812
+新生	xin sheng	812
+动静	dong jing	812
+中毒	zhong du	812
+脑子	nao zi	811
+神话	shen hua	811
 帮	bang	810
 交流	jiao liu	810
+琉璃瓦	liu li wa	810
+村里	cun li	810
+清兵	qing bing	808
+气息	qi xi	808
+几位	ji wei	808
+假定	jia ding	808
+用途	yong tu	807
+人身	ren shen	807
+瞬间	shun jian	806
+本领	ben ling	806
+八月	ba yue	806
+晓得	xiao de	805
+昔日	xi ri	805
+进而	jin er	804
+民用	min yong	804
+历任	li ren	804
+里程	li cheng	802
+透明	tou ming	802
+湖广	hu guang	802
+舰艇	jian ting	801
 走	zou	800
 风格	feng ge	800
 忙	mang	800
 讨论	tao lun	800
+看作	kan zuo	800
+浓厚	nong hou	800
+延续	yan xu	800
+矿物	kuang wu	799
+晚期	wan qi	799
+探讨	tan tao	799
+任何人	ren he ren	799
+书写	shu xie	799
+成人	cheng ren	796
+填报	tian bao	796
+一流	yi liu	796
+顾客	gu ke	795
+西域	xi yu	794
+最小	zui xiao	794
+教堂	jiao tang	794
+卖国贼	mai guo zei	794
+心态	xin tai	793
+县委	xian wei	793
+分解	fen jie	793
 义	yi	790
 慢	man	790
 协商	xie shang	790
+大业	da ye	790
+几十年	ji shi nian	790
+公正	gong zheng	790
+旗帜	qi zhi	789
+对外开放	dui wai kai fang	789
+向来	xiang lai	789
+名胜古迹	ming sheng gu ji	789
+看上去	kan shang qu	788
+征集	zheng ji	788
+国民政府	guo min zheng fu	788
+概括	gai kuo	787
+船上	chuan shang	785
+植被	zhi bei	785
+寻求	xun qiu	785
+特种	te zhong	784
+外部	wai bu	784
+喜爱	xi ai	784
+发达国家	fa da guo jia	784
+鸡蛋	ji dan	783
+方才	fang cai	783
+五月	wu yue	783
+风波	feng bo	782
+文书	wen shu	782
+分化	fen hua	782
 各	ge	780
 选择	xuan ze	780
 早	zao	780
 确认	que ren	780
+莫非	mo fei	780
+膨胀	peng zhang	780
+温和	wen he	779
+终究	zhong jiu	778
+师妹	shi mei	778
+宗旨	zong zhi	777
+理会	li hui	776
+民族自治	min zu zi zhi	774
+华夏	hua xia	774
+凤凰	feng huang	774
+信息化	xin xi hua	774
+不觉	bu jue	774
+缩小	suo xiao	773
+占地	zhan di	773
+硕士	shuo shi	772
+某个	mou ge	772
+孩儿	hai er	772
+围墙	wei qiang	772
+从业	cong ye	772
+辅助	fu zhu	771
+变更	bian geng	771
+军区	jun qu	771
+全军	quan jun	771
+下级	xia ji	771
 入	ru	770
 晚	wan	770
 反馈	fan kui	770
+航天	hang tian	769
+沉吟	chen yin	769
+瑞典	rui dian	768
+奥地利	ao di li	768
+一小	yi xiao	768
+辛勤	xin qin	767
+说来	shuo lai	767
+西周	xi zhou	767
+高等教育	gao deng jiao yu	766
+西南部	xi nan bu	766
+福临	fu lin	766
+政务	zheng wu	766
+处长	chu zhang	766
+两类	liang lei	766
+金银	jin yin	764
+认得	ren de	764
+补偿	bu chang	764
+假如	jia ru	764
+监察	jian cha	763
+含义	han yi	763
+李大钊	li da zhao	762
+心脏	xin zang	762
+人事	ren shi	762
+主场	zhu chang	762
+洪湖	hong hu	761
+平常	ping chang	761
+就让	jiu rang	761
+争论	zheng lun	761
 几	ji	760
 记录	ji lu	760
 冷	leng	760
 汇报	hui bao	760
+米粉	mi fen	760
+税收	shui shou	760
+激光	ji guang	760
+完毕	wan bi	760
+威力	wei li	760
+逃走	tao zou	758
+联合会	lian he hui	758
+泪水	lei shui	758
+古建筑	gu jian zhu	758
+得出	de chu	757
+面子	mian zi	756
+议员	yi yuan	756
+死刑	si xing	756
+兵部	bing bu	755
+便于	bian yu	753
+阐述	chan shu	752
+星期	xing qi	752
+人造	ren zao	752
+挣扎	zheng zha	751
+念头	nian tou	751
+分流	fen liu	751
+中叶	zhong ye	751
 口	kou	750
 热	re	750
 总结	zong jie	750
+突击	tu ji	750
+几步	ji bu	750
+湿润	shi run	748
+全民	quan min	747
+期望	qi wang	746
+扬州	yang zhou	746
+情节	qing jie	746
+前线	qian xian	746
+盛产	sheng chan	743
+多家	duo jia	743
+反击	fan ji	743
+航行	hang xing	742
+绝大多数	jue da duo shu	742
+玉石	yu shi	742
+三藏	san zang	742
+阐明	chan ming	741
+罢工	ba gong	741
+昆虫	kun chong	741
+惊人	jing ren	741
+好生	hao sheng	741
+剥削	bo xue	741
 认	ren	740
 管理	guan li	740
 暖	nuan	740
 分析	fen xi	740
+丞相	cheng xiang	740
+元大都	yuan da du	738
+黄陂	huang pi	737
+章程	zhang cheng	737
+杰出	jie chu	737
+一派	yi pai	737
+出台	chu tai	736
+资助	zi zhu	735
+自信	zi xin	735
+拍摄	pai she	735
+古怪	gu guai	735
+行事	xing shi	733
+精确	jing que	733
+空前	kong qian	733
+灯光	deng guang	733
+党内	dang nei	733
+停留	ting liu	733
+少量	shao liang	732
+水深	shui shen	731
+排除	pai chu	731
+大笑	da xiao	731
+固体	gu ti	731
 条	tiao	730
 凉	liang	730
 研究	yan jiu	730
+偶然	ou ran	729
+近来	jin lai	728
+消耗	xiao hao	728
+闻名	wen ming	727
+苗族	miao zu	727
+竞争力	jing zheng li	727
+从前	cong qian	727
+两院制	liang yuan zhi	727
+极了	ji le	726
+帮主	bang zhu	726
+乃至	nai zhi	726
+每月	mei yue	723
+旋转	xuan zhuan	723
+司令员	si ling yuan	723
+随意	sui yi	722
+转让	zhuan rang	722
+获取	huo qu	722
+笔架山	bi jia shan	722
+国防部	guo fang bu	722
+法定	fa ding	721
+明明	ming ming	721
+打电话	da dian hua	721
 平	ping	720
 搜索	sou suo	720
 胖	pang	720
 调查	diao cha	720
+随州市	sui zhou shi	719
+求职	qiu zhi	719
+杜甫	du fu	719
+十八	shi ba	719
+时分	shi fen	718
+故宫	gu gong	718
+头脑	tou nao	718
+文理学院	wen li xue yuan	716
+墨西哥	mo xi ge	716
+乡长	xiang chang	716
+高级中学	gao ji zhong xue	714
+寻思	xin si	714
+巡抚	xun fu	713
+八个	ba ge	713
+脂肪	zhi fang	712
+一封	yi feng	712
 系	xi	710
 瘦	shou	710
 统计	tong ji	710
+集团公司	ji tuan gong si	710
+胡子	hu zi	710
+细菌	xi jun	710
+对立	dui li	710
+台上	tai shang	710
+东南部	dong nan bu	710
+须弥座	xu mi zuo	709
+锅巴	guo ba	709
+罢免	ba mian	709
+早晨	zao chen	709
+高出	gao chu	708
+通航	tong hang	708
+见于	jian yu	707
+天门市	tian men shi	707
+不远	bu yuan	707
+清军	qing jun	705
+金额	jin e	704
+花园	hua yuan	703
+考验	kao yan	701
+格外	ge wai	701
+干脆	gan cui	701
+不宜	bu yi	701
 气	qi	700
 建议	jian yi	700
 累	lei	700
 计算	ji suan	700
+通车	tong che	700
+春节	chun jie	700
+尊严	zun yan	700
+审计长	shen ji zhang	700
+地中海	di zhong hai	700
+应付	ying fu	699
+药材	yao cai	698
+夺得	duo de	698
+六个	liu ge	698
+池河	chi he	696
+有助于	you zhu yu	696
+干燥	gan zao	696
+园林	yuan lin	696
+代价	dai jia	696
+近期	jin qi	695
+老头	lao tou	695
+干线	gan xian	695
+河床	he chuang	694
+太原	tai yuan	694
+区分	qu fen	694
+偏偏	pian pian	694
+失业	shi ye	692
+不准	bu zhun	692
+珍稀	zhen xi	691
+普及	pu ji	691
+尖椒	jian jiao	691
+呼吁	hu yu	691
+助理	zhu li	691
+作物	zuo wu	691
 题	ti	690
 饿	e	690
 评估	ping gu	690
+暴露	bao lu	690
+拉开	la kai	690
+名为	ming wei	690
+穆斯林	mu si lin	689
+造反	zao fan	687
+摄影	she ying	687
+戏曲	xi qu	687
+后勤	hou qin	687
+侵犯	qin fan	687
+安定	an ding	686
+原名	yuan ming	686
+道人	dao ren	685
+自然资源	zi ran zi yuan	685
+古迹	gu ji	685
+乡镇	xiang zhen	685
+辞职	ci zhi	683
+激情	ji qing	683
+身材	shen cai	682
+电视台	dian shi tai	682
+潜力	qian li	681
+板块	ban kuai	681
+有意	you yi	681
+大片	da pian	681
+发作	fa zuo	681
 活	huo	680
 计划	ji hua	680
 饱	bao	680
 审核	shen he	680
+必需	bi xu	679
+处罚	chu fa	679
+答道	da dao	678
+图库	tu ku	678
+南宋	nan song	678
+东经	dong jing	677
+长官	zhang guan	676
+桂林	gui lin	676
+干什么	gan shen me	676
+回归	hui gui	676
+商城	shang cheng	676
+古人	gu ren	676
+雅典	ya dian	674
+跟随	gen sui	674
+真理	zhen li	674
+长方形	chang fang xing	673
+心理学	xin li xue	673
+大别山	da bie shan	673
+所知	suo zhi	672
 尔	er	670
 困	kun	670
 批准	pi zhun	670
+社会学	she hui xue	670
+畅销	chang xiao	670
+生动	sheng dong	670
+放松	fang song	670
+不然	bu ran	670
+顺序	shun xu	669
+血管	xue guan	669
+内河	nei he	669
+无力	wu li	668
+推开	tui kai	668
+天堂	tian tang	668
+二者	er zhe	668
+身穿	shen chuan	666
+谈到	tan dao	666
+武力	wu li	666
+前途	qian tu	666
+免疫	mian yi	666
+储备	chu bei	666
+河南省	he nan sheng	665
+财物	cai wu	664
+见长	jian zhang	664
+反革命	fan ge ming	664
+产业化	chan ye hua	664
+沉积	chen ji	662
+氧化	yang hua	662
+柏林	bo lin	662
+切实	qie shi	662
+出色	chu se	662
+严厉	yan li	662
+市政府	shi zheng fu	661
 更	geng	660
 目标	mu biao	660
 疼	teng	660
 执行	zhi xing	660
+道士	dao shi	660
+流入	liu ru	660
+射线	she xian	660
+天上	tian shang	657
+苏维埃	su wei ai	656
+有名	you ming	656
+彩绘	cai hui	656
+吏部	li bu	656
+劳动者	lao dong zhe	656
+再度	zai du	656
+提倡	ti chang	655
+分明	fen ming	655
+从小	cong xiao	655
+亲戚	qin qi	655
+阶层	jie ceng	653
+通行	tong xing	653
+身分	shen fen	653
+战后	zhan hou	652
+设法	she fa	651
+王府	wang fu	651
+损伤	sun shang	651
+地租	di zu	651
 别	bie	650
 痛	tong	650
 实施	shi shi	650
+矿山	kuang shan	649
+字形	zi xing	649
+饭店	fan dian	648
+胳膊	ge bo	648
+战线	zhan xian	648
+专制	zhuan zhi	648
+运作	yun zuo	645
+嘴唇	zui chun	645
+可不是	ke bu shi	645
+收藏	shou cang	644
+探明	tan ming	644
+寻常	xun chang	644
+古典	gu dian	643
+佩服	pei fu	643
+法学	fa xue	641
+奥运会	ao yun hui	641
+地下水	di xia shui	641
 打	da	640
 安排	an pai	640
 病	bing	640
 推进	tui jin	640
+整整	zheng zheng	640
+掏出	tao chu	640
+中轴线	zhong zhou xian	640
+此前	ci qian	639
+东侧	dong ce	639
+行走	xing zou	637
+着手	zhuo shou	637
+现状	xian zhuang	637
+燃料	ran liao	637
+水流	shui liu	637
+坚定	jian ding	637
+主峰	zhu feng	637
+严峻	yan jun	637
+炸弹	zha dan	636
+联络	lian luo	633
+群雄	qun xiong	633
+相见	xiang jian	633
+弯曲	wan qu	633
+巴基斯坦	ba ji si tan	633
+大战	da zhan	633
+出任	chu ren	633
+签字	qian zi	632
+欧元	ou yuan	632
+瀑布	pu bu	631
+有时候	you shi hou	631
+政变	zheng bian	631
+怀中	huai zhong	631
+一分	yi fen	631
 女	nv	630
 药	yao	630
 落实	luo shi	630
+辉煌	hui huang	629
+符号	fu hao	629
+水晶	shui jing	629
+咳嗽	ke sou	629
+华中	hua zhong	629
+军马	jun ma	629
+遗传	yi chuan	628
+失望	shi wang	628
+稳步	wen bu	627
+博览会	bo lan hui	627
+丁能通	ding neng tong	627
+阴阳	yin yang	625
+纪录	ji lu	625
+泊位	bo wei	625
+印刷	yin shua	625
+中国政府	zhong guo zheng fu	625
+限度	xian du	624
+移民	yi min	624
+新月	xin yue	624
+西边	xi bian	623
+恐惧	kong ju	623
+官家	guan jia	623
+延长	yan chang	621
+几下	ji xia	621
 变	bian	620
 通知	tong zhi	620
 医	yi	620
 检查	jian cha	620
+赶来	gan lai	620
+日报	ri bao	620
+已知	yi zhi	620
+浓郁	nong yu	619
+替代	ti dai	619
+充足	chong zu	619
+二十年	er shi nian	619
+鉴定	jian ding	617
+老营	lao ying	617
+热点	re dian	617
+擅长	shan chang	617
+外地	wai di	617
+本书	ben shu	616
+江山	jiang shan	614
+好汉	hao han	614
+青少年	qing shao nian	613
+遵循	zun xun	613
+纪律	ji lv	613
+当场	dang chang	613
+光辉	guang hui	613
+跟踪	gen zong	612
+谴责	qian ze	612
+探测	tan ce	612
+抗议	kang yi	612
+御道	yu dao	612
 四	si	610
 护	hu	610
 验证	yan zheng	610
+题目	ti mu	610
+面粉	mian fen	610
+辛苦	xin ku	610
+气势	qi shi	610
+干旱	gan han	610
+高层	gao ceng	609
+汇率	hui lv	609
+宋献策	song xian ce	609
+景象	jing xiang	608
+光明	guang ming	608
+期待	qi dai	606
+战斗力	zhan dou li	606
+好事	hao shi	606
+天然气	tian ran qi	606
+向往	xiang wang	606
+前列	qian lie	606
+军方	jun fang	606
+精心	jing xin	605
+家乡	jia xiang	605
+各校	ge xiao	605
+光学	guang xue	605
+修缮	xiu shan	605
+赢得	ying de	604
+教育部	jiao yu bu	604
+总队	zong dui	604
+总会	zong hui	604
+四月	si yue	604
+超越	chao yue	602
+粉碎	fen sui	602
+新兴	xin xing	602
+多久	duo jiu	602
+违法	wei fa	601
+营业	ying ye	601
+理工学院	li gong xue yuan	601
+国师	guo shi	601
+即位	ji wei	601
 神	shen	600
 消息	xiao xi	600
 爸	ba	600
 优化	you hua	600
+竞赛	jing sai	600
 妈	ma	595
 总	zong	590
 哥	ge	590

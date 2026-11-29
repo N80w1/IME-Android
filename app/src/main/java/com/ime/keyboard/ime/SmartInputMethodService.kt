@@ -1,5 +1,7 @@
 package com.ime.keyboard.ime
 
+import android.content.ClipboardManager
+import android.content.Context
 import android.content.Intent
 import android.inputmethodservice.InputMethodService
 import android.text.InputType
@@ -106,6 +108,7 @@ class SmartInputMethodService : InputMethodService(),
 
         evaluateEditorPrivacyAndType(info)
 
+        candidateBar?.hideEditPanel()
         candidateBar?.refreshTheme()
         keyboardView?.refreshThemeAndLayout()
         // Never magnify/show key preview popups on password fields
@@ -405,12 +408,91 @@ class SmartInputMethodService : InputMethodService(),
             ImePreferences.THEME_DARK
         }
         prefs.themeMode = nextMode
+        candidateBar?.hideEditPanel()
         candidateBar?.refreshTheme()
         keyboardView?.refreshThemeAndLayout()
     }
 
     override fun onDismissKeyboard() {
         requestHideSelf(0)
+    }
+
+    override fun onEditAction(action: CandidateBarView.EditAction) {
+        val ic = currentInputConnection ?: return
+        prepareForEditAction()
+        when (action) {
+            CandidateBarView.EditAction.LEFT -> sendCursorKey(KeyEvent.KEYCODE_DPAD_LEFT)
+            CandidateBarView.EditAction.RIGHT -> sendCursorKey(KeyEvent.KEYCODE_DPAD_RIGHT)
+            CandidateBarView.EditAction.UP -> sendCursorKey(KeyEvent.KEYCODE_DPAD_UP)
+            CandidateBarView.EditAction.DOWN -> sendCursorKey(KeyEvent.KEYCODE_DPAD_DOWN)
+            CandidateBarView.EditAction.TOP -> moveCursorToDocumentEdge(toStart = true)
+            CandidateBarView.EditAction.BOTTOM -> moveCursorToDocumentEdge(toStart = false)
+            CandidateBarView.EditAction.SELECT_ALL -> ic.performContextMenuAction(android.R.id.selectAll)
+            CandidateBarView.EditAction.COPY -> ic.performContextMenuAction(android.R.id.copy)
+            CandidateBarView.EditAction.PASTE -> {
+                if (!isPasswordField) {
+                    ic.performContextMenuAction(android.R.id.paste)
+                }
+            }
+        }
+        resetChineseContext()
+        updateAutoCapitalizeIfNeeded()
+    }
+
+    override fun onClipboardRequested() {
+        if (isPasswordField) {
+            candidateBar?.setClipboardPreview("", enabled = false)
+            return
+        }
+        val clipboard = getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager
+        val text = clipboard?.primaryClip
+            ?.takeIf { it.itemCount > 0 }
+            ?.getItemAt(0)
+            ?.coerceToText(this)
+            ?.toString()
+            .orEmpty()
+        candidateBar?.setClipboardPreview(text, enabled = true)
+    }
+
+    override fun onClipboardInsert(text: String) {
+        if (isPasswordField || text.isBlank()) return
+        val ic = currentInputConnection ?: return
+        prepareForEditAction()
+        ic.commitText(text, 1)
+        resetChineseContext()
+        updateAutoCapitalizeIfNeeded()
+    }
+
+    private fun prepareForEditAction() {
+        if (composingBuffer.isNotEmpty()) {
+            commitTopOrRaw()
+        }
+        clearCandidates()
+    }
+
+    private fun sendCursorKey(keyCode: Int) {
+        val ic = currentInputConnection ?: return
+        ic.sendKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, keyCode))
+        ic.sendKeyEvent(KeyEvent(KeyEvent.ACTION_UP, keyCode))
+    }
+
+    private fun moveCursorToDocumentEdge(toStart: Boolean) {
+        val ic = currentInputConnection ?: return
+        val moved = if (toStart) {
+            ic.setSelection(0, 0)
+        } else {
+            val beforeLength = ic.getTextBeforeCursor(100000, 0)?.length ?: 0
+            val afterLength = ic.getTextAfterCursor(100000, 0)?.length ?: 0
+            val end = beforeLength + afterLength
+            ic.setSelection(end, end)
+        }
+        if (!moved) {
+            val keyCode = if (toStart) KeyEvent.KEYCODE_MOVE_HOME else KeyEvent.KEYCODE_MOVE_END
+            val meta = KeyEvent.META_CTRL_ON or KeyEvent.META_CTRL_LEFT_ON
+            ic.sendKeyEvent(KeyEvent(0L, 0L, KeyEvent.ACTION_DOWN, keyCode, 0, meta))
+            ic.sendKeyEvent(KeyEvent(0L, 0L, KeyEvent.ACTION_UP, keyCode, 0, meta))
+            sendCursorKey(keyCode)
+        }
     }
 
     // --- Helpers ---

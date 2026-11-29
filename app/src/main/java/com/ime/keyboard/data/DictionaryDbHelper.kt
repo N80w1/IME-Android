@@ -1188,7 +1188,7 @@ class DictionaryDbHelper private constructor(private val appContext: Context) :
         private const val DB_NAME = "ime_local_dict.db"
         private const val DB_VERSION = 4
         private const val META_BASE_DICT_VERSION = "base_dict_version"
-        private const val CURRENT_BASE_DICT_VERSION = 2
+        private const val CURRENT_BASE_DICT_VERSION = 3
 
         const val MAX_IMPORT_BYTES = 5 * 1024 * 1024
         const val MAX_IMPORT_ENTRIES = 50_000

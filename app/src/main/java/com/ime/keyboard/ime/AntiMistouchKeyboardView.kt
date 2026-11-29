@@ -111,13 +111,13 @@ class AntiMistouchKeyboardView @JvmOverloads constructor(
     // iOS Palette
     private var colorTrayBg = Color.parseColor("#D1D5DB")
     private var colorKeyNormal = Color.parseColor("#FFFFFF")
-    private var colorKeyPressed = Color.parseColor("#E5E7EB")
+    private var colorKeyPressed = Color.parseColor("#D8DCE3")
     private var colorKeySpecial = Color.parseColor("#ACB3BF")
     private var colorKeySpecialPressed = Color.parseColor("#949CA9")
     private var colorKeyAccent = Color.parseColor("#007AFF")
     private var colorKeyAccentPressed = Color.parseColor("#0062CC")
     private var colorKeyShadow = Color.parseColor("#8C929C")
-    private var colorTextPrimary = Color.parseColor("#111111")
+    private var colorTextPrimary = Color.parseColor("#1C1C1E")
     private var colorTextAccent = Color.WHITE
     private var colorPopupBg = Color.WHITE
     private var colorPopupBorder = Color.parseColor("#D1D5DB")
@@ -180,10 +180,10 @@ class AntiMistouchKeyboardView @JvmOverloads constructor(
 
     private fun applyPalette() {
         if (isDark) {
-            colorTrayBg = Color.parseColor("#1C1C1E")
+            colorTrayBg = Color.parseColor("#2C2C2E")
             colorKeyNormal = Color.parseColor("#48484A")
             colorKeyPressed = Color.parseColor("#636366")
-            colorKeySpecial = Color.parseColor("#2C2C2E")
+            colorKeySpecial = Color.parseColor("#1C1C1E")
             colorKeySpecialPressed = Color.parseColor("#3A3A3C")
             colorKeyAccent = Color.parseColor("#0A84FF")
             colorKeyAccentPressed = Color.parseColor("#0066D6")
@@ -193,15 +193,15 @@ class AntiMistouchKeyboardView @JvmOverloads constructor(
             colorPopupBg = Color.parseColor("#545458")
             colorPopupBorder = Color.parseColor("#636366")
         } else {
-            colorTrayBg = Color.parseColor("#D2D5DB")
+            colorTrayBg = Color.parseColor("#D1D5DB")
             colorKeyNormal = Color.parseColor("#FFFFFF")
-            colorKeyPressed = Color.parseColor("#E5E7EB")
-            colorKeySpecial = Color.parseColor("#AEB4BE")
+            colorKeyPressed = Color.parseColor("#D8DCE3")
+            colorKeySpecial = Color.parseColor("#ACB3BF")
             colorKeySpecialPressed = Color.parseColor("#969DA8")
             colorKeyAccent = Color.parseColor("#007AFF")
             colorKeyAccentPressed = Color.parseColor("#0062CC")
             colorKeyShadow = Color.parseColor("#8A8F99")
-            colorTextPrimary = Color.parseColor("#111111")
+            colorTextPrimary = Color.parseColor("#1C1C1E")
             colorTextAccent = Color.WHITE
             colorPopupBg = Color.parseColor("#FFFFFF")
             colorPopupBorder = Color.parseColor("#C7C7CC")
@@ -324,9 +324,9 @@ class AntiMistouchKeyboardView @JvmOverloads constructor(
 
         val hGap = dp(prefs.keyHorizontalGapDp.toFloat())
         val vGap = dp(prefs.keyVerticalGapDp.toFloat())
-        val sidePad = dp(6f)
-        val topPad = dp(8f)
-        val bottomPad = dp(10f)
+        val sidePad = dp(5f)
+        val topPad = dp(7f)
+        val bottomPad = dp(9f)
 
         val rowCount = rows.size
         val usableH = (viewH - topPad - bottomPad - vGap * (rowCount - 1)).coerceAtLeast(1f)
@@ -355,8 +355,8 @@ class AntiMistouchKeyboardView @JvmOverloads constructor(
         super.onDraw(canvas)
         canvas.drawRect(0f, 0f, width.toFloat(), height.toFloat(), bgPaint)
 
-        val cornerRadius = dp(7.5f)
-        val shadowOffset = dp(1.2f)
+        val cornerRadius = dp(6.5f)
+        val shadowOffset = dp(1.0f)
 
         for (row in rows) {
             for (key in row) {

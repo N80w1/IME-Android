@@ -22,11 +22,16 @@ class CandidateBarView @JvmOverloads constructor(
     attrs: AttributeSet? = null
 ) : LinearLayout(context, attrs) {
 
+    enum class EditAction { LEFT, RIGHT, UP, DOWN, TOP, BOTTOM, SELECT_ALL, COPY, PASTE }
+
     interface CandidateListener {
         fun onCandidateSelected(item: CandidateItem)
         fun onOpenSettings()
         fun onQuickToggleTheme()
         fun onDismissKeyboard()
+        fun onEditAction(action: EditAction)
+        fun onClipboardRequested()
+        fun onClipboardInsert(text: String)
     }
 
     var listener: CandidateListener? = null
@@ -36,9 +41,15 @@ class CandidateBarView @JvmOverloads constructor(
     private val scrollView: HorizontalScrollView
     private val candidateContainer: LinearLayout
     private val toolbarContainer: LinearLayout
+    private val editBtn: TextView
     private val settingsBtn: TextView
     private val themeBtn: TextView
     private val hideBtn: TextView
+    private val editPanel: HorizontalScrollView
+    private val editChipContainer: LinearLayout
+    private val clipboardView: TextView
+    private val editChips = ArrayList<TextView>()
+    private var clipboardText: String = ""
 
     private val pillPool = ArrayList<TextView>(24)
     private var isDark = prefs.isDarkKeyboardActive()
@@ -74,16 +85,63 @@ class CandidateBarView @JvmOverloads constructor(
             orientation = HORIZONTAL
             gravity = Gravity.CENTER_VERTICAL
         }
+        editBtn = makeToolbarChip("编辑") { toggleEditPanel() }
         settingsBtn = makeToolbarChip("设置") { listener?.onOpenSettings() }
         themeBtn = makeToolbarChip("深/浅") { listener?.onQuickToggleTheme() }
         hideBtn = makeToolbarChip("收起") { listener?.onDismissKeyboard() }
 
+        toolbarContainer.addView(editBtn)
         toolbarContainer.addView(themeBtn)
         toolbarContainer.addView(settingsBtn)
         toolbarContainer.addView(hideBtn)
         bottomRow.addView(toolbarContainer)
 
         addView(bottomRow, LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT))
+
+        editChipContainer = LinearLayout(context).apply {
+            orientation = HORIZONTAL
+            gravity = Gravity.CENTER_VERTICAL
+            setPadding(dp(2), dp(4), dp(2), dp(2))
+        }
+        addEditChip("←") { listener?.onEditAction(EditAction.LEFT) }
+        addEditChip("→") { listener?.onEditAction(EditAction.RIGHT) }
+        addEditChip("↑") { listener?.onEditAction(EditAction.UP) }
+        addEditChip("↓") { listener?.onEditAction(EditAction.DOWN) }
+        addEditChip("到顶") { listener?.onEditAction(EditAction.TOP) }
+        addEditChip("到尾") { listener?.onEditAction(EditAction.BOTTOM) }
+        addEditChip("全选") { listener?.onEditAction(EditAction.SELECT_ALL) }
+        addEditChip("复制") { listener?.onEditAction(EditAction.COPY) }
+        addEditChip("粘贴") { listener?.onEditAction(EditAction.PASTE) }
+        addEditChip("剪切板") {
+            clipboardView.visibility = View.VISIBLE
+            listener?.onClipboardRequested()
+        }
+        addEditChip("关闭") { hideEditPanel() }
+
+        editPanel = HorizontalScrollView(context).apply {
+            isHorizontalScrollBarEnabled = false
+            visibility = View.GONE
+            layoutParams = LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT)
+            addView(editChipContainer)
+        }
+        addView(editPanel)
+
+        clipboardView = TextView(context).apply {
+            visibility = View.GONE
+            textSize = 13f
+            maxLines = 3
+            ellipsize = android.text.TextUtils.TruncateAt.END
+            setPadding(dp(12), dp(8), dp(12), dp(8))
+            val lp = LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT)
+            lp.topMargin = dp(4)
+            layoutParams = lp
+            setOnClickListener {
+                if (clipboardText.isNotBlank()) {
+                    listener?.onClipboardInsert(clipboardText)
+                }
+            }
+        }
+        addView(clipboardView)
         refreshTheme()
     }
 
@@ -101,17 +159,57 @@ class CandidateBarView @JvmOverloads constructor(
         }
     }
 
+    private fun addEditChip(label: String, onClick: () -> Unit) {
+        val chip = makeToolbarChip(label, onClick)
+        chip.textSize = 13f
+        editChips.add(chip)
+        editChipContainer.addView(chip)
+    }
+
+    private fun toggleEditPanel() {
+        if (editPanel.visibility == View.VISIBLE) {
+            hideEditPanel()
+        } else {
+            editPanel.visibility = View.VISIBLE
+            refreshTheme()
+        }
+    }
+
+    fun hideEditPanel() {
+        editPanel.visibility = View.GONE
+        clipboardView.visibility = View.GONE
+        clipboardText = ""
+    }
+
+    fun setClipboardPreview(text: String, enabled: Boolean) {
+        clipboardText = if (enabled) text else ""
+        clipboardView.text = when {
+            !enabled -> "密码框不显示剪切板"
+            text.isBlank() -> "剪切板为空"
+            else -> "剪切板：$text"
+        }
+        clipboardView.isEnabled = enabled && text.isNotBlank()
+        clipboardView.visibility = View.VISIBLE
+        refreshTheme()
+    }
+
     fun refreshTheme() {
         isDark = prefs.isDarkKeyboardActive()
-        setBackgroundColor(if (isDark) Color.parseColor("#252528") else Color.parseColor("#E5E7EC"))
+        setBackgroundColor(if (isDark) Color.parseColor("#2C2C2E") else Color.parseColor("#D1D5DB"))
         composingView.setTextColor(if (isDark) Color.parseColor("#0A84FF") else Color.parseColor("#007AFF"))
 
         val chipBg = if (isDark) Color.parseColor("#3A3A3C") else Color.parseColor("#FFFFFF")
         val chipText = if (isDark) Color.parseColor("#F5F5F7") else Color.parseColor("#1C1C1E")
-        listOf(settingsBtn, themeBtn, hideBtn).forEach { btn ->
+        listOf(editBtn, settingsBtn, themeBtn, hideBtn).forEach { btn ->
             btn.background = roundedPill(chipBg, dp(8))
             btn.setTextColor(chipText)
         }
+        editChips.forEach { chip ->
+            chip.background = roundedPill(chipBg, dp(8))
+            chip.setTextColor(chipText)
+        }
+        clipboardView.background = roundedPill(chipBg, dp(10))
+        clipboardView.setTextColor(chipText)
     }
 
     fun setComposingText(text: String) {
