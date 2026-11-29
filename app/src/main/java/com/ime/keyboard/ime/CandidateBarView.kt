@@ -130,11 +130,17 @@ class CandidateBarView @JvmOverloads constructor(
         if (items.isEmpty()) {
             for (tv in pillPool) tv.visibility = View.GONE
             toolbarContainer.visibility = View.VISIBLE
+            editBtn.visibility = View.VISIBLE
+            settingsBtn.visibility = View.VISIBLE
+            hideBtn.visibility = View.VISIBLE
             return
         }
 
-        // Keep edit/settings reachable while composing.
+        // With candidates on screen, collapse settings/hide so the candidate strip gets the width.
         toolbarContainer.visibility = View.VISIBLE
+        editBtn.visibility = View.VISIBLE
+        settingsBtn.visibility = View.GONE
+        hideBtn.visibility = View.GONE
 
         val primaryText = if (isDark) Color.parseColor("#FFFFFF") else Color.parseColor("#111111")
         val accentText = if (isDark) Color.parseColor("#0A84FF") else Color.parseColor("#007AFF")

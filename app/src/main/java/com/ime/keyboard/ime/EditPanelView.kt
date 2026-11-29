@@ -41,7 +41,7 @@ class EditPanelView @JvmOverloads constructor(
 
     init {
         orientation = VERTICAL
-        setPadding(dp(10), dp(8), dp(10), dp(10))
+        setPadding(dp(6), dp(6), dp(6), dp(6))
 
         clipboardView = TextView(context).apply {
             text = "点“剪切板”查看当前内容"
@@ -50,7 +50,7 @@ class EditPanelView @JvmOverloads constructor(
             ellipsize = android.text.TextUtils.TruncateAt.END
             gravity = Gravity.CENTER_VERTICAL
             setPadding(dp(12), dp(6), dp(12), dp(6))
-            layoutParams = LayoutParams(LayoutParams.MATCH_PARENT, dp(42))
+            layoutParams = LayoutParams(LayoutParams.MATCH_PARENT, dp(36))
             setOnClickListener {
                 if (clipboardText.isNotBlank()) {
                     listener?.onClipboardInsert(clipboardText)
@@ -80,7 +80,7 @@ class EditPanelView @JvmOverloads constructor(
         dpad.addView(
             dpadRow(
                 actionButton("←", large = true) { listener?.onEditAction(EditAction.LEFT) },
-                actionButton("编辑", large = false) { },
+                actionButton("键盘", large = false) { listener?.onCloseEditMode() },
                 actionButton("→", large = true) { listener?.onEditAction(EditAction.RIGHT) }
             )
         )
@@ -96,7 +96,7 @@ class EditPanelView @JvmOverloads constructor(
         addView(mainRow)
 
         val closeButton = actionButton("返回键盘") { listener?.onCloseEditMode() }.apply {
-            layoutParams = LayoutParams(LayoutParams.MATCH_PARENT, dp(42))
+            layoutParams = LayoutParams(LayoutParams.MATCH_PARENT, dp(52))
         }
         addView(closeButton)
 
@@ -138,7 +138,7 @@ class EditPanelView @JvmOverloads constructor(
         val specialBg = if (isDark) Color.parseColor("#1C1C1E") else Color.parseColor("#ACB3BF")
         val text = if (isDark) Color.parseColor("#F5F5F7") else Color.parseColor("#1C1C1E")
         buttons.forEach { btn ->
-            val isSpecial = btn.text.toString() in setOf("到顶", "到尾", "全选", "复制", "粘贴", "剪切板", "返回键盘", "编辑")
+            val isSpecial = btn.text.toString() in setOf("到顶", "到尾", "全选", "复制", "粘贴", "剪切板", "返回键盘", "键盘")
             btn.background = rounded(if (isSpecial) specialBg else bg, dp(8))
             btn.setTextColor(text)
         }
@@ -171,11 +171,11 @@ class EditPanelView @JvmOverloads constructor(
         return TextView(context).apply {
             text = label
             contentDescription = label
-            textSize = if (large) 24f else 15f
+            textSize = if (large) 30f else 17f
             gravity = Gravity.CENTER
             setPadding(dp(8), dp(6), dp(8), dp(6))
             val lp = LayoutParams(0, LayoutParams.MATCH_PARENT, 1f)
-            lp.setMargins(dp(4), dp(4), dp(4), dp(4))
+            lp.setMargins(dp(2), dp(2), dp(2), dp(2))
             layoutParams = lp
             if (large) {
                 // Direction keys repeat while held, like a real cursor pad.
