@@ -1,0 +1,59 @@
+# word	pinyin	freq
+床前明月光	chuang qian ming yue guang	900
+疑是地上霜	yi shi di shang shuang	880
+举头望明月	ju tou wang ming yue	870
+低头思故乡	di tou si gu xiang	860
+明月几时有	ming yue ji shi you	900
+把酒问青天	ba jiu wen qing tian	880
+但愿人长久	dan yuan ren chang jiu	890
+千里共婵娟	qian li gong chan juan	885
+春眠不觉晓	chun mian bu jue xiao	870
+处处闻啼鸟	chu chu wen ti niao	850
+夜来风雨声	ye lai feng yu sheng	840
+花落知多少	hua luo zhi duo shao	830
+长风破浪会有时	chang feng po lang hui you shi	890
+直挂云帆济沧海	zhi gua yun fan ji cang hai	880
+海内存知己	hai nei cun zhi ji	875
+天涯若比邻	tian ya ruo bi lin	870
+欲穷千里目	yu qiong qian li mu	865
+更上一层楼	geng shang yi ceng lou	860
+会当凌绝顶	hui dang ling jue ding	855
+一览众山小	yi lan zhong shan xiao	850
+山重水复疑无路	shan chong shui fu yi wu lu	845
+柳暗花明又一村	liu an hua ming you yi cun	840
+落霞与孤鹜齐飞	luo xia yu gu wu qi fei	835
+秋水共长天一色	qiu shui gong chang tian yi se	830
+春风十里	chun feng shi li	825
+水调歌头	shui diao ge tou	820
+满江红	man jiang hong	815
+静夜思	jing ye si	810
+将进酒	qiang jin jiu	805
+沁园春	qin yuan chun	800
+清风明月	qing feng ming yue	790
+高山流水	gao shan liu shui	785
+阳春白雪	yang chun bai xue	780
+曲径通幽	qu jing tong you	775
+淡泊明志	dan bo ming zhi	770
+宁静致远	ning jing zhi yuan	765
+桃李满天下	tao li man tian xia	760
+天若有情天亦老	tian ruo you qing tian yi lao	755
+人间正道是沧桑	ren jian zheng dao shi cang sang	750
+人生若只如初见	ren sheng ruo zhi ru chu jian	745
+采菊东篱下	cai ju dong li xia	740
+悠然见南山	you ran jian nan shan	735
+大漠孤烟直	da mo gu yan zhi	730
+长河落日圆	chang he luo ri yuan	725
+随风潜入夜	sui feng qian ru ye	720
+润物细无声	run wu xi wu sheng	715
+千里之行	qian li zhi xing	710
+始于足下	shi yu zu xia	705
+不畏浮云遮望眼	bu wei fu yun zhe wang yan	700
+只缘身在最高层	zhi yuan shen zai zui gao ceng	695
+醉翁之意不在酒	zui weng zhi yi bu zai jiu	690
+青山绿水	qing shan lv shui	685
+烟雨江南	yan yu jiang nan	680
+风花雪月	feng hua xue yue	675
+星河长明	xing he chang ming	670
+岁月静好	sui yue jing hao	665
+不忘初心	bu wang chu xin	660
+方得始终	fang de shi zhong	655

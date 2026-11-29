@@ -1,0 +1,75 @@
+# word	pinyin	freq
+涨停板	zhang ting ban	960
+跌停板	die ting ban	950
+北向资金	bei xiang zi jin	940
+南向资金	nan xiang zi jin	930
+主力资金	zhu li zi jin	925
+量化交易	liang hua jiao yi	920
+程序化交易	cheng xu hua jiao yi	910
+市盈率	shi ying lv	905
+市净率	shi jing lv	900
+换手率	huan shou lv	895
+成交量	cheng jiao liang	890
+成交额	cheng jiao e	885
+放量上涨	fang liang shang zhang	880
+缩量回调	suo liang hui tiao	875
+基本面	ji ben mian	870
+技术面	ji shu mian	865
+消息面	xiao xi mian	860
+资金面	zi jin mian	855
+板块轮动	ban kuai lun dong	850
+龙虎榜	long hu bang	845
+筹码分布	chou ma fen bu	840
+均线多头	jun xian duo tou	835
+金叉	jin cha	830
+死叉	si cha	825
+背离	bei li	820
+支撑位	zhi cheng wei	815
+压力位	ya li wei	810
+突破前高	tu po qian gao	805
+震荡整理	zhen dang zheng li	800
+建仓	jian cang	795
+加仓	jia cang	790
+减仓	jian cang	785
+清仓	qing cang	780
+满仓	man cang	775
+空仓	kong cang	770
+止盈	zhi ying	765
+止损	zhi sun	760
+抄底	chao di	755
+追高	zhui gao	750
+踏空	ta kong	745
+被套	bei tao	740
+解套	jie tao	735
+做多	zuo duo	730
+做空	zuo kong	725
+对冲	dui chong	720
+股指期货	gu zhi qi huo	715
+期货基差	qi huo ji cha	710
+期权波动率	qi quan bo dong lv	705
+可转债	ke zhuan zhai	700
+国债收益率	guo zhai shou yi lv	695
+降准降息	jiang zhun jiang xi	690
+流动性	liu dong xing	685
+货币政策	huo bi zheng ce	680
+财政政策	cai zheng zheng ce	675
+沪深三百	hu shen san bai	670
+中证五百	zhong zheng wu bai	665
+创业板指	chuang ye ban zhi	660
+科创板	ke chuang ban	655
+上证指数	shang zheng zhi shu	650
+恒生科技	heng sheng ke ji	645
+纳斯达克	na si da ke	640
+标普五百	biao pu wu bai	635
+贵州茅台	gui zhou mao tai	630
+宁德时代	ning de shi dai	625
+比亚迪	bi ya di	620
+半导体	ban dao ti	615
+新能源	xin neng yuan	610
+算力板块	suan li ban kuai	605
+高股息	gao gu xi	600
+红利低波	hong li di bo	595
+资产配置	zi chan pei zhi	590
+风险控制	feng xian kong zhi	585
+回撤控制	hui che kong zhi	580
+夏普比率	xia pu bi lv	575

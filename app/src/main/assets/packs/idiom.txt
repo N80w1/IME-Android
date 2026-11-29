@@ -1,0 +1,39 @@
+# word	pinyin	freq
+一帆风顺	yi fan feng shun	900
+事半功倍	shi ban gong bei	890
+循序渐进	xun xu jian jin	880
+精益求精	jing yi qiu jing	870
+实事求是	shi shi qiu shi	860
+脚踏实地	jiao ta shi di	850
+持之以恒	chi zhi yi heng	840
+水到渠成	shui dao qu cheng	830
+厚积薄发	hou ji bo fa	820
+集思广益	ji si guang yi	810
+同心协力	tong xin xie li	800
+统筹兼顾	tong chou jian gu	790
+未雨绸缪	wei yu chou mou	780
+防微杜渐	fang wei du jian	770
+举一反三	ju yi fan san	760
+融会贯通	rong hui guan tong	750
+深入浅出	shen ru qian chu	740
+简明扼要	jian ming e yao	730
+落地执行	luo di zhi xing	890
+复盘总结	fu pan zong jie	885
+同步进展	tong bu jin zhan	880
+优先级	you xian ji	875
+里程碑	li cheng bei	870
+时间节点	shi jian jie dian	865
+方案评审	fang an ping shen	860
+需求文档	xu qiu wen dang	855
+跨部门协作	kua bu men xie zuo	850
+闭环管理	bi huan guan li	845
+降本增效	jiang ben zeng xiao	840
+核心竞争力	he xin jing zheng li	835
+长期主义	chang qi zhu yi	830
+第一性原理	di yi xing yuan li	825
+统筹安排	tong chou an pai	820
+如期交付	ru qi jiao fu	815
+请查收	qing cha shou	810
+烦请确认	fan qing que ren	805
+期待回复	qi dai hui fu	800
+随时沟通	sui shi gou tong	795

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IME</string>
+    <string name="ime_service_name">IME 智能输入法</string>
+    <string name="subtype_chinese_pinyin">中文（拼音）</string>
+    <string name="subtype_english_us">English (US)</string>
+    <string name="title_fuzzy_settings">模糊音设置</string>
+    <string name="title_dict_manager">本地词典管理</string>
+    <string name="title_lexicon_packs">内置常用词库</string>
+</resources>

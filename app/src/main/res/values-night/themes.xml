@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.IME" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ios_blue</item>
+        <item name="colorPrimaryVariant">@color/ios_blue</item>
+        <item name="colorSecondary">@color/ios_green</item>
+        <item name="android:windowBackground">@color/ios_bg_grouped</item>
+        <item name="android:statusBarColor">@color/ios_bg_grouped</item>
+        <item name="android:navigationBarColor">@color/ios_bg_grouped</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

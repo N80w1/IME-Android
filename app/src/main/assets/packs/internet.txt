@@ -1,0 +1,61 @@
+# word	pinyin	freq
+人工智能	ren gong zhi neng	950
+大模型	da mo xing	940
+机器学习	ji qi xue xi	920
+深度学习	shen du xue xi	910
+开源项目	kai yuan xiang mu	900
+云服务器	yun fu wu qi	890
+云计算	yun ji suan	880
+区块链	qu kuai lian	870
+元宇宙	yuan yu zhou	860
+性价比	xing jia bi	930
+天花板	tian hua ban	920
+破防了	po fang le	900
+一键三连	yi jian san lian	895
+遥遥领先	yao yao ling xian	890
+绝绝子	jue jue zi	850
+内卷	nei juan	885
+躺平	tang ping	880
+摸鱼	mo yu	875
+打工人	da gong ren	870
+情绪价值	qing xu jia zhi	865
+松弛感	song chi gan	860
+显眼包	xian yan bao	855
+特种兵旅游	te zhong bing lv you	840
+电子榨菜	dian zi zha cai	835
+双向奔赴	shuang xiang ben fu	830
+人间清醒	ren jian qing xing	825
+社恐	she kong	820
+社牛	she niu	815
+种草	zhong cao	810
+拔草	ba cao	805
+踩雷	cai lei	800
+避坑	bi keng	795
+干货	gan huo	790
+实测	shi ce	785
+开箱	kai xiang	780
+评测	ping ce	775
+刷屏	shua ping	770
+热搜	re sou	765
+弹幕	dan mu	760
+直播带货	zhi bo dai huo	755
+短视频	duan shi pin	750
+自媒体	zi mei ti	745
+私域流量	si yu liu liang	740
+远程办公	yuan cheng ban gong	735
+自动化	zi dong hua	730
+工作流	gong zuo liu	725
+提示词	ti shi ci	720
+智能体	zhi neng ti	715
+代码仓库	dai ma cang ku	710
+持续集成	chi xu ji cheng	705
+容器化	rong qi hua	700
+微服务	wei fu wu	695
+前端开发	qian duan kai fa	690
+后端开发	hou duan kai fa	685
+全栈工程师	quan zhan gong cheng shi	680
+数据库	shu ju ku	675
+接口文档	jie kou wen dang	670
+响应式布局	xiang ying shi bu ju	665
+用户体验	yong hu ti yan	660
+产品经理	chan pin jing li	655

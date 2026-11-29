@@ -1,0 +1,928 @@
+# word	pinyin	freq
+的	de	10000
+一	yi	9800
+是	shi	9600
+不	bu	9500
+你好	ni hao	9500
+了	le	9400
+在	zai	9300
+人	ren	9200
+谢谢	xie xie	9200
+有	you	9100
+我	wo	9050
+中国	zhong guo	9000
+他	ta	8900
+我们	wo men	8900
+她	ta	8850
+它	ta	8800
+这	zhe	8750
+个	ge	8700
+你们	ni men	8700
+们	men	8650
+中	zhong	8600
+他们	ta men	8600
+来	lai	8550
+上	shang	8500
+什么	shen me	8500
+大	da	8450
+为	wei	8400
+怎么	zen me	8400
+和	he	8350
+国	guo	8300
+为什么	wei shen me	8300
+地	di	8250
+到	dao	8200
+没有	mei you	8200
+以	yi	8150
+可以	ke yi	8150
+说	shuo	8100
+但是	dan shi	8100
+时	shi	8050
+因为	yin wei	8050
+要	yao	8000
+所以	suo yi	8000
+就	jiu	7950
+如果	ru guo	7950
+出	chu	7900
+现在	xian zai	7900
+会	hui	7850
+今天	jin tian	7850
+可	ke	7800
+明天	ming tian	7800
+也	ye	7750
+昨天	zuo tian	7750
+你	ni	7700
+时间	shi jian	7700
+对	dui	7650
+时候	shi hou	7650
+生	sheng	7600
+工作	gong zuo	7600
+能	neng	7550
+学习	xue xi	7550
+而	er	7500
+生活	sheng huo	7500
+子	zi	7450
+手机	shou ji	7450
+那	na	7400
+电脑	dian nao	7400
+得	de	7350
+输入法	shu ru fa	7350
+于	yu	7300
+键盘	jian pan	7300
+着	zhe	7250
+拼音	pin yin	7250
+下	xia	7200
+中文	zhong wen	7200
+自	zi	7150
+英文	ying wen	7150
+之	zhi	7100
+词典	ci dian	7100
+年	nian	7050
+词库	ci ku	7050
+过	guo	7000
+设置	she zhi	7000
+发	fa	6950
+下载	xia zai	6950
+后	hou	6900
+导出	dao chu	6900
+作	zuo	6850
+导入	dao ru	6850
+里	li	6800
+删除	shan chu	6800
+用	yong	6750
+修改	xiu gai	6750
+道	dao	6700
+保存	bao cun	6700
+行	xing	6650
+取消	qu xiao	6650
+所	suo	6600
+确定	que ding	6600
+然	ran	6550
+问题	wen ti	6550
+家	jia	6500
+方法	fang fa	6500
+种	zhong	6450
+结果	jie guo	6450
+事	shi	6400
+开始	kai shi	6400
+成	cheng	6350
+结束	jie shu	6350
+方	fang	6300
+完成	wan cheng	6300
+多	duo	6250
+大家	da jia	6250
+经	jing	6200
+朋友	peng you	6200
+么	me	6150
+同学	tong xue	6150
+去	qu	6100
+老师	lao shi	6100
+法	fa	6050
+公司	gong si	6050
+学	xue	6000
+项目	xiang mu	6000
+如	ru	5950
+软件	ruan jian	5950
+都	dou	5900
+系统	xi tong	5900
+同	tong	5850
+安卓	an zhuo	5850
+现	xian	5800
+苹果	ping guo	5800
+当	dang	5750
+天气	tian qi	5750
+没	mei	5700
+北京	bei jing	5700
+动	dong	5650
+上海	shang hai	5650
+面	mian	5600
+深圳	shen zhen	5600
+起	qi	5550
+广州	guang zhou	5550
+看	kan	5500
+杭州	hang zhou	5500
+定	ding	5450
+成都	cheng du	5450
+天	tian	5400
+开心	kai xin	5400
+分	fen	5350
+快乐	kuai le	5350
+还	hai	5300
+健康	jian kang	5300
+进	jin	5250
+平安	ping an	5250
+好	hao	5200
+回家	hui jia	5200
+小	xiao	5150
+吃饭	chi fan	5150
+部	bu	5100
+睡觉	shui jiao	5100
+其	qi	5050
+上班	shang ban	5050
+些	xie	5000
+下班	xia ban	5000
+主	zhu	4950
+开会	kai hui	4950
+样	yang	4900
+休息	xiu xi	4900
+理	li	4850
+周末	zhou mo	4850
+心	xin	4800
+加油	jia you	4800
+本	ben	4750
+好的	hao de	4750
+前	qian	4700
+收到	shou dao	4700
+开	kai	4650
+明白	ming bai	4650
+但	dan	4600
+没问题	mei wen ti	4600
+因	yin	4550
+不好意思	bu hao yi si	4550
+只	zhi	4500
+对不起	dui bu qi	4500
+什么时候	shen me shi hou	4500
+从	cong	4450
+没关系	mei guan xi	4450
+想	xiang	4400
+非常感谢	fei chang gan xie	4400
+怎么样	zen me yang	4400
+实	shi	4350
+辛苦了	xin ku le	4350
+怎么办	zen me ban	4350
+日	ri	4300
+晚安	wan an	4300
+在哪里	zai na li	4300
+军	jun	4250
+早安	zao an	4250
+多少钱	duo shao qian	4250
+者	zhe	4200
+早上好	zao shang hao	4200
+意	yi	4150
+晚上好	wan shang hao	4150
+不用谢	bu yong xie	4150
+无	wu	4100
+下午好	xia wu hao	4100
+不客气	bu ke qi	4100
+力	li	4050
+再见	zai jian	4050
+一会儿	yi hui er	4050
+知道	zhi dao	4000
+差不多	cha bu duo	4000
+与	yu	3950
+觉得	jue de	3950
+越来越	yue lai yue	3950
+长	chang	3900
+希望	xi wang	3900
+一方面	yi fang mian	3900
+把	ba	3850
+需要	xu yao	3850
+另一方面	ling yi fang mian	3850
+机	ji	3800
+应该	ying gai	3800
+与此同时	yu ci tong shi	3800
+十	shi	3750
+可能	ke neng	3750
+换句话说	huan ju hua shuo	3750
+民	min	3700
+一定	yi ding	3700
+总的来说	zong de lai shuo	3700
+第	di	3650
+已经	yi jing	3650
+无论如何	wu lun ru he	3650
+公	gong	3600
+正在	zheng zai	3600
+不仅如此	bu jin ru ci	3600
+此	ci	3550
+一直	yi zhi	3550
+除此之外	chu ci zhi wai	3550
+已	yi	3500
+一起	yi qi	3500
+事实上	shi shi shang	3500
+工	gong	3450
+一样	yi yang	3450
+实际上	shi ji shang	3450
+使	shi	3400
+一般	yi ban	3400
+基本上	ji ben shang	3400
+情	qing	3350
+一点	yi dian	3350
+原则上	yuan ze shang	3350
+明	ming	3300
+一下	yi xia	3300
+理论上	li lun shang	3300
+性	xing	3250
+非常	fei chang	3250
+总体上	zong ti shang	3250
+知	zhi	3200
+特别	te bie	3200
+目前	mu qian	3200
+全	quan	3150
+比较	bi jiao	3150
+最近	zui jin	3150
+三	san	3100
+其实	qi shi	3100
+以前	yi qian	3100
+又	you	3050
+当然	dang ran	3050
+以后	yi hou	3050
+关	guan	3000
+虽然	sui ran	3000
+刚才	gang cai	3000
+点	dian	2950
+或者	huo zhe	2950
+马上	ma shang	2950
+正	zheng	2900
+而且	er qie	2900
+立刻	li ke	2900
+业	ye	2850
+不过	bu guo	2850
+突然	tu ran	2850
+外	wai	2800
+还是	hai shi	2800
+终于	zhong yu	2800
+将	jiang	2750
+就是	jiu shi	2750
+果然	guo ran	2750
+两	liang	2700
+不是	bu shi	2700
+竟然	jing ran	2700
+高	gao	2650
+居然	ju ran	2650
+间	jian	2600
+显然	xian ran	2600
+由	you	2550
+支持	zhi chi	2550
+必然	bi ran	2550
+问	wen	2500
+发展	fa zhan	2500
+偶尔	ou er	2500
+很	hen	2450
+社会	she hui	2450
+经常	jing chang	2450
+最	zui	2400
+经济	jing ji	2400
+通常	tong chang	2400
+重	zhong	2350
+技术	ji shu	2350
+总是	zong shi	2350
+并	bing	2300
+科学	ke xue	2300
+从来	cong lai	2300
+物	wu	2250
+文化	wen hua	2250
+根本	gen ben	2250
+手	shou	2200
+教育	jiao yu	2200
+完全	wan quan	2200
+应	ying	2150
+数学	shu xue	2150
+绝对	jue dui	2150
+战	zhan	2100
+语文	yu wen	2100
+相对	xiang dui	2100
+向	xiang	2050
+英语	ying yu	2050
+大概	da gai	2050
+头	tou	2000
+历史	li shi	2000
+也许	ye xu	2000
+文	wen	1980
+估计	gu ji	1980
+体	ti	1960
+感觉	gan jue	1960
+音乐	yin yue	1950
+政	zheng	1940
+印象	yin xiang	1940
+美	mei	1920
+态度	tai du	1920
+相	xiang	1900
+电影	dian ying	1900
+意见	yi jian	1900
+见	jian	1880
+想法	xiang fa	1880
+被	bei	1860
+思路	si lu	1860
+旅游	lv you	1850
+利	li	1840
+逻辑	luo ji	1840
+什	shen	1820
+原因	yuan yin	1820
+二	er	1800
+美食	mei shi	1800
+理由	li you	1800
+等	deng	1780
+条件	tiao jian	1780
+产	chan	1760
+情况	qing kuang	1760
+运动	yun dong	1750
+或	huo	1740
+状态	zhuang tai	1740
+新	xin	1720
+环境	huan jing	1720
+己	ji	1700
+跑步	pao bu	1700
+背景	bei jing	1700
+制	zhi	1680
+过程	guo cheng	1680
+身	shen	1660
+步骤	bu zhou	1660
+咖啡	ka fei	1650
+果	guo	1640
+细节	xi jie	1640
+加	jia	1620
+重点	zhong dian	1620
+西	xi	1600
+奶茶	nai cha	1600
+难点	nan dian	1600
+斯	si	1580
+亮点	liang dian	1580
+月	yue	1560
+优点	you dian	1560
+火锅	huo guo	1550
+话	hua	1540
+缺点	que dian	1540
+合	he	1520
+风险	feng xian	1520
+回	hui	1500
+微信	wei xin	1500
+机会	ji hui	1500
+特	te	1480
+支付宝	zhi fu bao	1480
+挑战	tiao zhan	1480
+代	dai	1460
+快递	kuai di	1460
+压力	ya li	1460
+内	nei	1440
+外卖	wai mai	1440
+动力	dong li	1440
+信	xin	1420
+高铁	gao tie	1420
+效率	xiao lv	1420
+表	biao	1400
+飞机	fei ji	1400
+质量	zhi liang	1400
+化	hua	1380
+地铁	di tie	1380
+成本	cheng ben	1380
+老	lao	1360
+医院	yi yuan	1360
+预算	yu suan	1360
+给	gei	1340
+银行	yin hang	1340
+收益	shou yi	1340
+世	shi	1320
+超市	chao shi	1320
+价值	jia zhi	1320
+位	wei	1300
+酒店	jiu dian	1300
+意义	yi yi	1300
+次	ci	1280
+密码	mi ma	1280
+作用	zuo yong	1280
+度	du	1260
+账号	zhang hao	1260
+效果	xiao guo	1260
+门	men	1240
+验证码	yan zheng ma	1240
+影响	ying xiang	1240
+任	ren	1220
+模糊音	mo hu yin	1220
+关系	guan xi	1220
+常	chang	1200
+防误触	fang wu chu	1200
+联系	lian xi	1200
+先	xian	1180
+深色模式	shen se mo shi	1180
+区别	qu bie	1180
+海	hai	1160
+浅色模式	qian se mo shi	1160
+差异	cha yi	1160
+通	tong	1140
+自由	zi you	1140
+变化	bian hua	1140
+教	jiao	1120
+世界	shi jie	1120
+趋势	qu shi	1120
+儿	er	1100
+未来	wei lai	1100
+方向	fang xiang	1100
+原	yuan	1080
+成功	cheng gong	1080
+标准	biao zhun	1080
+东	dong	1060
+努力	nu li	1060
+规范	gui fan	1060
+声	sheng	1040
+坚持	jian chi	1040
+原则	yuan ze	1040
+提	ti	1020
+发现	fa xian	1020
+规则	gui ze	1020
+立	li	1000
+解决	jie jue	1000
+制度	zhi du	1000
+流程	liu cheng	990
+及	ji	980
+设计	she ji	980
+机制	ji zhi	980
+结构	jie gou	970
+比	bi	960
+开发	kai fa	960
+架构	jia gou	960
+吧	ba	950
+模块	mo kuai	950
+员	yuan	940
+测试	ce shi	940
+吗	ma	940
+组件	zu jian	940
+啊	a	930
+工具	gong ju	930
+解	jie	920
+发布	fa bu	920
+哦	o	920
+平台	ping tai	920
+嗯	en	910
+服务	fu wu	910
+水	shui	900
+更新	geng xin	900
+哈	ha	900
+产品	chan pin	900
+哇	wa	890
+用户	yong hu	890
+名	ming	880
+版本	ban ben	880
+呀	ya	880
+客户	ke hu	880
+啦	la	870
+团队	tuan dui	870
+真	zhen	860
+功能	gong neng	860
+嘛	ma	860
+部门	bu men	860
+谁	shei	850
+领导	ling dao	850
+论	lun	840
+体验	ti yan	840
+哪	na	840
+同事	tong shi	840
+啥	sha	830
+合作伙伴	he zuo huo ban	830
+处	chu	820
+界面	jie mian	820
+咱	zan	820
+沟通	gou tong	820
+帮	bang	810
+交流	jiao liu	810
+走	zou	800
+风格	feng ge	800
+忙	mang	800
+讨论	tao lun	800
+义	yi	790
+慢	man	790
+协商	xie shang	790
+各	ge	780
+选择	xuan ze	780
+早	zao	780
+确认	que ren	780
+入	ru	770
+晚	wan	770
+反馈	fan kui	770
+几	ji	760
+记录	ji lu	760
+冷	leng	760
+汇报	hui bao	760
+口	kou	750
+热	re	750
+总结	zong jie	750
+认	ren	740
+管理	guan li	740
+暖	nuan	740
+分析	fen xi	740
+条	tiao	730
+凉	liang	730
+研究	yan jiu	730
+平	ping	720
+搜索	sou suo	720
+胖	pang	720
+调查	diao cha	720
+系	xi	710
+瘦	shou	710
+统计	tong ji	710
+气	qi	700
+建议	jian yi	700
+累	lei	700
+计算	ji suan	700
+题	ti	690
+饿	e	690
+评估	ping gu	690
+活	huo	680
+计划	ji hua	680
+饱	bao	680
+审核	shen he	680
+尔	er	670
+困	kun	670
+批准	pi zhun	670
+更	geng	660
+目标	mu biao	660
+疼	teng	660
+执行	zhi xing	660
+别	bie	650
+痛	tong	650
+实施	shi shi	650
+打	da	640
+安排	an pai	640
+病	bing	640
+推进	tui jin	640
+女	nv	630
+药	yao	630
+落实	luo shi	630
+变	bian	620
+通知	tong zhi	620
+医	yi	620
+检查	jian cha	620
+四	si	610
+护	hu	610
+验证	yan zheng	610
+神	shen	600
+消息	xiao xi	600
+爸	ba	600
+优化	you hua	600
+妈	ma	595
+总	zong	590
+哥	ge	590
+改进	gai jin	590
+姐	jie	585
+何	he	580
+文件	wen jian	580
+弟	di	580
+调整	tiao zheng	580
+妹	mei	575
+电	dian	570
+爷	ye	570
+升级	sheng ji	570
+奶	nai	565
+数	shu	560
+图片	tu pian	560
+叔	shu	560
+维护	wei hu	560
+姨	yi	555
+安	an	550
+孩	hai	550
+修复	xiu fu	550
+宝	bao	545
+少	shao	540
+视频	shi pin	540
+妻	qi	540
+排查	pai cha	540
+婚	hun	535
+报	bao	530
+恋	lian	530
+定位	ding wei	530
+猫	mao	525
+才	cai	520
+链接	lian jie	520
+狗	gou	520
+隐私	yin si	520
+鸟	niao	515
+结	jie	510
+鱼	yu	510
+安全	an quan	510
+鸡	ji	505
+反	fan	500
+地址	di zhi	500
+牛	niu	500
+加密	jia mi	500
+受	shou	495
+羊	yang	495
+目	mu	490
+猪	zhu	490
+权限	quan xian	490
+太	tai	485
+龙	long	485
+量	liang	480
+电话	dian hua	480
+虎	hu	480
+离线	li xian	480
+再	zai	475
+米	mi	475
+感	gan	470
+饭	fan	470
+震动	zhen dong	470
+建	jian	465
+菜	cai	465
+务	wu	460
+邮件	you jian	460
+肉	rou	460
+强度	qiang du	460
+做	zuo	455
+蛋	dan	455
+接	jie	450
+汤	tang	450
+手感	shou gan	450
+必	bi	445
+茶	cha	445
+场	chang	440
+日历	ri li	440
+酒	jiu	440
+灵敏	ling min	440
+件	jian	435
+糖	tang	435
+计	ji	430
+盐	yan	430
+准确	zhun que	430
+管	guan	425
+油	you	425
+期	qi	420
+醋	cu	420
+流畅	liu chang	420
+市	shi	415
+辣	la	415
+直	zhi	410
+甜	tian	410
+稳定	wen ding	410
+德	de	405
+酸	suan	405
+资	zi	400
+苦	ku	400
+简洁	jian jie	400
+命	ming	395
+咸	xian	395
+山	shan	390
+香	xiang	390
+美观	mei guan	390
+金	jin	385
+鲜	xian	385
+指	zhi	380
+嫩	nen	380
+实用	shi yong	380
+克	ke	375
+衣	yi	375
+许	xu	370
+裤	ku	370
+方便	fang bian	370
+统	tong	365
+鞋	xie	365
+区	qu	360
+帽	mao	360
+快捷	kuai jie	360
+保	bao	355
+包	bao	355
+至	zhi	350
+房	fang	350
+高效	gao xiao	350
+队	dui	345
+屋	wu	345
+形	xing	340
+床	chuang	340
+智能	zhi neng	340
+社	she	335
+桌	zhuo	335
+便	bian	330
+椅	yi	330
+自动	zi dong	330
+空	kong	325
+窗	chuang	325
+决	jue	320
+灯	deng	320
+手动	shou dong	320
+治	zhi	315
+墙	qiang	315
+展	zhan	310
+楼	lou	310
+默认	mo ren	310
+马	ma	305
+桥	qiao	305
+科	ke	300
+船	chuan	300
+自定义	zi ding yi	300
+司	si	295
+站	zhan	295
+五	wu	290
+票	piao	290
+快捷键	kuai jie jian	290
+基	ji	285
+座	zuo	285
+眼	yan	280
+班	ban	280
+剪贴板	jian tie ban	280
+书	shu	275
+课	ke	275
+非	fei	270
+考	kao	270
+候选词	hou xuan ci	270
+则	ze	265
+试	shi	265
+听	ting	260
+通讯录	tong xun lu	260
+白	bai	255
+卷	juan	255
+却	que	250
+笔	bi	250
+朋友圈	peng you quan	250
+界	jie	245
+纸	zhi	245
+达	da	240
+公众号	gong zhong hao	240
+光	guang	235
+画	hua	235
+放	fang	230
+写	xie	230
+小程序	xiao cheng xu	230
+强	qiang	225
+读	du	225
+即	ji	220
+念	nian	220
+浏览器	liu lan qi	220
+像	xiang	215
+背	bei	215
+难	nan	210
+练	lian	210
+摄像头	she xiang tou	210
+且	qie	205
+习	xi	205
+权	quan	200
+唱	chang	200
+充电器	chong dian qi	200
+思	si	198
+王	wang	196
+跳	tiao	195
+象	xiang	194
+完	wan	192
+设	she	190
+玩	wan	190
+蓝牙耳机	lan ya er ji	190
+式	shi	188
+色	se	186
+游	you	185
+路	lu	184
+记	ji	182
+南	nan	180
+戏	xi	180
+无线网络	wu xian wang luo	180
+品	pin	178
+住	zhu	176
+球	qiu	175
+告	gao	174
+类	lei	172
+求	qiu	170
+泳	yong	170
+移动硬盘	yi dong ying pan	170
+据	ju	168
+程	cheng	166
+骑	qi	165
+北	bei	164
+边	bian	162
+死	si	160
+爬	pa	160
+张	zhang	158
+该	gai	156
+旅	lv	155
+交	jiao	154
+规	gui	152
+万	wan	150
+吃	chi	150
+取	qu	148
+拉	la	146
+喝	he	145
+格	ge	144
+望	wang	142
+觉	jue	140
+买	mai	140
+术	shu	138
+领	ling	136
+卖	mai	135
+共	gong	134
+确	que	132
+传	chuan	130
+钱	qian	130
+师	shi	128
+观	guan	126
+花	hua	125
+清	qing	124
+今	jin	122
+院	yuan	120
+草	cao	120
+让	rang	118
+识	shi	116
+树	shu	115
+候	hou	114
+带	dai	112
+导	dao	110
+云	yun	110
+争	zheng	108
+雨	yu	108
+运	yun	106
+雪	xue	106
+笑	xiao	104
+春	chun	104
+飞	fei	102
+夏	xia	102
+风	feng	100
+秋	qiu	100
+步	bu	98
+冬	dong	98
+改	gai	96
+红	hong	96
+收	shou	94
+蓝	lan	94
+根	gen	92
+绿	lv	92
+干	gan	90
+黄	huang	90
+造	zao	88
+黑	hei	88
+言	yan	86
+联	lian	84
+持	chi	82
+组	zu	80
+每	mei	78
+济	ji	76
+车	che	74
+亲	qin	72
+极	ji	70
+林	lin	68
+服	fu	66
+快	kuai	64
+办	ban	62
+议	yi	60
+往	wang	58
+元	yuan	56
+英	ying	54
+士	shi	52
+证	zheng	50
+近	jin	49
+失	shi	48
+转	zhuan	47
+夫	fu	46
+令	ling	45
+准	zhun	44
+布	bu	43
+始	shi	42
+怎	zen	41
+呢	ne	40
+存	cun	39
+未	wei	38
+远	yuan	37
+叫	jiao	36
+台	tai	35
+单	dan	34
+影	ying	33
+具	ju	32
+罗	luo	31
+字	zi	30
+爱	ai	29
+击	ji	28
+流	liu	27
+备	bei	26
+兵	bing	25
+连	lian	24
+调	diao	23
+深	shen	22
+商	shang	21
+算	suan	20
+质	zhi	19
+团	tuan	18
+集	ji	17
+百	bai	16
+需	xu	15
