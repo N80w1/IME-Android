@@ -34,7 +34,8 @@ class SmartInputMethodService : InputMethodService(),
     AntiMistouchKeyboardView.KeyListener,
     CandidateBarView.CandidateListener,
     EditPanelView.Listener,
-    CandidateGridView.Listener {
+    CandidateGridView.Listener,
+    ClipboardHistoryView.Listener {
 
     private lateinit var prefs: ImePreferences
     private lateinit var db: DictionaryDbHelper
@@ -47,6 +48,13 @@ class SmartInputMethodService : InputMethodService(),
     private var editMode: Boolean = false
     private var candidateGrid: CandidateGridView? = null
     private var gridExpanded: Boolean = false
+    private var clipboardHistoryView: ClipboardHistoryView? = null
+    private val clipboardPrefsName = "ime_clipboard_history"
+    private val clipboardItemsKey = "items"
+    private var clipboardManager: ClipboardManager? = null
+    private val clipboardListener = ClipboardManager.OnPrimaryClipChangedListener {
+        captureClipboard()
+    }
 
     private val composingBuffer = StringBuilder()
     private var currentCandidates: List<CandidateItem> = emptyList()
@@ -77,6 +85,8 @@ class SmartInputMethodService : InputMethodService(),
         serviceScope.launch(Dispatchers.IO) {
             db.ensureBaseDictionariesLoaded()
         }
+        clipboardManager = getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager
+        runCatching { clipboardManager?.addPrimaryClipChangedListener(clipboardListener) }
     }
 
     override fun onCreateInputView(): View {
@@ -97,10 +107,15 @@ class SmartInputMethodService : InputMethodService(),
             listener = this@SmartInputMethodService
             visibility = View.GONE
         }
+        val history = ClipboardHistoryView(this).apply {
+            listener = this@SmartInputMethodService
+            visibility = View.GONE
+        }
         candidateBar = bar
         keyboardView = kb
         editPanel = edit
         candidateGrid = grid
+        clipboardHistoryView = history
         editMode = false
         gridExpanded = false
         root.addView(bar, LinearLayout.LayoutParams(
@@ -116,6 +131,10 @@ class SmartInputMethodService : InputMethodService(),
             LinearLayout.LayoutParams.WRAP_CONTENT
         ))
         root.addView(grid, LinearLayout.LayoutParams(
+            LinearLayout.LayoutParams.MATCH_PARENT,
+            LinearLayout.LayoutParams.WRAP_CONTENT
+        ))
+        root.addView(history, LinearLayout.LayoutParams(
             LinearLayout.LayoutParams.MATCH_PARENT,
             LinearLayout.LayoutParams.WRAP_CONTENT
         ))
@@ -212,6 +231,7 @@ class SmartInputMethodService : InputMethodService(),
     }
 
     override fun onDestroy() {
+        runCatching { clipboardManager?.removePrimaryClipChangedListener(clipboardListener) }
         serviceScope.cancel()
         super.onDestroy()
     }
@@ -484,6 +504,7 @@ class SmartInputMethodService : InputMethodService(),
     private fun exitEditMode() {
         editMode = false
         editPanel?.visibility = View.GONE
+        clipboardHistoryView?.visibility = View.GONE
         keyboardView?.visibility = View.VISIBLE
     }
 
@@ -493,30 +514,95 @@ class SmartInputMethodService : InputMethodService(),
 
     override fun onEditAction(action: EditPanelView.EditAction) {
         val ic = currentInputConnection ?: return
-        prepareForEditAction()
-        when (action) {
-            EditPanelView.EditAction.LEFT -> sendCursorKey(KeyEvent.KEYCODE_DPAD_LEFT)
-            EditPanelView.EditAction.RIGHT -> sendCursorKey(KeyEvent.KEYCODE_DPAD_RIGHT)
-            EditPanelView.EditAction.UP -> sendCursorKey(KeyEvent.KEYCODE_DPAD_UP)
-            EditPanelView.EditAction.DOWN -> sendCursorKey(KeyEvent.KEYCODE_DPAD_DOWN)
-            EditPanelView.EditAction.TOP -> moveCursorToDocumentEdge(toStart = true)
-            EditPanelView.EditAction.BOTTOM -> moveCursorToDocumentEdge(toStart = false)
-            EditPanelView.EditAction.SELECT_ALL -> ic.performContextMenuAction(android.R.id.selectAll)
-            EditPanelView.EditAction.COPY -> ic.performContextMenuAction(android.R.id.copy)
-            EditPanelView.EditAction.PASTE -> {
-                if (!isPasswordField) {
-                    ic.performContextMenuAction(android.R.id.paste)
+        runCatching {
+            prepareForEditAction()
+            when (action) {
+                EditPanelView.EditAction.LEFT -> moveCursor(Direction.LEFT, selecting = false)
+                EditPanelView.EditAction.RIGHT -> moveCursor(Direction.RIGHT, selecting = false)
+                EditPanelView.EditAction.UP -> moveCursor(Direction.UP, selecting = false)
+                EditPanelView.EditAction.DOWN -> moveCursor(Direction.DOWN, selecting = false)
+                EditPanelView.EditAction.TOP -> moveCursorToDocumentEdge(toStart = true)
+                EditPanelView.EditAction.BOTTOM -> moveCursorToDocumentEdge(toStart = false)
+                EditPanelView.EditAction.SELECT_ALL -> ic.performContextMenuAction(android.R.id.selectAll)
+                EditPanelView.EditAction.COPY -> {
+                    ic.performContextMenuAction(android.R.id.copy)
+                    android.os.Handler(android.os.Looper.getMainLooper()).postDelayed({ captureClipboard() }, 200L)
+                }
+                EditPanelView.EditAction.PASTE -> {
+                    if (!isPasswordField) {
+                        ic.performContextMenuAction(android.R.id.paste)
+                    }
+                }
+                EditPanelView.EditAction.SEL_LEFT -> moveCursor(Direction.LEFT, selecting = true)
+                EditPanelView.EditAction.SEL_RIGHT -> moveCursor(Direction.RIGHT, selecting = true)
+                EditPanelView.EditAction.SEL_UP -> moveCursor(Direction.UP, selecting = true)
+                EditPanelView.EditAction.SEL_DOWN -> moveCursor(Direction.DOWN, selecting = true)
+                EditPanelView.EditAction.DELETE -> sendCursorKey(KeyEvent.KEYCODE_DEL)
+                EditPanelView.EditAction.ENTER -> sendCursorKey(KeyEvent.KEYCODE_ENTER)
+            }
+            resetChineseContext()
+            updateAutoCapitalizeIfNeeded()
+        }
+    }
+
+    private enum class Direction { LEFT, RIGHT, UP, DOWN }
+
+    private fun moveCursor(direction: Direction, selecting: Boolean) {
+        val ic = currentInputConnection ?: return
+        val extracted = runCatching {
+            ic.getExtractedText(android.view.inputmethod.ExtractedTextRequest(), 0)
+        }.getOrNull()
+        val text = extracted?.text?.toString()
+        if (extracted == null || text == null) {
+            val keyCode = when (direction) {
+                Direction.LEFT -> KeyEvent.KEYCODE_DPAD_LEFT
+                Direction.RIGHT -> KeyEvent.KEYCODE_DPAD_RIGHT
+                Direction.UP -> KeyEvent.KEYCODE_DPAD_UP
+                Direction.DOWN -> KeyEvent.KEYCODE_DPAD_DOWN
+            }
+            sendCursorKey(keyCode, shift = selecting)
+            return
+        }
+        val offset = extracted.startOffset
+        val selStart = extracted.selectionStart.coerceIn(0, text.length)
+        val selEnd = extracted.selectionEnd.coerceIn(0, text.length)
+        val caret = when (direction) {
+            Direction.LEFT, Direction.UP -> selStart
+            Direction.RIGHT, Direction.DOWN -> selEnd
+        }
+        val target = when (direction) {
+            Direction.LEFT -> (caret - 1).coerceAtLeast(0)
+            Direction.RIGHT -> (caret + 1).coerceAtMost(text.length)
+            Direction.UP -> {
+                val lineStart = text.lastIndexOf('\n', (caret - 1).coerceAtLeast(0)) + 1
+                if (lineStart == 0) {
+                    0
+                } else {
+                    val column = caret - lineStart
+                    val prevLineEnd = lineStart - 1
+                    val prevLineStart = text.lastIndexOf('\n', (prevLineEnd - 1).coerceAtLeast(0)) + 1
+                    minOf(prevLineStart + column, prevLineEnd)
                 }
             }
-            EditPanelView.EditAction.SEL_LEFT -> sendCursorKey(KeyEvent.KEYCODE_DPAD_LEFT, shift = true)
-            EditPanelView.EditAction.SEL_RIGHT -> sendCursorKey(KeyEvent.KEYCODE_DPAD_RIGHT, shift = true)
-            EditPanelView.EditAction.SEL_UP -> sendCursorKey(KeyEvent.KEYCODE_DPAD_UP, shift = true)
-            EditPanelView.EditAction.SEL_DOWN -> sendCursorKey(KeyEvent.KEYCODE_DPAD_DOWN, shift = true)
-            EditPanelView.EditAction.DELETE -> sendCursorKey(KeyEvent.KEYCODE_DEL)
-            EditPanelView.EditAction.ENTER -> sendCursorKey(KeyEvent.KEYCODE_ENTER)
+            Direction.DOWN -> {
+                val lineStart = text.lastIndexOf('\n', (caret - 1).coerceAtLeast(0)) + 1
+                val column = caret - lineStart
+                val nextNewline = text.indexOf('\n', caret)
+                if (nextNewline < 0) {
+                    text.length
+                } else {
+                    val nextLineStart = nextNewline + 1
+                    val nextLineEnd = text.indexOf('\n', nextLineStart).let { if (it < 0) text.length else it }
+                    minOf(nextLineStart + column, nextLineEnd)
+                }
+            }
         }
-        resetChineseContext()
-        updateAutoCapitalizeIfNeeded()
+        if (selecting) {
+            val anchor = selStart
+            ic.setSelection(offset + minOf(anchor, target), offset + maxOf(anchor, target))
+        } else {
+            ic.setSelection(offset + target, offset + target)
+        }
     }
 
     override fun onClipboardRequested() {
@@ -524,14 +610,77 @@ class SmartInputMethodService : InputMethodService(),
             editPanel?.setClipboardPreview("", enabled = false)
             return
         }
-        val clipboard = getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager
-        val text = clipboard?.primaryClip
-            ?.takeIf { it.itemCount > 0 }
-            ?.getItemAt(0)
-            ?.coerceToText(this)
-            ?.toString()
-            .orEmpty()
-        editPanel?.setClipboardPreview(text, enabled = true)
+        captureClipboard()
+        showClipboardHistory()
+    }
+
+    override fun onHistoryItemSelected(text: String) {
+        closeClipboardHistory()
+        onClipboardInsert(text)
+    }
+
+    override fun onClearHistory() {
+        saveClipboardHistory(emptyList())
+        clipboardHistoryView?.setItems(emptyList())
+    }
+
+    override fun onCloseHistory() {
+        closeClipboardHistory()
+    }
+
+    private fun showClipboardHistory() {
+        closeCandidateGrid()
+        editPanel?.visibility = View.GONE
+        keyboardView?.visibility = View.GONE
+        clipboardHistoryView?.visibility = View.VISIBLE
+        clipboardHistoryView?.setItems(loadClipboardHistory())
+        clipboardHistoryView?.refreshTheme()
+    }
+
+    private fun closeClipboardHistory() {
+        clipboardHistoryView?.visibility = View.GONE
+        if (editMode) {
+            editPanel?.visibility = View.VISIBLE
+        } else if (!gridExpanded) {
+            keyboardView?.visibility = View.VISIBLE
+        }
+    }
+
+    private fun captureClipboard() {
+        if (isPasswordField) return
+        val text = runCatching {
+            clipboardManager?.primaryClip
+                ?.takeIf { it.itemCount > 0 }
+                ?.getItemAt(0)
+                ?.coerceToText(this)
+                ?.toString()
+                .orEmpty()
+        }.getOrDefault("")
+        val clean = text.trim()
+        if (clean.isEmpty()) return
+        val capped = clean.take(10000)
+        val history = loadClipboardHistory().toMutableList()
+        history.remove(capped)
+        history.add(0, capped)
+        saveClipboardHistory(history.take(30))
+    }
+
+    private fun loadClipboardHistory(): List<String> {
+        val raw = getSharedPreferences(clipboardPrefsName, Context.MODE_PRIVATE)
+            .getString(clipboardItemsKey, null) ?: return emptyList()
+        return runCatching {
+            val arr = org.json.JSONArray(raw)
+            List(arr.length()) { arr.optString(it) }.filter { it.isNotBlank() }
+        }.getOrDefault(emptyList())
+    }
+
+    private fun saveClipboardHistory(items: List<String>) {
+        val arr = org.json.JSONArray()
+        items.forEach { arr.put(it) }
+        getSharedPreferences(clipboardPrefsName, Context.MODE_PRIVATE)
+            .edit()
+            .putString(clipboardItemsKey, arr.toString())
+            .apply()
     }
 
     override fun onClipboardInsert(text: String) {
@@ -603,7 +752,8 @@ class SmartInputMethodService : InputMethodService(),
 
         queryJob?.cancel()
         queryJob = serviceScope.launch {
-            val results = withContext(Dispatchers.IO) {
+            val results = runCatching {
+                withContext(Dispatchers.IO) {
                 when (mode) {
                     AntiMistouchKeyboardView.KeyboardMode.PINYIN ->
                         pinyinEngine.queryCandidates(
@@ -620,7 +770,8 @@ class SmartInputMethodService : InputMethodService(),
                     AntiMistouchKeyboardView.KeyboardMode.SYMBOLS ->
                         emptyList()
                 }
-            }
+                }
+            }.getOrDefault(emptyList())
             if (gen == queryGeneration && composingBuffer.toString() == snapshot) {
                 currentCandidates = results
                 candidatesForInput = snapshot

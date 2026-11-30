@@ -149,10 +149,14 @@ class DictionaryDbHelper private constructor(private val appContext: Context) :
      * - Backfills origin_source='base' & origin_freq on previously promoted base words
      * - Marks seeded=true ONLY after both Chinese & English base seeds succeed
      */
+    @Volatile
+    private var seedAttempted: Boolean = false
+
     fun ensureBaseDictionariesLoaded() {
-        if (seeded) return
+        if (seeded || seedAttempted) return
         synchronized(writeLock) {
-            if (seeded) return
+            if (seeded || seedAttempted) return
+            seedAttempted = true
             val db = writableDatabase
             val storedVersion = getMetaInt(db, META_BASE_DICT_VERSION, 0)
             val zhBaseCount = countRows(db, "user_words", "origin_source = ?", arrayOf(WordEntry.SOURCE_BASE))

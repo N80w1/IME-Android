@@ -155,7 +155,8 @@ class CandidateBarView @JvmOverloads constructor(
         val pillBg = if (isDark) Color.parseColor("#3A3A3C") else Color.parseColor("#FFFFFF")
         val topPillBg = if (isDark) Color.parseColor("#1E3A5F") else Color.parseColor("#E8F2FF")
 
-        while (pillPool.size < items.size) {
+        val stripItems = items.take(50)
+        while (pillPool.size < stripItems.size) {
             val tv = TextView(context).apply {
                 textSize = 16f
                 gravity = Gravity.CENTER
@@ -171,8 +172,8 @@ class CandidateBarView @JvmOverloads constructor(
 
         for (i in pillPool.indices) {
             val tv = pillPool[i]
-            if (i < items.size) {
-                val item = items[i]
+            if (i < stripItems.size) {
+                val item = stripItems[i]
                 val isFirst = i == 0
                 tv.visibility = View.VISIBLE
                 tv.text = if (item.isCorrection) "${item.text}*" else item.text
