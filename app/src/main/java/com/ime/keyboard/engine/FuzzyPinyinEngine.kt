@@ -96,7 +96,7 @@ class FuzzyPinyinEngine(
             val isExactInput = entry.pinyinCompact == clean
             val exactBonus = if (isExactInput) 1200.0 else 0.0
             val userBonus = when (entry.source) {
-                WordEntry.SOURCE_USER -> 900.0
+                WordEntry.SOURCE_USER -> 20000.0
                 WordEntry.SOURCE_IMPORTED -> 500.0
                 WordEntry.SOURCE_BASE -> 0.0
                 else -> 250.0

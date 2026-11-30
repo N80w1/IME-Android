@@ -220,8 +220,9 @@ class SmartInputMethodService : InputMethodService(),
         suppressSuggestions = isPasswordField || noSuggestionsFlag || sensitiveTextVariation
 
         val incognitoFlag = (info.imeOptions and EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING) != 0
-        // Strict privacy: disable personalized learning & personal dictionary lookup on ALL sensitive/incognito/no-suggestion fields
-        allowPersonalizedLearning = !isPasswordField && !incognitoFlag && !suppressSuggestions
+        // Learning stays on for ordinary fields (including email/uri/filter); only password and
+        // incognito (IME_FLAG_NO_PERSONALIZED_LEARNING) fields disable it.
+        allowPersonalizedLearning = !isPasswordField && !incognitoFlag
     }
 
     override fun onFinishInputView(finishingInput: Boolean) {

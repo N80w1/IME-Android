@@ -2,18 +2,18 @@
 你好	ni hao	9500
 谢谢	xie xie	9200
 中国	zhong guo	9000
-了	le	9000
-了	liao	9000
-是	shi	8933
+了	le	9600
+了	liao	9600
+是	shi	9600
 我们	wo men	8900
-在	zai	8875
-的	de	8769
-的	di	8769
-和	he	8702
-和	huo	8702
+在	zai	9600
+的	de	9600
+的	di	9600
+和	he	9600
+和	huo	9600
 你们	ni men	8700
 他们	ta men	8600
-有	you	8527
+有	you	9600
 什么	shen me	8500
 一个	yi ge	8500
 人民代表大会	ren min dai biao da hui	8500
@@ -257,7 +257,7 @@
 一两点	yi liang dian	8500
 一两日	yi liang ri	8500
 一三	yi san	8500
-他	ta	8492
+他	ta	9600
 高喊	gao han	8488
 香辣	xiang la	8488
 预警机	yu jing ji	8488
@@ -659,7 +659,7 @@
 乐舞	yue wu	8429
 中国政协	zhong guo zheng xie	8429
 东坡肉	dong po rou	8429
-不	bu	8423
+不	bu	9600
 鱼花	yu hua	8417
 鱼松	yu song	8417
 香炉	xiang lu	8417
@@ -1532,7 +1532,7 @@
 两倍	liang bei	8368
 东华门	dong hua men	8368
 专员	zhuan yuan	8368
-我	wo	8364
+我	wo	9600
 顽皮	wan pi	8356
 陈新甲	chen xin jia	8356
 逃难	tao nan	8356
@@ -1607,7 +1607,7 @@
 公开赛	gong kai sai	8344
 乡里	xiang li	8344
 不可不	bu ke bu	8344
-人	ren	8333
+人	ren	9600
 鸭绿江	ya lu jiang	8332
 高官	gao guan	8332
 高价	gao jia	8332
@@ -1647,7 +1647,7 @@
 书法家	shu fa jia	8332
 书上	shu shang	8332
 不力	bu li	8332
-也	ye	8322
+也	ye	9600
 门边	men bian	8319
 长相	zhang xiang	8319
 退去	tui qu	8319
@@ -1727,7 +1727,7 @@
 五尺	wu chi	8307
 九大	jiu da	8307
 为什么	wei shen me	8300
-为	wei	8296
+为	wei	9600
 雷霆	lei ting	8294
 门派	men pai	8294
 道谢	dao xie	8294
@@ -1905,7 +1905,7 @@
 位移	wei yi	8257
 中科院	zhong ke yuan	8257
 上皮	shang pi	8257
-就	jiu	8245
+就	jiu	9600
 高加索	gao jia suo	8244
 里里外外	li li wai wai	8244
 郡县	jun xian	8244
@@ -2060,8 +2060,8 @@
 交情	jiao qing	8219
 二中全会	er zhong quan hui	8219
 上上下下	shang shang xia xia	8219
-这	zhe	8218
-上	shang	8209
+这	zhe	9600
+上	shang	9600
 龙井	long jing	8206
 魏巍	wei wei	8206
 香精	xiang jing	8206
@@ -2160,7 +2160,7 @@
 伊万	yi wan	8193
 人丛	ren cong	8193
 乌黑	wu hei	8193
-年	nian	8184
+年	nian	9600
 锐气	rui qi	8180
 重创	zhong chuang	8180
 遮掩	zhe yan	8180
@@ -2214,7 +2214,7 @@
 专权	zhuan quan	8180
 不为过	bu wei guo	8180
 一开	yi kai	8180
-中	zhong	8170
+中	zhong	9600
 马德里	ma de li	8167
 题写	ti xie	8167
 隐隐约约	yin yin yue yue	8167
@@ -2319,7 +2319,7 @@
 七里沟	qi li gou	8154
 七八	qi ba	8154
 可以	ke yi	8150
-你	ni	8147
+你	ni	9600
 韦一笑	wei yi xiao	8141
 铁匠	tie jiang	8141
 配位	pei wei	8141
@@ -2460,8 +2460,8 @@
 下决心	xia jue xin	8114
 上街	shang jie	8114
 一肚子	yi du zi	8114
-说	shuo	8105
-说	yue	8105
+说	shuo	9600
+说	yue	9600
 鳞片	lin pian	8101
 马三俊	ma san jun	8101
 顿足	dun zu	8101
@@ -2514,7 +2514,7 @@
 不经意	bu jing yi	8101
 一整套	yi zheng tao	8101
 但是	dan shi	8100
-一	yi	8099
+一	yi	9600
 险峻	xian jun	8088
 阐释	chan shi	8088
 银行家	yin hang jia	8088
@@ -2614,7 +2614,7 @@
 亭子	ting zi	8075
 交易会	jiao yi hui	8075
 一瞬	yi shun	8075
-到	dao	8062
+到	dao	9600
 黄道	huang dao	8061
 马鞭	ma bian	8061
 青石	qing shi	8061
@@ -2660,8 +2660,8 @@
 不相干	bu xiang gan	8061
 三重	san chong	8061
 一心一意	yi xin yi yi	8061
-都	dou	8053
-都	du	8053
+都	dou	9600
+都	du	9600
 因为	yin wei	8050
 龙舟	long zhou	8048
 鼠标	shu biao	8048
@@ -2760,7 +2760,7 @@
 主营业务	zhu ying ye wu	8034
 丧生	sang sheng	8034
 不一会儿	bu yi hui er	8034
-等	deng	8031
+等	deng	9600
 鬼魂	gui hun	8021
 鬼鬼祟祟	gui gui sui sui	8021
 高丽	gao li	8021
@@ -2873,9 +2873,9 @@
 举子	ju zi	8007
 不正	bu zheng	8007
 一中全会	yi zhong quan hui	8007
-着	zhe	8007
-着	zhao	8007
-着	zhuo	8007
+着	zhe	9300
+着	zhao	9600
+着	zhuo	9600
 所以	suo yi	8000
 韧性	ren xing	7993
 降温	jiang wen	7993
@@ -2931,7 +2931,7 @@
 严明	yan ming	7993
 三岁	san sui	7993
 一例	yi li	7993
-对	dui	7993
+对	dui	9600
 骡马	luo ma	7979
 香火	xiang huo	7979
 饭铺	fan pu	7979
@@ -3242,10 +3242,10 @@
 上楼	shang lou	7910
 上交	shang jiao	7910
 三丈	san zhang	7910
-来	lai	7907
-与	yu	7905
-地	di	7903
-地	de	7903
+来	lai	9600
+与	yu	9600
+地	di	9300
+地	de	9300
 现在	xian zai	7900
 鼻梁	bi liang	7895
 马达加斯加	ma da jia si jia	7895
@@ -3297,9 +3297,9 @@
 一瞬间	yi shun jian	7895
 一百年	yi bai nian	7895
 一席	yi xi	7895
-还	hai	7889
-还	huan	7889
-要	yao	7887
+还	hai	9600
+还	huan	9600
+要	yao	9600
 黄牛	huang niu	7881
 黄牌	huang pai	7881
 随军	sui jun	7881
@@ -3417,7 +3417,7 @@
 代言人	dai yan ren	7867
 严严实实	yan yan shi shi	7867
 不单	bu dan	7867
-又	you	7863
+又	you	9300
 马鞍	ma an	7853
 顾金标	gu jin biao	7853
 集群	ji qun	7853
@@ -3539,9 +3539,9 @@
 不二	bu er	7838
 上朝	shang chao	7838
 一声不吭	yi sheng bu keng	7838
-大	da	7834
-大	dai	7834
-而	er	7830
+大	da	9600
+大	dai	9600
+而	er	9600
 魏清慧	wei qing hui	7824
 逼人	bi ren	7824
 跃入	yue ru	7824
@@ -3586,8 +3586,8 @@
 亲率	qin lv	7824
 五位	wu wei	7824
 两碗	liang wan	7824
-之	zhi	7820
-道	dao	7818
+之	zhi	9600
+道	dao	9300
 风韵	feng yun	7809
 颜面	yan mian	7809
 雷击	lei ji	7809
@@ -3657,7 +3657,7 @@
 不配	bu pei	7809
 上映	shang ying	7809
 明天	ming tian	7800
-以	yi	7797
+以	yi	9300
 饮宴	yin yan	7794
 预备队	yu bei dui	7794
 陈永福	chen yong fu	7794
@@ -3708,9 +3708,9 @@
 两河	liang he	7794
 上访	shang fang	7794
 一刹那	yi cha na	7794
-得	de	7789
-得	dei	7789
-她	ta	7787
+得	de	9000
+得	dei	9600
+她	ta	9300
 鲁莽	lu mang	7780
 霸道	ba dao	7780
 通知书	tong zhi shu	7780
@@ -3893,8 +3893,8 @@
 一幢	yi chuang	7750
 一尊	yi zun	7750
 一如既往	yi ru ji wang	7750
-个	ge	7745
-后	hou	7741
+个	ge	9600
+后	hou	9600
 高频	gao pin	7735
 马赛	ma sai	7735
 霍地	huo di	7735
@@ -3953,8 +3953,8 @@
 上万	shang wan	7735
 一统	yi tong	7735
 一米	yi mi	7735
-去	qu	7734
-将	jiang	7729
+去	qu	9600
+将	jiang	9600
 龙骨	long gu	7720
 首个	shou ge	7720
 馆长	guan zhang	7720
@@ -4165,10 +4165,10 @@
 交手	jiao shou	7675
 一叠	yi die	7675
 一举成名	yi ju cheng ming	7675
-那	na	7669
-但	dan	7664
-从	cong	7663
-月	yue	7662
+那	na	9600
+但	dan	9600
+从	cong	9600
+月	yue	9300
 黑压压	hei ya ya	7660
 饰演	shi yan	7660
 领主	ling zhu	7660
@@ -4232,8 +4232,8 @@
 不悦	bu yue	7660
 不做声	bu zuo sheng	7660
 时候	shi hou	7650
-下	xia	7650
-把	ba	7649
+下	xia	9600
+把	ba	9600
 饼干	bing gan	7644
 飓风	ju feng	7644
 韩信	han xin	7644
@@ -4301,8 +4301,8 @@
 两三年	liang san nian	7644
 不慌不忙	bu huang bu mang	7644
 下文	xia wen	7644
-被	bei	7642
-于	yu	7638
+被	bei	9600
+于	yu	9300
 黄瓜	huang gua	7629
 饱受	bao shou	7629
 银牌	yin pai	7629
@@ -4357,7 +4357,7 @@
 专管	zhuan guan	7629
 下定决心	xia ding jue xin	7629
 三端	san duan	7629
-时	shi	7623
+时	shi	9300
 默不作声	mo bu zuo sheng	7613
 骨灰	gu hui	7613
 马刀	ma dao	7613
@@ -4414,9 +4414,9 @@
 两段	liang duan	7613
 不为人知	bu wei ren zhi	7613
 一抹	yi mo	7613
-只	zhi	7608
+只	zhi	9300
 工作	gong zuo	7600
-王	wang	7600
+王	wang	9300
 鹿杖客	lu zhang ke	7598
 队形	dui xing	7598
 门道	men dao	7598
@@ -4468,10 +4468,10 @@
 五品	wu pin	7598
 世界市场	shi jie shi chang	7598
 万无一失	wan wu yi shi	7598
-多	duo	7592
-李	li	7592
-过	guo	7585
-张	zhang	7584
+多	duo	9600
+李	li	9000
+过	guo	9600
+张	zhang	9300
 鼾声	han sheng	7582
 高寒	gao han	7582
 高宗	gao zong	7582
@@ -4538,8 +4538,8 @@
 不符	bu fu	7582
 不息	bu xi	7582
 刘	liu	7576
-可	ke	7572
-陈	chen	7568
+可	ke	9600
+陈	chen	9600
 高歌	gao ge	7566
 雏形	chu xing	7566
 阶段性	jie duan xing	7566
@@ -4614,10 +4614,10 @@
 丘吉尔	qiu ji er	7566
 三口	san kou	7566
 一跃而起	yi yue er qi	7566
-杨	yang	7560
-并	bing	7558
-能	neng	7553
-黄	huang	7552
+杨	yang	9300
+并	bing	9600
+能	neng	9600
+黄	huang	9600
 风寒	feng han	7551
 陈达海	chen da hai	7551
 阻击	zu ji	7551
@@ -4681,11 +4681,11 @@
 下狱	xia yu	7551
 一朝	yi zhao	7551
 学习	xue xi	7550
-好	hao	7549
-会	hui	7546
-会	kuai	7546
+好	hao	9600
+会	hui	9600
+会	kuai	9600
 赵	zhao	7544
-周	zhou	7536
+周	zhou	9300
 高迎祥	gao ying xiang	7535
 驾崩	jia beng	7535
 雷雨	lei yu	7535
@@ -4824,8 +4824,8 @@
 一阵风	yi zhen feng	7519
 一把抓	yi ba zhua	7519
 一大半	yi da ban	7519
-孙	sun	7512
-胡	hu	7504
+孙	sun	9600
+胡	hu	9000
 韩小莹	han xiao ying	7503
 霉菌	mei jun	7503
 阿尔泰山	a er tai shan	7503
@@ -4908,10 +4908,10 @@
 专访	zhuan fang	7503
 专业课	zhuan ye ke	7503
 上攻	shang gong	7503
-出	chu	7501
+出	chu	9600
 生活	sheng huo	7500
 朱	zhu	7496
-高	gao	7488
+高	gao	9600
 鼓乐声	gu yue sheng	7487
 黑马	hei ma	7487
 魏学曾	wei xue ceng	7487
@@ -4981,7 +4981,7 @@
 中山大学	zhong shan da xue	7487
 不灵	bu ling	7487
 一列	yi lie	7487
-林	lin	7480
+林	lin	9600
 何	he	7472
 魄力	po li	7470
 高性能	gao xing neng	7470
@@ -5067,7 +5067,7 @@
 万安	wan an	7470
 一氧化碳	yi yang hua tan	7470
 郭	guo	7464
-马	ma	7456
+马	ma	9300
 黄埔	huang pu	7454
 骨子里	gu zi li	7454
 革命派	ge ming pai	7454
@@ -5131,10 +5131,10 @@
 一二九	yi er jiu	7454
 一举一动	yi ju yi dong	7454
 手机	shou ji	7450
-罗	luo	7448
-或	huo	7447
-日	ri	7445
-由	you	7441
+罗	luo	9600
+或	huo	9300
+日	ri	9600
+由	you	9000
 梁	liang	7440
 高唱	gao chang	7438
 顶棚	ding peng	7438
@@ -5212,12 +5212,12 @@
 三五成群	san wu cheng qun	7438
 万块	wan kuai	7438
 一溜	yi liu	7438
-里	li	7432
-宋	song	7432
-用	yong	7428
-所	suo	7427
+里	li	9600
+宋	song	9000
+用	yong	9600
+所	suo	9600
 郑	zheng	7424
-向	xiang	7423
+向	xiang	9300
 黑纱	hei sha	7421
 高下	gao xia	7421
 领军	ling jun	7421
@@ -5295,7 +5295,7 @@
 世界银行	shi jie yin hang	7421
 一任	yi ren	7421
 谢	xie	7416
-韩	han	7408
+韩	han	9600
 黎曼	li man	7405
 高斯	gao si	7405
 项链	xiang lian	7405
@@ -5367,7 +5367,7 @@
 三宝	san bao	7405
 电脑	dian nao	7400
 唐	tang	7400
-已	yi	7394
+已	yi	9000
 冯	feng	7392
 马赫	ma he	7388
 首任	shou ren	7388
@@ -5431,8 +5431,8 @@
 三部	san bu	7388
 三支	san zhi	7388
 三叉戟	san cha ji	7388
-吗	ma	7383
-其	qi	7382
+吗	ma	9600
+其	qi	9600
 董	dong	7376
 飞檐	fei yan	7371
 风范	feng fan	7371
@@ -5513,9 +5513,9 @@
 不育	bu yu	7371
 不亚于	bu ya yu	7371
 萧	xiao	7368
-给	gei	7365
-给	ji	7365
-很	hen	7362
+给	gei	9600
+给	ji	9600
+很	hen	9600
 程	cheng	7360
 鼓噪	gu zao	7354
 革命性	ge ming xing	7354
@@ -5597,10 +5597,10 @@
 三句	san ju	7354
 三分球	san fen qiu	7354
 一摊	yi tan	7354
-曹	cao	7352
+曹	cao	9000
 输入法	shu ru fa	7350
 袁	yuan	7344
-看	kan	7338
+看	kan	9600
 顶尖	ding jian	7337
 雅思	ya si	7337
 阳子	yang zi	7337
@@ -5668,7 +5668,7 @@
 一天天	yi tian tian	7337
 一命呜呼	yi ming wu hu	7337
 邓	deng	7336
-许	xu	7328
+许	xu	9000
 鳄鱼	e yu	7320
 高强	gao qiang	7320
 金兵	jin bing	7320
@@ -5750,8 +5750,8 @@
 傅	fu	7320
 使	shi	7319
 沈	shen	7312
-曾	ceng	7304
-曾	zeng	7304
+曾	ceng	9600
+曾	zeng	9600
 鬼怪	gui guai	7303
 驶进	shi jin	7303
 食管	shi guan	7303
@@ -5837,10 +5837,10 @@
 一辈	yi bei	7303
 一声不响	yi sheng bu xiang	7303
 键盘	jian pan	7300
-前	qian	7300
-新	xin	7298
-彭	peng	7296
-想	xiang	7291
+前	qian	9600
+新	xin	9600
+彭	peng	9300
+想	xiang	9600
 吕	lv	7288
 首演	shou yan	7286
 顺理成章	shun li cheng zhang	7286
@@ -5922,10 +5922,10 @@
 两股	liang gu	7286
 两套	liang tao	7286
 三期	san qi	7286
-却	que	7285
-它	ta	7280
-苏	su	7280
-最	zui	7276
+却	que	9600
+它	ta	9000
+苏	su	9600
+最	zui	9600
 卢	lu	7272
 龙山文化	long shan wen hua	7269
 飘飘	piao piao	7269
@@ -6000,8 +6000,8 @@
 三亚	san ya	7269
 万能	wan neng	7269
 蒋	jiang	7264
-见	jian	7260
-起	qi	7257
+见	jian	9600
+起	qi	9300
 蔡	cai	7256
 鲜活	xian huo	7251
 高楼	gao lou	7251
@@ -6098,9 +6098,9 @@
 两三天	liang san tian	7251
 三万多	san wan duo	7251
 拼音	pin yin	7250
-小	xiao	7249
+小	xiao	9600
 贾	jia	7248
-丁	ding	7240
+丁	ding	9000
 龙眼	long yan	7234
 鹦鹉	ying wu	7234
 高尔基	gao er ji	7234
@@ -6183,14 +6183,14 @@
 中国日报	zhong guo ri bao	7234
 中国女队	zhong guo nv dui	7234
 一败涂地	yi bai tu di	7234
-更	geng	7232
+更	geng	9600
 魏	wei	7232
-如	ru	7227
+如	ru	9600
 薛	xue	7224
-再	zai	7221
-才	cai	7220
-便	bian	7219
-便	pian	7219
+再	zai	9300
+才	cai	9600
+便	bian	9600
+便	pian	9600
 高尔夫	gao er fu	7216
 集中营	ji zhong ying	7216
 鄙俗	bi su	7216
@@ -6356,8 +6356,8 @@
 不景气	bu jing qi	7198
 三等奖	san deng jiang	7198
 潘	pan	7192
-没	mei	7184
-没	mo	7184
+没	mei	9600
+没	mo	9600
 杜	du	7184
 香菇	xiang gu	7181
 预后	yu hou	7181
@@ -6516,11 +6516,11 @@
 专属	zhuan shu	7163
 上届	shang jie	7163
 钟	zhong	7160
-走	zou	7159
-做	zuo	7158
-让	rang	7158
-内	nei	7156
-及	ji	7153
+走	zou	9600
+做	zuo	9600
+让	rang	9600
+内	nei	9600
+及	ji	9300
 汪	wang	7152
 英文	ying wen	7150
 骑车	qi che	7145
@@ -6594,8 +6594,8 @@
 上半叶	shang ban ye	7145
 三十岁	san shi sui	7145
 七星	qi xing	7145
-田	tian	7144
-任	ren	7136
+田	tian	9300
+任	ren	9300
 姜	jiang	7128
 马虎	ma hu	7127
 马歇尔	ma xie er	7127
@@ -6680,7 +6680,7 @@
 上卷	shang juan	7127
 一打	yi da	7127
 范	fan	7120
-方	fang	7112
+方	fang	9300
 魔术	mo shu	7108
 驰骋	chi cheng	7108
 马超	ma chao	7108
@@ -6776,7 +6776,7 @@
 石	shi	7104
 词典	ci dian	7100
 这个	zhe ge	7099
-听	ting	7097
+听	ting	9600
 姚	yao	7096
 鸡肉	ji rou	7090
 鞍山	an shan	7090
@@ -6861,10 +6861,10 @@
 一案	yi an	7090
 一两天	yi liang tian	7090
 谭	tan	7088
-成	cheng	7084
-事	shi	7083
-各	ge	7083
-号	hao	7080
+成	cheng	9600
+事	shi	9000
+各	ge	9300
+号	hao	9300
 廖	liao	7080
 鸦雀无声	ya que wu sheng	7072
 鲁有脚	lu you jiao	7072
@@ -6956,11 +6956,11 @@
 两招	liang zhao	7072
 一元	yi yuan	7072
 邹	zou	7072
-至	zhi	7067
-熊	xiong	7064
-叫	jiao	7063
-两	liang	7057
-金	jin	7056
+至	zhi	9000
+熊	xiong	9300
+叫	jiao	9300
+两	liang	9600
+金	jin	9300
 高峰期	gao feng qi	7053
 飘逸	piao yi	7053
 阵风	zhen feng	7053
@@ -7046,13 +7046,13 @@
 两扇	liang shan	7053
 专业性	zhuan ye xing	7053
 不依	bu yi	7053
-当	dang	7052
+当	dang	9600
 词库	ci ku	7050
-三	san	7050
+三	san	9600
 陆	lu	7048
-本	ben	7045
-无	wu	7044
-此	ci	7041
+本	ben	9600
+无	wu	9600
+此	ci	9600
 郝	hao	7040
 高通	gao tong	7034
 马尼拉	ma ni la	7034
@@ -7142,10 +7142,10 @@
 中上游	zhong shang you	7034
 下身	xia shen	7034
 三枝	san zhi	7034
-孔	kong	7032
-们	men	7029
-家	jia	7026
-白	bai	7024
+孔	kong	9000
+们	men	9600
+家	jia	9600
+白	bai	9600
 麻绳	ma sheng	7016
 魏国	wei guo	7016
 高音	gao yin	7016
@@ -7249,15 +7249,15 @@
 不降	bu jiang	7016
 一道道	yi dao dao	7016
 一目了然	yi mu liao ran	7016
-崔	cui	7016
-长	zhang	7015
-长	chang	7015
+崔	cui	9600
+长	zhang	9600
+长	chang	9600
 市	shi	7012
-康	kang	7008
+康	kang	9300
 主要	zhu yao	7007
-门	men	7007
+门	men	9300
 设置	she zhi	7000
-毛	mao	7000
+毛	mao	9600
 飘扬	piao yang	6997
 风头	feng tou	6997
 音色	yin se	6997
@@ -7344,7 +7344,7 @@
 三四个	san si ge	6997
 一两年	yi liang nian	6997
 邱	qiu	6992
-秦	qin	6984
+秦	qin	9000
 黑熊	hei xiong	6978
 黑子	hei zi	6978
 高教	gao jiao	6978
@@ -7421,8 +7421,8 @@
 不怀好意	bu huai hao yi	6978
 上流	shang liu	6978
 江	jiang	6976
-正	zheng	6973
-同	tong	6970
+正	zheng	9600
+同	tong	9600
 史	shi	6968
 顾	gu	6960
 齐放	qi fang	6959
@@ -7519,11 +7519,11 @@
 主要矛盾	zhu yao mao dun	6959
 两台	liang tai	6959
 七分	qi fen	6959
-吃	chi	6957
+吃	chi	9600
 侯	hou	6952
 下载	xia zai	6950
 邵	shao	6944
-天	tian	6942
+天	tian	9600
 食物中毒	shi wu zhong du	6939
 飞驰	fei chi	6939
 飞弹	fei dan	6939
@@ -7616,10 +7616,10 @@
 下行	xia xing	6939
 丁敏君	ding min jun	6939
 孟	meng	6936
-比	bi	6930
-龙	long	6928
-米	mi	6927
-外	wai	6926
+比	bi	9600
+龙	long	9600
+米	mi	9600
+外	wai	9600
 黯淡	an dan	6920
 黑黝黝	hei you you	6920
 黑红	hei hong	6920
@@ -7710,14 +7710,14 @@
 不怕死	bu pa si	6920
 三轮车	san lun che	6920
 三场	san chang	6920
-万	wan	6920
-分	fen	6918
-即	ji	6918
-段	duan	6912
-问	wen	6911
-话	hua	6910
+万	wan	9600
+分	fen	9600
+即	ji	9000
+段	duan	9600
+问	wen	9600
+话	hua	9600
 雷	lei	6904
-打	da	6903
+打	da	9300
 高伯年	gao bo nian	6901
 预赛	yu sai	6901
 顺差	shun cha	6901
@@ -7797,10 +7797,10 @@
 三四千	san si qian	6901
 导出	dao chu	6900
 进行	jin xing	6900
-钱	qian	6896
-老	lao	6895
-副	fu	6889
-自	zi	6889
+钱	qian	9300
+老	lao	9600
+副	fu	9600
+自	zi	9600
 汤	tang	6888
 高傲	gao ao	6881
 飞溅	fei jian	6881
@@ -7900,11 +7900,11 @@
 严重性	yan zhong xing	6881
 一无所有	yi wu suo you	6881
 尹	yin	6880
-跟	gen	6875
-笑	xiao	6872
+跟	gen	9600
+笑	xiao	9300
 黎	li	6872
-则	ze	6870
-像	xiang	6864
+则	ze	9600
+像	xiang	9000
 易	yi	6864
 黝黑	you hei	6861
 鸿才	hong cai	6861
@@ -8008,7 +8008,7 @@
 不可分割	bu ke fen ge	6861
 一盒	yi he	6861
 一局	yi ju	6861
-常	chang	6856
+常	chang	9000
 导入	dao ru	6850
 武	wu	6848
 地方	di fang	6847
@@ -8092,12 +8092,12 @@
 专卖店	zhuan mai dian	6841
 一程	yi cheng	6841
 莫	mo	6840
-较	jiao	6834
+较	jiao	9600
 贺	he	6832
-国	guo	6825
-死	si	6825
-省	sheng	6824
-赖	lai	6824
+国	guo	9300
+死	si	9600
+省	sheng	9600
+赖	lai	9000
 黄金水道	huang jin shui dao	6821
 静听	jing ting	6821
 青砖	qing zhuan	6821
@@ -8217,10 +8217,10 @@
 万国	wan guo	6821
 一里	yi li	6821
 一次次	yi ci ci	6821
-住	zhu	6817
+住	zhu	9600
 龚	gong	6816
-因	yin	6808
-文	wen	6808
+因	yin	9600
+文	wen	9300
 鼻息	bi xi	6801
 骁骑	xiao qi	6801
 驾驶舱	jia shi cang	6801
@@ -8320,11 +8320,11 @@
 两遍	liang bian	6801
 东郊	dong jiao	6801
 删除	shan chu	6800
-元	yuan	6800
-呢	ne	6795
-手	shou	6792
-达	da	6787
-头	tou	6785
+元	yuan	9600
+呢	ne	9600
+手	shou	9300
+达	da	9000
+头	tou	9600
 黑虎星	hei hu xing	6781
 黑板	hei ban	6781
 高点	gao dian	6781
@@ -8424,14 +8424,14 @@
 不起眼	bu qi yan	6781
 万千	wan qian	6781
 一年生	yi nian sheng	6781
-作	zuo	6781
-女	nv	6780
-该	gai	6780
-开	kai	6779
-吧	ba	6778
-路	lu	6772
-约	yue	6770
-军	jun	6762
+作	zuo	9300
+女	nv	9600
+该	gai	9600
+开	kai	9600
+吧	ba	9300
+路	lu	9600
+约	yue	9000
+军	jun	9600
 麦克斯韦	mai ke si wei	6761
 飘然	piao ran	6761
 鞭毛	bian mao	6761
@@ -8634,20 +8634,20 @@
 不正之风	bu zheng zhi feng	6740
 不得而知	bu de er zhi	6740
 一番话	yi fan hua	6740
-名	ming	6740
-称	cheng	6740
-二	er	6737
-属	shu	6734
-每	mei	6734
-属	zhu	6734
-谁	shui	6729
-受	shou	6728
-带	dai	6727
+名	ming	9600
+称	cheng	9300
+二	er	9300
+属	shu	9300
+每	mei	9300
+属	zhu	9300
+谁	shui	9600
+受	shou	9600
+带	dai	9300
 这样	zhe yang	6725
-进	jin	6725
+进	jin	9600
 全国	quan guo	6724
-先	xian	6722
-应	ying	6722
+先	xian	9300
+应	ying	9600
 马尾	ma yi	6720
 靶子	ba zi	6720
 雨点	yu dian	6720
@@ -8752,16 +8752,16 @@
 三山	san shan	6720
 一席话	yi xi hua	6720
 一家子	yi jia zi	6720
-县	xian	6716
-心	xin	6714
-占	zhan	6712
-啊	a	6712
-区	qu	6707
-处	chu	6707
-区	ou	6707
-太	tai	6705
+县	xian	9600
+心	xin	9300
+占	zhan	9300
+啊	a	9600
+区	qu	9300
+处	chu	9300
+区	ou	9600
+太	tai	9600
 保存	bao cun	6700
-点	dian	6700
+点	dian	9600
 鼻腔	bi qiang	6699
 风潮	feng chao	6699
 震慑	zhen she	6699
@@ -8859,8 +8859,8 @@
 三边	san bian	6699
 七品	qi pin	6699
 一生一世	yi sheng yi shi	6699
-南	nan	6690
-水	shui	6690
+南	nan	9000
+水	shui	9300
 今	jin	6680
 鱼儿	yu er	6678
 首场	shou chang	6678
@@ -8974,17 +8974,17 @@
 三根	san gen	6678
 一个半	yi ge ban	6678
 这些	zhe xie	6673
-间	jian	6672
-总	zong	6671
-回	hui	6670
-山	shan	6669
-者	zhe	6669
-请	qing	6669
-党	dang	6666
-法	fa	6665
-连	lian	6663
-站	zhan	6660
-第	di	6658
+间	jian	9300
+总	zong	9600
+回	hui	9300
+山	shan	9600
+者	zhe	9000
+请	qing	9600
+党	dang	9300
+法	fa	9300
+连	lian	9600
+站	zhan	9600
+第	di	9000
 麦克拉伦	mai ke la lun	6657
 预想	yu xiang	6657
 韦伯	wei bo	6657
@@ -9090,11 +9090,11 @@
 不容忽视	bu rong hu shi	6657
 不定期	bu ding qi	6657
 一杆	yi gan	6657
-共	gong	6654
+共	gong	9600
 取消	qu xiao	6650
-爱	ai	6646
-另	ling	6644
-生	sheng	6643
+爱	ai	9600
+另	ling	9600
+生	sheng	9300
 飘动	piao dong	6636
 风趣	feng qu	6636
 鞋底	xie di	6636
@@ -9190,12 +9190,12 @@
 一般来说	yi ban lai shuo	6636
 一声令下	yi sheng ling xia	6636
 一叶	yi ye	6636
-全	quan	6631
-行	xing	6630
-行	hang	6630
-倒	dao	6626
-快	kuai	6625
-派	pai	6622
+全	quan	9600
+行	xing	9600
+行	hang	9600
+倒	dao	9000
+快	kuai	9300
+派	pai	9600
 龙脉	long mai	6614
 黄蜂	huang feng	6614
 饰物	shi wu	6614
@@ -9316,8 +9316,8 @@
 一千两	yi qian liang	6614
 相	xiang	6605
 确定	que ding	6600
-经	jing	6597
-按	an	6596
+经	jing	9600
+按	an	9600
 魂魄	hun po	6593
 风湿	feng shi	6593
 颠沛	dian pei	6593
@@ -9448,11 +9448,11 @@
 不为瓦全	bu wei wa quan	6593
 三联	san lian	6593
 一成	yi cheng	6593
-找	zhao	6592
-口	kou	6589
-均	jun	6589
-种	zhong	6582
-字	zi	6577
+找	zhao	9300
+口	kou	9600
+均	jun	9300
+种	zhong	9300
+字	zi	9300
 齐怀远	qi huai yuan	6571
 黏膜	nian mo	6571
 黄忠	huang zhong	6571
@@ -9563,11 +9563,11 @@
 一年四季	yi nian si ji	6571
 一堵	yi du	6571
 一个劲儿	yi ge jin er	6571
-入	ru	6571
-真	zhen	6564
-城	cheng	6563
-拿	na	6563
-干	gan	6559
+入	ru	9300
+真	zhen	9600
+城	cheng	9000
+拿	na	9300
+干	gan	9600
 问题	wen ti	6550
 齐整	qi zheng	6549
 黑水	hei shui	6549
@@ -9684,11 +9684,11 @@
 上策	shang ce	6549
 上涌	shang yong	6549
 三讲	san jiang	6549
-据	ju	6545
+据	ju	9600
 人民	ren min	6539
-四	si	6535
-子	zi	6535
-书	shu	6531
+四	si	9300
+子	zi	9000
+书	shu	9600
 龙凤	long feng	6527
 鼓楼	gu lou	6527
 麻光佐	ma guang zuo	6527
@@ -9811,10 +9811,10 @@
 东山	dong shan	6527
 不同寻常	bu tong xun chang	6527
 一百多年	yi bai duo nian	6527
-仍	reng	6519
-难	nan	6515
-西	xi	6508
-东	dong	6507
+仍	reng	9600
+难	nan	9300
+西	xi	9300
+东	dong	9600
 驯养	xun yang	6505
 食料	shi liao	6505
 食宿	shi su	6505
@@ -9928,11 +9928,11 @@
 久违	jiu wei	6505
 上峰	shang feng	6505
 一致性	yi zhi xing	6505
-少	shao	6502
+少	shao	9600
 方法	fang fa	6500
-次	ci	6495
-些	xie	6494
-北	bei	6492
+次	ci	9300
+些	xie	9300
+北	bei	9300
 气	qi	6491
 齐化门	qi hua men	6483
 黑斑	hei ban	6483
@@ -10058,13 +10058,13 @@
 不以为意	bu yi wei yi	6483
 上党	shang dang	6483
 三公	san gong	6483
-杀	sha	6481
-近	jin	6481
-清	qing	6480
-学	xue	6478
-强	qiang	6473
-强	jiang	6473
-写	xie	6461
+杀	sha	9600
+近	jin	9000
+清	qing	9300
+学	xue	9600
+强	qiang	9600
+强	jiang	9000
+写	xie	9600
 既	ji	6461
 高卢	gao lu	6460
 香甜	xiang tian	6460
@@ -10181,15 +10181,15 @@
 万种	wan zhong	6460
 一点多	yi dian duo	6460
 一担	yi dan	6460
-若	ruo	6460
-台	tai	6459
-往	wang	6459
-原	yuan	6457
-发	fa	6454
-未	wei	6453
-美	mei	6453
+若	ruo	9600
+台	tai	9300
+往	wang	9000
+原	yuan	9300
+发	fa	9600
+未	wei	9300
+美	mei	9000
 结果	jie guo	6450
-兵	bing	6444
+兵	bing	9000
 马行空	ma xing kong	6438
 饶命	rao ming	6438
 飘忽	piao hu	6438
@@ -10299,17 +10299,17 @@
 三成	san cheng	6438
 三位一体	san wei yi ti	6438
 一袋	yi dai	6438
-除	chu	6434
-非	fei	6434
-边	bian	6433
-位	wei	6431
+除	chu	9000
+非	fei	9600
+边	bian	9000
+位	wei	9000
 这种	zhe zhong	6429
 鱼	yu	6429
-明	ming	6426
-设	she	6423
-州	zhou	6419
+明	ming	9300
+设	she	9600
+州	zhou	9600
 直	zhi	6418
-定	ding	6416
+定	ding	9600
 越	yue	6416
 鲜血淋漓	xian xue lin li	6415
 首播	shou bo	6415
@@ -10420,16 +10420,16 @@
 上尉	shang wei	6415
 一岁	yi sui	6415
 一品红	yi pin hong	6415
-岁	sui	6415
-身	shen	6413
-声	sheng	6410
-重	zhong	6410
-重	chong	6410
-五	wu	6408
-么	me	6404
+岁	sui	9600
+身	shen	9000
+声	sheng	9000
+重	zhong	9000
+重	chong	9600
+五	wu	9300
+么	me	9600
 低	di	6401
 开始	kai shi	6400
-坐	zuo	6399
+坐	zuo	9000
 儿	er	6397
 极	ji	6393
 黎满庚	li man geng	6392
@@ -10557,13 +10557,13 @@
 不动产	bu dong chan	6392
 丁国宝	ding guo bao	6392
 一秒	yi miao	6392
-放	fang	6387
+放	fang	9600
 起来	qi lai	6383
-红	hong	6376
+红	hong	9600
 地区	di qu	6375
-朝	chao	6375
+朝	chao	9300
 知	zhi	6374
-主	zhu	6373
+主	zhu	9000
 黄疸	huang dan	6369
 黄浦江	huang pu jiang	6369
 驼背	tuo bei	6369
@@ -10687,12 +10687,12 @@
 不堪一击	bu kan yi ji	6369
 上下水	shang xia shui	6369
 一整天	yi zheng tian	6369
-您	nin	6368
-报	bao	6364
-类	lei	6360
-早	zao	6355
-虽	sui	6351
-面	mian	6351
+您	nin	9600
+报	bao	9600
+类	lei	9600
+早	zao	9600
+虽	sui	9000
+面	mian	9600
 结束	jie shu	6350
 黄褐色	huang he se	6346
 黄水	huang shui	6346
@@ -10813,12 +10813,12 @@
 下跪	xia gui	6346
 三九	san jiu	6346
 一点一点	yi dian yi dian	6346
-别	bie	6341
+别	bie	9600
 初	chu	6339
-买	mai	6338
-图	tu	6338
-性	xing	6328
-型	xing	6324
+买	mai	9600
+图	tu	9600
+性	xing	9300
+型	xing	9000
 饵料	er liao	6322
 音韵	yin yun	6322
 青筋	qing jin	6322
@@ -10938,11 +10938,11 @@
 丁香	ding xiang	6322
 一班人	yi ban ren	6322
 一些则	yi xie ze	6322
-讲	jiang	6316
-部	bu	6316
-送	song	6314
-远	yuan	6313
-反	fan	6312
+讲	jiang	9300
+部	bu	9300
+送	song	9600
+远	yuan	9000
+反	fan	9600
 指	zhi	6306
 乡	xiang	6305
 完成	wan cheng	6300
@@ -11089,14 +11089,14 @@
 七米	qi mi	6299
 一车	yi che	6299
 甚	shen	6293
-完	wan	6290
+完	wan	9000
 意	yi	6288
 重要	zhong yao	6287
-队	dui	6287
+队	dui	9300
 涓	juan	6286
 式	shi	6285
 左	zuo	6279
-拉	la	6279
+拉	la	9300
 骗取	pian qu	6275
 驱散	qu san	6275
 韩林儿	han lin er	6275
@@ -11222,14 +11222,14 @@
 东平	dong ping	6275
 万英镑	wan ying bang	6275
 七成	qi cheng	6275
-电	dian	6273
-花	hua	6273
+电	dian	9300
+花	hua	9300
 锛	ben	6268
-条	tiao	6267
+条	tiao	9600
 剑	jian	6265
-神	shen	6265
-动	dong	6263
-湖	hu	6261
+神	shen	9600
+动	dong	9300
+湖	hu	9300
 河	he	6256
 龙画凤	long hua feng	6251
 高中生	gao zhong sheng	6251
@@ -11377,14 +11377,14 @@
 下葬	xia zang	6251
 三十三年	san shi san nian	6251
 大家	da jia	6250
-玩	wan	6250
+玩	wan	9300
 仅	jin	6247
-官	guan	6247
+官	guan	9000
 师	shi	6247
-教	jiao	6246
-哪	na	6244
-变	bian	6243
-平	ping	6242
+教	jiao	9000
+哪	na	9000
+变	bian	9300
+平	ping	9600
 天安门广场	tian an men guang chang	6241
 龙服	long fu	6227
 黄榜	huang bang	6227
@@ -11601,20 +11601,20 @@
 一般见识	yi ban jian shi	6227
 一窍不通	yi qiao bu tong	6227
 制	zhi	6223
-府	fu	6223
+府	fu	9000
 望	wang	6223
-热	re	6223
+热	re	9600
 美国	mei guo	6221
-转	zhuan	6216
+转	zhuan	9600
 成为	cheng wei	6215
-命	ming	6215
+命	ming	9000
 建	jian	6215
 中国共产党	zhong guo gong chan dang	6214
-加	jia	6211
-管	guan	6206
-网	wang	6206
-场	chang	6205
-跑	pao	6204
+加	jia	9300
+管	guan	9300
+网	wang	9600
+场	chang	9300
+跑	pao	9600
 麦当劳	mai dang lao	6202
 驯化	xun hua	6202
 集中地	ji zhong di	6202
@@ -11737,15 +11737,15 @@
 一夫	yi fu	6202
 一五一十	yi wu yi shi	6202
 众	zhong	6201
-穿	chuan	6201
+穿	chuan	9600
 朋友	peng you	6200
-黑	hei	6197
-怕	pa	6193
-风	feng	6192
-信	xin	6191
+黑	hei	9600
+怕	pa	9600
+风	feng	9600
+信	xin	9000
 置	zhi	6189
 急	ji	6188
-镇	zhen	6183
+镇	zhen	9300
 高射炮	gao she pao	6178
 马克思主义者	ma ke si zhu yi zhe	6178
 音讯	yin xun	6178
@@ -11867,20 +11867,20 @@
 东南西北	dong nan xi bei	6178
 专家组	zhuan jia zu	6178
 不遗余力	bu yi yu li	6178
-取	qu	6178
-光	guang	6174
+取	qu	9000
+光	guang	9600
 通过	tong guo	6173
-竟	jing	6173
+竟	jing	9300
 力	li	6167
 企业	qi ye	6162
-数	shu	6162
-数	shuo	6162
-亲	qin	6161
+数	shu	9000
+数	shuo	9300
+亲	qin	9600
 曰	yue	6161
-传	chuan	6160
-传	zhuan	6160
-深	shen	6159
-脸	lian	6155
+传	chuan	9300
+传	zhuan	9300
+深	shen	9300
+脸	lian	9300
 黄蓉见	huang rong jian	6153
 高密	gao mi	6153
 飞鸟	fei niao	6153
@@ -12015,17 +12015,17 @@
 一不小心	yi bu xiao xin	6153
 接	jie	6151
 同学	tong xue	6150
-茶	cha	6150
-且	qie	6149
-办	ban	6139
-待	dai	6135
-提	ti	6133
+茶	cha	9000
+且	qie	9600
+办	ban	9300
+待	dai	9000
+提	ti	9600
 提	di	6133
-系	xi	6132
+系	xi	9600
 系	ji	6132
 其中	qi zhong	6131
-量	liang	6131
-忙	mang	6129
+量	liang	9300
+忙	mang	9600
 高调	gao diao	6128
 马桶	ma tong	6128
 马岱	ma dai	6128
@@ -12153,13 +12153,13 @@
 一万两	yi wan liang	6128
 尽	jin	6127
 天安门	tian an men	6123
-喝	he	6123
+喝	he	9300
 不能	bu neng	6119
 亦	yi	6118
-车	che	6118
-郡	jun	6118
-啦	la	6112
-刚	gang	6111
+车	che	9600
+郡	jun	9000
+啦	la	9600
+刚	gang	9600
 级	ji	6110
 背	bei	6110
 龟儿子	gui er zi	6103
@@ -12299,26 +12299,26 @@
 三十万	san shi wan	6103
 三八线	san ba xian	6103
 万丈	wan zhang	6103
-离	li	6102
-故	gu	6101
+离	li	9300
+故	gu	9600
 老师	lao shi	6100
-言	yan	6099
-体	ti	6098
-海	hai	6098
+言	yan	9600
+体	ti	9300
+海	hai	9300
 座	zuo	6097
 一些	yi xie	6096
 酒	jiu	6096
-通	tong	6095
-满	man	6093
-呀	ya	6092
-令	ling	6091
+通	tong	9300
+满	man	9600
+呀	ya	9600
+令	ling	9300
 德	de	6090
-流	liu	6090
-飞	fei	6090
-足	zu	6085
-瞧	qiao	6084
+流	liu	9000
+飞	fei	9300
+足	zu	9000
+瞧	qiao	9300
 右	you	6083
-合	he	6083
+合	he	9000
 罢	ba	6081
 骗局	pian ju	6078
 风月	feng yue	6078
@@ -12455,19 +12455,19 @@
 一腔	yi qiang	6078
 一片片	yi pian pian	6078
 天安门城楼	tian an men cheng lou	6077
-版	ban	6074
-改	gai	6072
+版	ban	9600
+改	gai	9300
 刀	dao	6071
-破	po	6069
+破	po	9600
 生产	sheng chan	6068
-需	xu	6064
+需	xu	9600
 代表	dai biao	6062
 决定	jue ding	6061
-宽	kuan	6057
-必	bi	6056
+宽	kuan	9300
+必	bi	9000
 湖北	hu bei	6055
-病	bing	6055
-随	sui	6054
+病	bing	9300
+随	sui	9300
 鲁肃	lu su	6052
 鱼塘	yu tang	6052
 驶过	shi guo	6052
@@ -12583,26 +12583,26 @@
 乱动	luan dong	6052
 东关	dong guan	6052
 万里长城	wan li chang cheng	6052
-期	qi	6052
+期	qi	9000
 居	ju	6051
-须	xu	6051
+须	xu	9300
 公司	gong si	6050
 呈	cheng	6050
 汉	han	6046
-群	qun	6044
-算	suan	6043
-战	zhan	6042
+群	qun	9600
+算	suan	9600
+战	zhan	9000
 眼	yan	6042
-安	an	6040
-靠	kao	6039
-藏	cang	6038
-藏	zang	6038
-落	luo	6035
+安	an	9000
+靠	kao	9600
+藏	cang	9600
+藏	zang	9600
+落	luo	9300
 项	xiang	6035
-落	la	6035
+落	la	9000
 首	shou	6033
 掌	zhang	6031
-街	jie	6028
+街	jie	9000
 龙井茶	long jing cha	6026
 默默无闻	mo mo wu wen	6026
 黄眉僧	huang mei seng	6026
@@ -12748,29 +12748,29 @@
 一臂之力	yi bi zhi li	6026
 一票	yi piao	6026
 一斗	yi dou	6026
-铁	tie	6026
-物	wu	6024
-土	tu	6019
-率	lv	6018
+铁	tie	9300
+物	wu	9000
+土	tu	9300
+率	lv	9600
 现	xian	6018
-菜	cai	6018
+菜	cai	9000
 火	huo	6016
-桥	qiao	6015
-股	gu	6014
+桥	qiao	9600
+股	gu	9300
 象	xiang	6013
-古	gu	6012
-跳	tiao	6012
-某	mou	6010
+古	gu	9000
+跳	tiao	9300
+某	mou	9600
 惊	jing	6008
-搞	gao	6008
-六	liu	6007
-冲	chong	6007
-双	shuang	6007
-药	yao	6007
-情	qing	6004
-掉	diao	6003
+搞	gao	9300
+六	liu	9600
+冲	chong	9300
+双	shuang	9600
+药	yao	9300
+情	qing	9000
+掉	diao	9600
 鄂	e	6003
-乱	luan	6002
+乱	luan	9600
 立	li	6002
 几	ji	6001
 项目	xiang mu	6000
@@ -12908,81 +12908,81 @@
 下肚	xia du	6000
 上山下乡	shang shan xia xiang	6000
 三里	san li	6000
-乐	le	6000
+乐	le	9300
 乘	cheng	6000
 什	shen	6000
 似	shi	6000
-假	jia	6000
+假	jia	9000
 兴	xing	6000
 划	hua	6000
-单	dan	6000
-卡	ka	6000
-塞	sai	6000
-宁	ning	6000
+单	dan	9300
+卡	ka	9600
+塞	sai	9300
+宁	ning	9600
 宿	su	6000
-差	cha	6000
-度	du	6000
+差	cha	9600
+度	du	9000
 弹	dan	6000
 恶	e	6000
 承	cheng	6000
-撒	sa	6000
-散	san	6000
+撒	sa	9300
+散	san	9300
 曲	qu	6000
-校	xiao	6000
+校	xiao	9000
 模	mo	6000
-横	heng	6000
+横	heng	9300
 泊	po	6000
 盛	sheng	6000
-空	kong	6000
+空	kong	9600
 粘	zhan	6000
-累	lei	6000
+累	lei	9300
 结	jie	6000
 舍	she	6000
 荷	he	6000
 薄	bao	6000
-血	xue	6000
+血	xue	9300
 觉	jue	6000
 角	jiao	6000
 解	jie	6000
-论	lun	6000
+论	lun	9600
 识	shi	6000
-调	diao	6000
+调	diao	9300
 迫	po	6000
-钻	zuan	6000
+钻	zuan	9600
 降	jiang	6000
 鲜	xian	6000
 乐	yue	6000
 觉	jiao	6000
-角	jue	6000
-解	xie	6000
-卡	qia	6000
-调	tiao	6000
-度	duo	6000
+角	jue	9000
+解	xie	9000
+卡	qia	9600
+调	tiao	9000
+度	duo	9300
 恶	wu	6000
 降	xiang	6000
 模	mu	6000
 迫	pai	6000
-塞	se	6000
+塞	se	9300
 什	shi	6000
 识	zhi	6000
 似	si	6000
 宿	xiu	6000
 校	jiao	6000
-粘	nian	6000
-单	shan	6000
-单	chan	6000
-弹	tan	6000
+粘	nian	9000
+单	shan	9300
+单	chan	9600
+弹	tan	9300
 盛	cheng	6000
-薄	bo	6000
+薄	bo	9000
 泊	bo	6000
-差	chai	6000
+差	chai	9600
 差	ci	6000
 乘	sheng	6000
-村	cun	5999
-收	shou	5994
-半	ban	5992
+村	cun	9600
+收	shou	9000
+半	ban	9000
 一种	yi zhong	5988
-供	gong	5987
+供	gong	9300
 九	jiu	5976
 活	huo	5976
 龙口	long kou	5974
@@ -13119,22 +13119,22 @@
 丝织	si zhi	5974
 不犯	bu fan	5974
 一时三刻	yi shi san ke	5974
-敢	gan	5973
+敢	gan	9300
 出来	chu lai	5970
 兼	jian	5970
 十	shi	5970
-获	huo	5970
-特	te	5968
-线	xian	5964
-船	chuan	5961
-顶	ding	5959
+获	huo	9000
+特	te	9600
+线	xian	9000
+船	chuan	9000
+顶	ding	9300
 学生	xue sheng	5957
 以及	yi ji	5957
 断	duan	5957
 石首	shi shou	5956
 亿	yi	5953
-哦	o	5953
-男	nan	5953
+哦	o	9600
+男	nan	9600
 形	xing	5951
 软件	ruan jian	5950
 忽	hu	5950
@@ -13291,24 +13291,24 @@
 丁大哥	ding da ge	5948
 一触即发	yi chu ji fa	5948
 一筹莫展	yi chou mo zhan	5948
-久	jiu	5947
-辖	xia	5942
-卖	mai	5941
-英	ying	5941
+久	jiu	9000
+辖	xia	9300
+卖	mai	9300
+英	ying	9000
 画	hua	5939
 轻	qing	5939
-皆	jie	5935
+皆	jie	9300
 治	zhi	5934
-权	quan	5933
-哭	ku	5932
-拍	pai	5931
+权	quan	9300
+哭	ku	9600
+拍	pai	9300
 记	ji	5931
 同时	tong shi	5928
-八	ba	5928
+八	ba	9000
 认为	ren wei	5926
 由于	you yu	5925
 喜	xi	5924
-伤	shang	5922
+伤	shang	9300
 默许	mo xu	5921
 马来半岛	ma lai ban dao	5921
 马拉	ma la	5921
@@ -15210,21 +15210,21 @@
 一个组	yi ge zu	5920
 一个十	yi ge shi	5920
 一丁	yi ding	5920
-归	gui	5917
-退	tui	5915
+归	gui	9300
+退	tui	9000
 游	you	5914
 实	shi	5913
 姓	xing	5912
-选	xuan	5909
-皮	pi	5907
+选	xuan	9600
+皮	pi	9300
 刺	ci	5906
-睡	shui	5905
+睡	shui	9000
 系统	xi tong	5900
-科	ke	5899
-抓	zhua	5898
-谈	tan	5898
-关	guan	5896
-化	hua	5896
+科	ke	9300
+抓	zhua	9600
+谈	tan	9600
+关	guan	9600
+化	hua	9000
 浜	bang	5896
 麦克阿瑟	mai ke a se	5894
 骂声	ma sheng	5894
@@ -15368,24 +15368,24 @@
 骂	ma	5894
 底	di	5890
 銆	mo	5888
-帮	bang	5887
-狗	gou	5887
+帮	bang	9600
+狗	gou	9600
 院	yuan	5886
-含	han	5885
+含	han	9300
 洞	dong	5885
 机	ji	5884
 不同	bu tong	5881
-色	se	5881
-装	zhuang	5881
-阿	a	5881
+色	se	9600
+装	zhuang	9600
+阿	a	9300
 理	li	5880
 这里	zhe li	5879
-届	jie	5876
+届	jie	9600
 驻	zhu	5876
-产	chan	5875
+产	chan	9300
 学院	xue yuan	5873
-铺	pu	5872
-领	ling	5871
+铺	pu	9000
+领	ling	9000
 黑雾	hei wu	5867
 黄铜	huang tong	5867
 黄芪	huang qi	5867
@@ -15539,22 +15539,22 @@
 万有引力	wan you yin li	5867
 七嘴八舌	qi zui ba she	5867
 一窝蜂	yi wo feng	5867
-块	kuai	5866
-怎	zen	5865
-封	feng	5864
+块	kuai	9000
+怎	zen	9600
+封	feng	9300
 诸	zhu	5863
-团	tuan	5862
+团	tuan	9600
 岛	dao	5860
-肉	rou	5860
+肉	rou	9600
 代	dai	5859
-短	duan	5858
-嘴	zui	5857
-挂	gua	5857
-旧	jiu	5857
-留	liu	5857
+短	duan	9300
+嘴	zui	9000
+挂	gua	9600
+旧	jiu	9300
+留	liu	9300
 两个	liang ge	5856
-民	min	5856
-件	jian	5854
+民	min	9600
+件	jian	9000
 敌	di	5853
 安卓	an zhuo	5850
 京	jing	5850
@@ -15564,8 +15564,8 @@
 世	shi	5845
 举	ju	5843
 殿	dian	5843
-错	cuo	5843
-换	huan	5841
+错	cuo	9600
+换	huan	9300
 黑道	hei dao	5839
 黑脸	hei lian	5839
 黑漆漆	hei qi qi	5839
@@ -15719,30 +15719,30 @@
 万米	wan mi	5839
 一筹	yi chou	5839
 一堂	yi tang	5839
-求	qiu	5839
+求	qiu	9600
 脚	jiao	5838
 作为	zuo wei	5834
-房	fang	5833
+房	fang	9000
 殑	qing	5832
-云	yun	5828
+云	yun	9600
 宫	gong	5828
 食	shi	5827
-拜	bai	5826
-牛	niu	5826
-推	tui	5825
-饭	fan	5825
-状	zhuang	5824
+拜	bai	9300
+牛	niu	9600
+推	tui	9600
+饭	fan	9300
+状	zhuang	9000
 会议	hui yi	5822
 句	ju	5822
-复	fu	5822
-嘛	ma	5821
-克	ke	5819
+复	fu	9300
+嘛	ma	9000
+克	ke	9000
 救	jiu	5819
-楼	lou	5817
+楼	lou	9600
 胜	sheng	5816
-具	ju	5815
-层	ceng	5813
-斗	dou	5813
+具	ju	9000
+层	ceng	9300
+斗	dou	9300
 黑发	hei fa	5812
 黄钟公	huang zhong gong	5812
 黄帮主	huang bang zhu	5812
@@ -15929,24 +15929,24 @@
 下凡	xia fan	5812
 一亩	yi mu	5812
 一丝不苟	yi si bu gou	5812
-片	pian	5809
+片	pian	9000
 著	zhu	5809
 集	ji	5809
-奔	ben	5806
-章	zhang	5804
+奔	ben	9300
+章	zhang	9000
 木	mu	5803
-怪	guai	5801
+怪	guai	9600
 苹果	ping guo	5800
 员	yuan	5799
-抱	bao	5796
+抱	bao	9000
 职	zhi	5795
 交	jiao	5794
-表	biao	5793
-修	xiu	5792
+表	biao	9600
+修	xiu	9600
 营	ying	5792
-考	kao	5788
-逼	bi	5788
-银	yin	5786
+考	kao	9300
+逼	bi	9300
+银	yin	9000
 欲	yu	5785
 黑河	hei he	5784
 马屁	ma pi	5784
@@ -16081,27 +16081,27 @@
 七上八下	qi shang ba xia	5784
 停	ting	5784
 界	jie	5783
-草	cao	5782
+草	cao	9300
 部分	bu fen	5778
-组	zu	5777
+组	zu	9600
 紫	zi	5774
-善	shan	5773
+善	shan	9000
 活动	huo dong	5772
 晚	wan	5772
 香	xiang	5772
-吨	dun	5770
-亚	ya	5768
-列	lie	5767
-弄	nong	5767
-抢	qiang	5767
+吨	dun	9600
+亚	ya	9300
+列	lie	9600
+弄	nong	9600
+抢	qiang	9000
 奖	jiang	5766
 质	zhi	5765
-词	ci	5762
+词	ci	9000
 铜	tong	5762
 厂	chang	5761
-暖	nuan	5761
-凭	ping	5760
-感	gan	5760
+暖	nuan	9600
+凭	ping	9300
+感	gan	9000
 齐集	qi ji	5756
 黑山	hei shan	5756
 鱼鳞	yu lin	5756
@@ -16265,35 +16265,35 @@
 下同	xia tong	5756
 一针	yi zhen	5756
 一百两	yi bai liang	5756
-懂	dong	5755
+懂	dong	9000
 紧	jin	5755
-读	du	5755
-追	zhui	5755
+读	du	9300
+追	zhui	9600
 油	you	5754
 臣	chen	5754
 题	ti	5754
-俄	e	5752
+俄	e	9600
 守	shou	5752
-球	qiu	5752
+球	qiu	9300
 功	gong	5751
-端	duan	5751
+端	duan	9000
 天气	tian qi	5750
 义	yi	5750
-公	gong	5750
+公	gong	9000
 攻	gong	5748
 礼	li	5747
 青	qing	5744
-引	yin	5741
+引	yin	9300
 方面	fang mian	5738
-投	tou	5738
+投	tou	9300
 树	shu	5737
-目	mu	5737
+目	mu	9600
 市场	shi chang	5736
 组织	zu zhi	5736
 寺	si	5736
 岗	gang	5732
 墙	qiang	5730
-颇	po	5730
+颇	po	9300
 工业	gong ye	5727
 魏公公	wei gong gong	5727
 飘落	piao luo	5727
@@ -16461,31 +16461,31 @@
 三号	san hao	5727
 一日游	yi ri you	5727
 凡	fan	5727
-尚	shang	5727
-根	gen	5725
+尚	shang	9000
+根	gen	9300
 邦	bang	5725
 末	mo	5724
 妈	ma	5721
-枪	qiang	5721
-运	yun	5719
+枪	qiang	9300
+运	yun	9300
 值	zhi	5718
-港	gang	5718
+港	gang	9300
 响	xiang	5717
 势	shi	5714
-鬼	gui	5713
-批	pi	5711
-梦	meng	5711
-包	bao	5710
-替	ti	5709
+鬼	gui	9600
+批	pi	9600
+梦	meng	9600
+包	bao	9300
+替	ti	9000
 司	si	5708
-卷	juan	5707
-旁	pang	5706
+卷	juan	9600
+旁	pang	9600
 招	zhao	5705
-冒	mao	5703
+冒	mao	9000
 建设	jian she	5702
-族	zu	5701
+族	zu	9300
 北京	bei jing	5700
-赢	ying	5700
+赢	ying	9300
 黄老邪	huang lao xie	5699
 鸡鸣	ji ming	5699
 驻跸	zhu bi	5699
@@ -16653,23 +16653,23 @@
 一溜烟	yi liu yan	5699
 一古脑儿	yi gu nao er	5699
 一分为二	yi fen wei er	5699
-贴	tie	5699
+贴	tie	9600
 硬	ying	5698
 利	li	5695
 坛	tan	5694
-冷	leng	5692
+冷	leng	9600
 玉	yu	5691
 答	da	5691
-腿	tui	5691
+腿	tui	9300
 保	bao	5689
-斯	si	5689
-语	yu	5689
-遭	zao	5689
-照	zhao	5683
+斯	si	9000
+语	yu	9000
+遭	zao	9300
+照	zhao	9000
 板	ban	5680
 御	yu	5679
-贼	zei	5678
-页	ye	5678
+贼	zei	9600
+页	ye	9300
 黑褐色	hei he se	5670
 驳回	bo hui	5670
 首都机场	shou du ji chang	5670
@@ -16847,32 +16847,32 @@
 形成	xing cheng	5669
 计	ji	5669
 忘	wang	5668
-案	an	5667
+案	an	9300
 赴	fu	5666
-射	she	5664
+射	she	9300
 其他	qi ta	5662
-乃	nai	5661
+乃	nai	9600
 垸	yuan	5660
-咱	zan	5659
+咱	zan	9000
 巴	ba	5659
-厚	hou	5658
+厚	hou	9300
 支	zhi	5658
-尔	er	5656
-烧	shao	5656
+尔	er	9000
+烧	shao	9300
 出现	chu xian	5654
 微	wei	5654
 虎	hu	5653
 许多	xu duo	5652
-布	bu	5651
+布	bu	9000
 上海	shang hai	5650
 节	jie	5650
 升	sheng	5649
 依	yi	5647
-绝	jue	5647
-苦	ku	5647
+绝	jue	9600
+苦	ku	9000
 翻	fan	5646
-格	ge	5645
-逃	tao	5645
+格	ge	9000
+逃	tao	9300
 鼻炎	bi yan	5641
 黄泛区	huang fan qu	5641
 鬼火	gui huo	5641
@@ -17052,36 +17052,36 @@
 万份	wan fen	5641
 一楼	yi lou	5641
 一捆	yi kun	5641
-春	chun	5641
+春	chun	9300
 奇	qi	5640
 闻	wen	5640
-略	lve	5639
+略	lve	9600
 甲	jia	5638
-喊	han	5636
+喊	han	9000
 楚	chu	5636
-超	chao	5634
+超	chao	9600
 日本	ri ben	5633
 之间	zhi jian	5633
-份	fen	5630
+份	fen	9300
 班	ban	5630
 具有	ju you	5628
-广	guang	5628
-怒	nu	5627
+广	guang	9300
+怒	nu	9300
 绣	xiu	5626
-坏	huai	5623
-查	cha	5623
-轮	lun	5622
+坏	huai	9600
+查	cha	9300
+轮	lun	9300
 哥	ge	5621
-决	jue	5619
+决	jue	9300
 城市	cheng shi	5618
-压	ya	5618
+压	ya	9000
 浠	xi	5618
 显	xian	5616
 室	shi	5615
-业	ye	5613
-摸	mo	5613
-庙	miao	5612
-稍	shao	5612
+业	ye	9000
+摸	mo	9300
+庙	miao	9300
+稍	shao	9000
 以上	yi shang	5611
 麦地那	mai di na	5611
 高盛	gao sheng	5611
@@ -17257,21 +17257,21 @@
 下卷	xia juan	5611
 三届	san jie	5611
 三四	san si	5611
-素	su	5611
+素	su	9300
 扑	pu	5609
 赶	gan	5609
 迎	ying	5607
 宝	bao	5605
 政治	zheng zhi	5604
-果	guo	5603
-贵	gui	5603
+果	guo	9000
+贵	gui	9000
 人们	ren men	5602
 委员会	wei yuan hui	5602
-炒	chao	5602
-操	cao	5601
+炒	chao	9000
+操	cao	9600
 深圳	shen zhen	5600
 抬	tai	5600
-闹	nao	5600
+闹	nao	9600
 雨	yu	5599
 齐	qi	5599
 骑	qi	5597
@@ -17282,11 +17282,11 @@
 客	ke	5594
 借	jie	5593
 折	zhe	5593
-摆	bai	5593
+摆	bai	9000
 负	fu	5593
 击	ji	5592
 细	xi	5590
-骗	pian	5590
+骗	pian	9300
 记者	ji zhe	5589
 呆	dai	5589
 奉	feng	5588
@@ -17484,13 +17484,13 @@
 机关	ji guan	5580
 始	shi	5580
 渐	jian	5580
-倍	bei	5579
+倍	bei	9000
 注	zhu	5579
 亮	liang	5578
-套	tao	5577
+套	tao	9600
 仙	xian	5574
 步	bu	5574
-雪	xue	5574
+雪	xue	9000
 汗	han	5573
 耳	er	5568
 忌	ji	5567
@@ -17503,12 +17503,12 @@
 练	lian	5561
 根据	gen ju	5560
 法律	fa lv	5560
-盖	gai	5558
-罪	zui	5558
+盖	gai	9000
+罪	zui	9300
 距	ju	5556
-吓	xia	5555
+吓	xia	9000
 寨	zhai	5555
-厅	ting	5553
+厅	ting	9000
 叹	tan	5553
 齐发	qi fa	5552
 黑体	hei ti	5552
@@ -17679,7 +17679,7 @@
 七点	qi dian	5552
 一网打尽	yi wang da jin	5552
 一夫一妻制	yi fu yi qi zhi	5552
-恨	hen	5552
+恨	hen	9300
 祭	ji	5552
 屽	han	5551
 广州	guang zhou	5550
@@ -17687,35 +17687,35 @@
 诏	zhao	5550
 发生	fa sheng	5549
 包括	bao kuo	5549
-吹	chui	5549
+吹	chui	9600
 使用	shi yong	5548
 虚	xu	5548
-够	gou	5544
-讯	xun	5544
+够	gou	9300
+讯	xun	9600
 中心	zhong xin	5543
 夫	fu	5542
 姊	zi	5542
 弦	xian	5542
 要求	yao qiu	5541
-环	huan	5541
-精	jing	5541
-户	hu	5539
+环	huan	9000
+精	jing	9000
+户	hu	9600
 挥	hui	5538
-爬	pa	5538
+爬	pa	9300
 岂	qi	5537
-奏	zou	5536
-挺	ting	5535
-秒	miao	5535
-持	chi	5534
+奏	zou	9300
+挺	ting	9300
+秒	miao	9600
+持	chi	9300
 鏄	tuan	5534
 夜	ye	5533
 源	yuan	5533
 围	wei	5532
 圣	sheng	5530
-局	ju	5530
-存	cun	5527
-念	nian	5527
-娘	niang	5526
+局	ju	9300
+存	cun	9300
+念	nian	9300
+娘	niang	9600
 馆	guan	5524
 骨	gu	5522
 驿传	yi chuan	5521
@@ -17912,34 +17912,34 @@
 插	cha	5520
 献	xian	5520
 境	jing	5517
-密	mi	5516
+密	mi	9300
 竹	zhu	5516
-僧	seng	5515
-酸	suan	5514
-啥	sha	5513
-店	dian	5513
-烟	yan	5513
-蛋	dan	5508
+僧	seng	9600
+酸	suan	9300
+啥	sha	9300
+店	dian	9000
+烟	yan	9000
+蛋	dan	9000
 政府	zheng fu	5507
 隔	ge	5507
 商	shang	5506
-堂	tang	5506
-排	pai	5506
-皇	huang	5505
-盘	pan	5505
-争	zheng	5504
+堂	tang	9000
+排	pai	9000
+皇	huang	9300
+盘	pan	9600
+争	zheng	9300
 圆	yuan	5504
 偏	pian	5503
 篇	pian	5502
 视	shi	5502
-赚	zhuan	5502
+赚	zhuan	9000
 杭州	hang zhou	5500
 因此	yin ci	5496
 人大常委会	ren da chang wei hui	5496
 湘	xiang	5494
-脱	tuo	5494
+脱	tuo	9000
 鸡	ji	5494
-撞	zhuang	5493
+撞	zhuang	9300
 人口	ren kou	5492
 工	gong	5492
 龙虾	long xia	5491
@@ -18111,37 +18111,37 @@
 一千多	yi qian duo	5491
 一个劲地	yi ge jin di	5491
 帝	di	5490
-告	gao	5487
-波	bo	5487
-犯	fan	5487
-千	qian	5485
+告	gao	9000
+波	bo	9600
+犯	fan	9000
+千	qian	9000
 纸	zhi	5485
-软	ruan	5485
-然	ran	5484
+软	ruan	9600
+然	ran	9600
 试	shi	5484
 建立	jian li	5483
-松	song	5483
+松	song	9300
 辽	liao	5482
 旗	qi	5481
-绿	lv	5480
-费	fei	5480
-痛	tong	5477
-准	zhun	5475
+绿	lv	9300
+费	fei	9000
+痛	tong	9000
+准	zhun	9600
 志	zhi	5474
 槸	yi	5474
 失	shi	5473
-害	hai	5472
-陪	pei	5472
+害	hai	9000
+陪	pei	9600
 致	zhi	5471
 基	ji	5470
-证	zheng	5468
-躲	duo	5468
-确	que	5467
+证	zheng	9000
+躲	duo	9000
+确	que	9300
 政	zheng	5464
-烤	kao	5464
+烤	kao	9000
 舰	jian	5463
 参加	can jia	5462
-炮	pao	5462
+炮	pao	9000
 高招办	gao zhao ban	5460
 面世	mian shi	5460
 集体所有制	ji ti suo you zhi	5460
@@ -18309,38 +18309,38 @@
 一应俱全	yi ying ju quan	5460
 武汉市	wu han shi	5459
 歌	ge	5458
-猜	cai	5458
-社	she	5458
-咬	yao	5455
-糖	tang	5454
+猜	cai	9300
+社	she	9000
+咬	yao	9000
+糖	tang	9300
 劝	quan	5452
 成都	cheng du	5450
 宜	yi	5450
 腰	yao	5450
-丢	diu	5446
+丢	diu	9600
 猪	zhu	5446
 杩	ma	5445
-灭	mie	5445
+灭	mie	9600
 箭	jian	5445
-侧	ce	5444
-寻	xun	5444
-躺	tang	5441
-恩	en	5440
+侧	ce	9000
+寻	xun	9300
+躺	tang	9600
+恩	en	9600
 襄	xiang	5440
 跪	gui	5438
 遇	yu	5438
 印	yin	5437
 澶	chan	5437
-猛	meng	5437
+猛	meng	9000
 谷	gu	5437
 异	yi	5436
-拖	tuo	5436
-票	piao	5436
+拖	tuo	9300
+票	piao	9600
 粮	liang	5436
 输	shu	5436
 面积	mian ji	5435
-抗	kang	5431
-灯	deng	5431
+抗	kang	9600
+灯	deng	9000
 伸	shen	5429
 高高在上	gao gao zai shang	5428
 高质量	gao zhi liang	5428
@@ -18548,29 +18548,29 @@
 智	zhi	5418
 沿	yan	5417
 暗	an	5416
-载	zai	5416
+载	zai	9000
 各种	ge zhong	5415
-圈	quan	5414
-款	kuan	5414
+圈	quan	9000
+款	kuan	9600
 灵	ling	5414
 百	bai	5414
 移	yi	5413
 提出	ti chu	5412
 我国	wo guo	5410
-砍	kan	5410
-养	yang	5409
+砍	kan	9300
+养	yang	9600
 呼	hu	5408
 般	ban	5408
 皇帝	huang di	5405
-宗	zong	5403
-托	tuo	5403
-棒	bang	5403
-猫	mao	5403
+宗	zong	9300
+托	tuo	9600
+棒	bang	9300
+猫	mao	9300
 衣	yi	5403
 课	ke	5403
 仗	zhang	5401
 开心	kai xin	5400
-艘	sou	5400
+艘	sou	9300
 补	bu	5399
 幺	yao	5398
 黄包车	huang bao che	5397
@@ -18763,33 +18763,33 @@
 笔	bi	5397
 柄	bing	5395
 必须	bi xu	5392
-瓦	wa	5392
+瓦	wa	9300
 败	bai	5391
 行政	xing zheng	5390
 弟	di	5390
 拱	gong	5390
 岭	ling	5389
 毕	bi	5389
-床	chuang	5388
-洗	xi	5387
+床	chuang	9300
+洗	xi	9000
 止	zhi	5386
 饮	yin	5385
 牌	pai	5384
-爹	die	5383
+爹	die	9600
 劲	jin	5382
 碗	wan	5382
-哈	ha	5381
+哈	ha	9600
 爷	ye	5381
-魔	mo	5381
-鸟	niao	5381
+魔	mo	9000
+鸟	niao	9600
 编辑	bian ji	5378
 君	jun	5377
-洲	zhou	5372
+洲	zhou	9000
 术	shu	5371
 棣	di	5370
-涔	cen	5370
+涔	cen	9300
 职业	zhi ye	5369
-哼	heng	5369
+哼	heng	9600
 夺	duo	5369
 搭	da	5368
 扶	fu	5367
@@ -19015,36 +19015,36 @@
 一往情深	yi wang qing shen	5365
 脉	mai	5364
 佛	fu	5362
-联	lian	5362
+联	lian	9000
 穴	xue	5360
-虫	chong	5360
-欧	ou	5359
-造	zao	5359
+虫	chong	9000
+欧	ou	9300
+造	zao	9000
 价	jia	5358
-增	zeng	5357
-登	deng	5357
+增	zeng	9300
+登	deng	9300
 戏	xi	5356
 竴	cun	5356
-毁	hui	5353
-绕	rao	5353
+毁	hui	9000
+绕	rao	9600
 屾	shen	5352
-蒙	meng	5352
-切	qie	5351
+蒙	meng	9300
+切	qie	9300
 快乐	kuai le	5350
 防	fang	5350
 塔	ta	5348
 尖	jian	5345
 踢	ti	5344
 父	fu	5343
-弱	ruo	5342
+弱	ruo	9300
 羊	yang	5341
 鍙	hu	5341
 雕	diao	5341
-母	mu	5340
-肯	ken	5340
-脑	nao	5339
+母	mu	9300
+肯	ken	9600
+脑	nao	9300
 说道	shuo dao	5337
-赛	sai	5337
+赛	sai	9600
 挡	dang	5335
 枚	mei	5335
 齐心协力	qi xin xie li	5333
@@ -19223,57 +19223,57 @@
 上赛季	shang sai ji	5333
 一年半载	yi nian ban zai	5333
 一千个	yi qian ge	5333
-婚	hun	5333
+婚	hun	9300
 世纪	shi ji	5332
 沙	sha	5331
 滑	hua	5331
 鍦	shi	5331
-雄	xiong	5331
+雄	xiong	9000
 为了	wei le	5330
-吐	tu	5330
-扎	zha	5330
+吐	tu	9000
+扎	zha	9300
 之一	zhi yi	5328
-捧	peng	5328
+捧	peng	9000
 福	fu	5328
-闯	chuang	5328
-顺	shun	5327
+闯	chuang	9000
+顺	shun	9600
 杯	bei	5326
-辆	liang	5326
+辆	liang	9000
 闪	shan	5325
 迁	qian	5324
 震	zhen	5324
 尾	wei	5323
-挖	wa	5320
-混	hun	5320
+挖	wa	9000
+混	hun	9600
 夹	jia	5318
 灰	hui	5318
 搬	ban	5317
-尼	ni	5315
-扯	che	5315
+尼	ni	9300
+扯	che	9300
 之后	zhi hou	5314
 施	shi	5314
 独	du	5314
-秋	qiu	5314
-跨	kua	5314
+秋	qiu	9000
+跨	kua	9600
 陵	ling	5314
 主席	zhu xi	5313
-参	can	5312
+参	can	9600
 授	shou	5312
 浅	qian	5312
 斜	xie	5311
 糕	gao	5311
 挑	tiao	5309
-擦	ca	5309
+擦	ca	9600
 亭	ting	5308
 瞎	xia	5308
 扇	shan	5307
 镑	bang	5306
 露	lu	5306
-奥	ao	5304
+奥	ao	9600
 纳	na	5304
 零	ling	5304
 丝	si	5303
-临	lin	5303
+临	lin	9300
 护	hu	5303
 屼	wu	5301
 笉	qin	5301
@@ -19460,40 +19460,40 @@
 三十多岁	san shi duo sui	5300
 万宝	wan bao	5300
 温	wen	5300
-演	yan	5299
+演	yan	9300
 醒	xing	5299
-抽	chou	5296
+抽	chou	9600
 屋	wu	5294
 氨	an	5294
 例	li	5293
-库	ku	5293
-慢	man	5293
+库	ku	9300
+慢	man	9300
 旨	zhi	5292
-创	chuang	5291
+创	chuang	9600
 有关	you guan	5290
 组成	zu cheng	5290
 番	fan	5290
-料	liao	5289
+料	liao	9300
 跃	yue	5289
 廊	lang	5288
 牙	ya	5288
 透	tou	5288
 民族	min zu	5286
-滚	gun	5286
-蓝	lan	5286
+滚	gun	9600
+蓝	lan	9600
 亩	mu	5284
 舞	wu	5284
 审	shen	5283
-旅	lv	5283
+旅	lv	9000
 基本	ji ben	5282
-哇	wa	5282
+哇	wa	9600
 维	wei	5282
-配	pei	5282
+配	pei	9300
 增长	zeng zhang	5281
 摇	yao	5279
 怔	zheng	5277
 富	fu	5273
-狼	lang	5273
+狼	lang	9600
 荆	jing	5273
 音	yin	5273
 伊	yi	5271
@@ -19708,11 +19708,11 @@
 一个家	yi ge jia	5267
 睁	zheng	5267
 自然	zi ran	5265
-容	rong	5263
+容	rong	9600
 废	fei	5263
 愈	yu	5263
 颁	ban	5262
-俩	lia	5260
+俩	lia	9600
 税	shui	5260
 嘉	jia	5259
 思	si	5258
@@ -19722,18 +19722,18 @@
 蜀	shu	5255
 佸	huo	5254
 尤	you	5254
-顿	dun	5254
-粗	cu	5253
+顿	dun	9300
+粗	cu	9600
 丹	dan	5252
 俺	an	5252
 严	yan	5251
 吉	ji	5251
 平安	ping an	5250
 剧	ju	5249
-吻	wen	5249
+吻	wen	9000
 币	bi	5249
-疯	feng	5249
-偷	tou	5248
+疯	feng	9000
+偷	tou	9000
 寄	ji	5248
 氏	shi	5247
 叔	shu	5246
@@ -19743,9 +19743,9 @@
 吸	xi	5242
 煤	mei	5242
 哊	you	5239
-钢	gang	5239
+钢	gang	9000
 闭	bi	5239
-饿	e	5238
+饿	e	9300
 麦克	mai ke	5234
 鱼叉	yu cha	5234
 高尔夫球	gao er fu qiu	5234
@@ -19970,32 +19970,32 @@
 政体	zheng ti	5232
 浣	huan	5232
 各级	ge ji	5230
-认	ren	5230
+认	ren	9000
 妖	yao	5229
 煎	jian	5229
-缺	que	5229
+缺	que	9000
 脊	ji	5229
 人员	ren yuan	5227
 尸	shi	5227
 柳	liu	5227
 祝	zhu	5227
 聚	ju	5226
-豆	dou	5224
+豆	dou	9000
 妃	fei	5221
-堆	dui	5220
-额	e	5219
+堆	dui	9000
+额	e	9000
 抵	di	5217
 轿	jiao	5217
 俘	fu	5216
 芙	fu	5216
 限	xian	5216
 静	jing	5216
-鲁	lu	5216
+鲁	lu	9300
 监	jian	5214
-鸿	hong	5214
-摔	shuai	5213
+鸿	hong	9000
+摔	shuai	9600
 积	ji	5213
-针	zhen	5211
+针	zhen	9000
 士	shi	5210
 蛇	she	5210
 伏	fu	5207
@@ -20004,10 +20004,10 @@
 避	bi	5207
 呵	he	5206
 佳	jia	5205
-录	lu	5205
+录	lu	9000
 朕	zhen	5205
-纯	chun	5205
-谱	pu	5205
+纯	chun	9600
+谱	pu	9600
 货	huo	5205
 本行政区域	ben hang zheng qu yu	5204
 不会	bu hui	5202
@@ -20188,32 +20188,32 @@
 三碗	san wan	5201
 一厢情愿	yi xiang qing yuan	5201
 役	yi	5201
-沉	chen	5201
+沉	chen	9000
 阁	ge	5201
 回家	hui jia	5200
 埋	mai	5200
-捉	zhuo	5200
+捉	zhuo	9300
 探	tan	5199
 沟	gou	5197
-垂	chui	5195
+垂	chui	9000
 斩	zhan	5195
 赐	ci	5195
 时期	shi qi	5194
-样	yang	5194
-碰	peng	5194
+样	yang	9000
+碰	peng	9600
 幅	fu	5192
 终	zhong	5190
 最后	zui hou	5189
-粉	fen	5189
-泡	pao	5188
+粉	fen	9000
+泡	pao	9300
 沪	hu	5186
 继	ji	5186
 掷	zhi	5185
-傻	sha	5183
-购	gou	5183
-赞	zan	5183
+傻	sha	9000
+购	gou	9000
+赞	zan	9600
 一次	yi ci	5180
-休	xiu	5180
+休	xiu	9000
 彩	cai	5180
 表示	biao shi	5179
 嫁	jia	5177
@@ -20221,20 +20221,20 @@
 当时	dang shi	5175
 壁	bi	5175
 阴	yin	5175
-穷	qiong	5174
+穷	qiong	9600
 俱	ju	5173
-矿	kuang	5173
-砸	za	5172
+矿	kuang	9300
+砸	za	9600
 兽	shou	5171
-刷	shua	5171
+刷	shua	9600
 逾	yu	5171
 备	bei	5170
 矣	yi	5170
-胸	xiong	5170
+胸	xiong	9600
 递	di	5170
 庆	qing	5169
-品	pin	5168
-扔	reng	5168
+品	pin	9600
+扔	reng	9300
 齐白石	qi bai shi	5167
 齐桓公	qi huan gong	5167
 鼓膜	gu mo	5167
@@ -20448,7 +20448,7 @@
 万状	wan zhuang	5167
 万万岁	wan wan sui	5167
 七号	qi hao	5167
-握	wo	5166
+握	wo	9000
 煮	zhu	5166
 挤	ji	5163
 峰	feng	5162
@@ -20456,14 +20456,14 @@
 璇	xuan	5161
 资	zi	5161
 改革	gai ge	5160
-讨	tao	5154
+讨	tao	9000
 长江	chang jiang	5152
 涌	yong	5152
 那么	na me	5151
 议	yi	5151
 吃饭	chi fan	5150
 付	fu	5150
-诺	nuo	5150
+诺	nuo	9600
 亡	wang	5149
 抹	mo	5149
 这么	zhe me	5148
@@ -20478,17 +20478,17 @@
 灏	hao	5145
 筑	zhu	5145
 统	tong	5145
-坑	keng	5139
-绑	bang	5139
+坑	keng	9600
+绑	bang	9000
 冰	bing	5138
-撤	che	5138
+撤	che	9000
 忠	zhong	5137
 娶	qu	5135
 碎	sui	5135
 纲	gang	5135
-杂	za	5134
-跌	die	5134
-尊	zun	5133
+杂	za	9000
+跌	die	9300
+尊	zun	9600
 黄宗会	huang zong hui	5132
 鸣响	ming xiang	5132
 鱼汤	yu tang	5132
@@ -20720,23 +20720,23 @@
 季	ji	5128
 徒	tu	5128
 签	qian	5128
-搜	sou	5126
+搜	sou	9600
 鍏	wei	5126
 忍	ren	5125
 助	zhu	5124
-炸	zha	5122
+炸	zha	9600
 鎴	xi	5121
 减	jian	5120
 捕	bu	5119
 磨	mo	5118
-舔	tian	5117
+舔	tian	9000
 基础	ji chu	5115
 还有	hai you	5113
 涨	zhang	5113
 渡	du	5113
 得到	de dao	5111
-测	ce	5111
-窝	wo	5111
+测	ce	9300
+窝	wo	9300
 抛	pao	5110
 壳	ke	5109
 进入	jin ru	5108
@@ -20744,14 +20744,14 @@
 规	gui	5107
 摄	she	5106
 湾	wan	5106
-秀	xiu	5106
+秀	xiu	9300
 租	zu	5106
 链	lian	5106
-速	su	5104
+速	su	9000
 患	huan	5103
-嫩	nen	5102
+嫩	nen	9600
 互	hu	5101
-罚	fa	5101
+罚	fa	9000
 睡觉	shui jiao	5100
 剅	lou	5100
 齐齐哈尔	qi qi ha er	5098
@@ -20958,51 +20958,51 @@
 一个团	yi ge tuan	5098
 济	ji	5098
 缘	yuan	5098
-档	dang	5096
-册	ce	5095
-勒	lei	5095
+档	dang	9000
+册	ce	9600
+勒	lei	9000
 湿	shi	5094
 弯	wan	5093
 缩	suo	5092
-烈	lie	5091
+烈	lie	9300
 巨	ju	5089
 寒	han	5088
 甜	tian	5085
 驾	jia	5085
 优	you	5084
-兰	lan	5084
-控	kong	5084
-烂	lan	5084
+兰	lan	9300
+控	kong	9300
+烂	lan	9000
 简	jian	5084
-艾	ai	5084
-萨	sa	5084
+艾	ai	9300
+萨	sa	9600
 采	cai	5083
 己	ji	5081
-谋	mou	5081
+谋	mou	9300
 景	jing	5078
 邪	xie	5078
-郎	lang	5078
+郎	lang	9000
 颗	ke	5078
 盯	ding	5077
 砖	zhuan	5077
 孤	gu	5076
-标	biao	5075
+标	biao	9300
 泪	lei	5075
 牵	qian	5075
 对于	dui yu	5074
 锦	jin	5074
-农	nong	5073
+农	nong	9300
 剩	sheng	5073
-拟	ni	5073
+拟	ni	9000
 膜	mo	5073
 赌	du	5073
 展	zhan	5072
 津	jin	5072
 突	tu	5072
-阔	kuo	5071
+阔	kuo	9300
 净	jing	5069
 敲	qiao	5064
-邻	lin	5064
+邻	lin	9000
 倾	qing	5063
 鞭	bian	5063
 黄巢	huang chao	5062
@@ -21212,41 +21212,41 @@
 三弦	san xian	5062
 一鼓作气	yi gu zuo qi	5062
 一小撮	yi xiao cuo	5062
-喔	o	5062
-尿	niao	5062
+喔	o	9300
+尿	niao	9300
 稳	wen	5062
 绘	hui	5062
 译	yi	5062
-扩	kuo	5061
+扩	kuo	9600
 岸	an	5060
-扫	sao	5060
+扫	sao	9300
 杖	zhang	5060
 举行	ju xing	5059
-怀	huai	5058
+怀	huai	9300
 担	dan	5058
-迟	chi	5058
+迟	chi	9000
 园	yuan	5057
 威	wei	5056
 群众	qun zhong	5055
-趁	chen	5055
+趁	chen	9300
 私	si	5054
 慌	huang	5053
-埃	ai	5051
+埃	ai	9000
 整	zheng	5051
-疼	teng	5051
+疼	teng	9600
 上班	shang ban	5050
 肩	jian	5050
-轰	hong	5050
+轰	hong	9300
 珊	shan	5049
 颈	jing	5049
 榜	bang	5048
-浓	nong	5047
+浓	nong	9000
 哄	hong	5045
 第一	di yi	5043
-勇	yong	5043
-悬	xuan	5041
-葬	zang	5041
-晒	shai	5040
+勇	yong	9000
+悬	xuan	9000
+葬	zang	9000
+晒	shai	9600
 暨	ji	5040
 爆	bao	5040
 耶	ye	5040
@@ -21255,9 +21255,9 @@
 誉	yu	5037
 洪	hong	5036
 岃	ren	5034
-坤	kun	5033
-锁	suo	5029
-麦	mai	5029
+坤	kun	9300
+锁	suo	9300
+麦	mai	9000
 黑衣人	hei yi ren	5027
 魁北克	kui bei ke	5027
 高成	gao cheng	5027
@@ -21489,7 +21489,7 @@
 万册	wan ce	5027
 一蹶不振	yi jue bu zhen	5027
 一不做	yi bu zuo	5027
-臭	chou	5027
+臭	chou	9300
 割	ge	5026
 棺	guan	5026
 缓	huan	5026
@@ -21502,34 +21502,34 @@
 瓶	ping	5020
 孩子	hai zi	5019
 所有	suo you	5018
-姆	mu	5018
-惹	re	5018
+姆	mu	9000
+惹	re	9300
 资源	zi yuan	5017
 过去	guo qu	5017
 童	tong	5016
-免	mian	5012
+免	mian	9300
 遣	qian	5012
 娃	wa	5011
 忧	you	5011
 希	xi	5007
 径	jing	5007
 欠	qian	5007
-爽	shuang	5007
+爽	shuang	9300
 裔	yi	5007
-评	ping	5007
+评	ping	9000
 麻	ma	5007
 筋	jin	5006
 柱	zhu	5005
-永	yong	5004
+永	yong	9300
 鼻	bi	5004
-拆	chai	5002
+拆	chai	9300
 溜	liu	5001
-狂	kuang	5001
+狂	kuang	9600
 碑	bei	5001
 下班	xia ban	5000
 疏	shu	5000
 肥	fei	5000
-棉	mian	4999
+棉	mian	9000
 鍑	fu	4999
 瞪	deng	4998
 哎	ai	4996
@@ -21540,10 +21540,10 @@
 醉	zui	4994
 潜	qian	4993
 瀹	yue	4993
-翁	weng	4993
+翁	weng	9600
 险	xian	4993
 峡	xia	4992
-碳	tan	4992
+碳	tan	9000
 阻	zu	4992
 龙驹	long ju	4991
 黑云	hei yun	4991
@@ -21772,7 +21772,7 @@
 一万多	yi wan duo	4991
 财	cai	4990
 固	gu	4989
-琴	qin	4987
+琴	qin	9300
 川	chuan	4986
 肝	gan	4986
 误	wu	4986
@@ -21785,16 +21785,16 @@
 堤	di	4983
 寰	huan	4981
 勾	gou	4980
-愣	leng	4978
-润	run	4977
+愣	leng	9000
+润	run	9600
 灌	guan	4977
-盼	pan	4977
+盼	pan	9000
 学校	xue xiao	4976
 臂	bi	4976
-捏	nie	4975
+捏	nie	9600
 伪	wei	4974
 姑	gu	4974
-莱	lai	4974
+莱	lai	9300
 乌	wu	4973
 颤	chan	4972
 凶	xiong	4970
@@ -21803,13 +21803,13 @@
 瑜	yu	4969
 述	shu	4969
 液	ye	4968
-态	tai	4967
+态	tai	9000
 扬	yang	4965
 槽	cao	4965
-饶	rao	4965
+饶	rao	9300
 缁	zi	4964
 挨	ai	4963
-普	pu	4963
+普	pu	9300
 汇	hui	4963
 籍	ji	4963
 续	xu	4963
@@ -22070,14 +22070,14 @@
 勫	fan	4954
 辨	bian	4954
 隐	yin	4953
-拼	pin	4952
-洛	luo	4952
+拼	pin	9300
+洛	luo	9000
 唤	huan	4951
 妻	qi	4951
 开会	kai hui	4950
 凉	liang	4950
 恐	kong	4950
-柴	chai	4950
+柴	chai	9000
 刑	xing	4949
 湪	tuan	4949
 阙	que	4949
@@ -22086,16 +22086,16 @@
 典	dian	4947
 剂	ji	4947
 报告	bao gao	4946
-狠	hen	4946
+狠	hen	9000
 庸	yong	4945
 迷	mi	4945
-坡	po	4944
+坡	po	9000
 泉	quan	4944
 剪	jian	4942
 腹	fu	4942
 习	xi	4941
 伯	bo	4941
-噢	o	4941
+噢	o	9000
 踩	cai	4941
 庄	zhuang	4939
 掩	yan	4937
@@ -22104,36 +22104,36 @@
 饱	bao	4936
 墩	dun	4935
 沔	mian	4935
-隆	long	4935
+隆	long	9300
 炉	lu	4934
-亏	kui	4933
+亏	kui	9600
 蹇	jian	4933
 壮	zhuang	4932
 鞋	xie	4932
 军事	jun shi	4930
-哟	yo	4930
+哟	yo	9600
 委	wei	4930
 撑	cheng	4930
 藉	ji	4930
 订	ding	4930
-骚	sao	4930
-柔	rou	4929
+骚	sao	9600
+柔	rou	9000
 珞	luo	4929
 分别	fen bie	4928
 伴	ban	4928
 镜	jing	4927
 召	zhao	4925
 戒	jie	4924
-拐	guai	4924
+拐	guai	9000
 仇	chou	4923
 瞒	man	4923
 砌	qi	4922
 充	chong	4921
 莲	lian	4921
 垱	dang	4920
-朗	lang	4920
-卵	luan	4919
-咋	za	4919
+朗	lang	9300
+卵	luan	9300
+咋	za	9300
 捡	jian	4919
 鼠类	shu lei	4918
 黑布	hei bu	4918
@@ -22371,24 +22371,24 @@
 息	xi	4916
 燕	yan	4916
 璧	bi	4916
-缠	chan	4916
-胖	pang	4915
-帖	tie	4913
+缠	chan	9000
+胖	pang	9300
+帖	tie	9000
 晋	jin	4913
 鍐	zong	4912
 磁	ci	4911
 一切	yi qie	4910
 那些	na xie	4910
-晃	huang	4910
-博	bo	4908
+晃	huang	9000
+博	bo	9300
 幕	mu	4908
 押	ya	4908
-索	suo	4908
+索	suo	9000
 健	jian	4906
-扣	kou	4906
+扣	kou	9300
 最大	zui da	4904
 冠	guan	4903
-飘	piao	4903
+飘	piao	9300
 休息	xiu xi	4900
 然后	ran hou	4898
 农业	nong ye	4897
@@ -22397,7 +22397,7 @@
 劈	pi	4896
 堡	bao	4896
 撸	lu	4896
-曼	man	4896
+曼	man	9000
 梅	mei	4896
 粑	ba	4896
 钩	gou	4896
@@ -22407,17 +22407,17 @@
 增加	zeng jia	4893
 扁	bian	4891
 滴	di	4889
-喀	ka	4888
+喀	ka	9000
 缝	feng	4888
 获得	huo de	4887
 野	ye	4887
-乔	qiao	4886
+乔	qiao	9000
 娜	na	4886
-森	sen	4886
+森	sen	9600
 督	du	4886
 檐	yan	4885
 蒸	zheng	4885
-丑	chou	4883
+丑	chou	9000
 井	jing	4882
 禀	bing	4882
 胃	wei	4882
@@ -22665,15 +22665,15 @@
 朵	duo	4880
 枝	zhi	4879
 淡	dan	4879
-吊	diao	4878
+吊	diao	9000
 涂	tu	4878
 访	fang	4876
 一声	yi sheng	4875
 务	wu	4875
 嗨	hai	4875
-困	kun	4875
+困	kun	9600
 抚	fu	4875
-聊	liao	4875
+聊	liao	9000
 贝	bei	4875
 弃	qi	4874
 截	jie	4874
@@ -22682,7 +22682,7 @@
 稿	gao	4873
 夷	yi	4872
 理论	li lun	4871
-奴	nu	4871
+奴	nu	9600
 庵	an	4871
 惧	ju	4871
 中央	zhong yang	4869
@@ -22699,18 +22699,18 @@
 表现	biao xian	4860
 敬	jing	4859
 綘	feng	4859
-催	cui	4858
-暂	zan	4858
+催	cui	9300
+暂	zan	9300
 肾	shen	4857
 碧	bi	4856
 肺	fei	4856
 乎	hu	4855
-凑	cou	4854
+凑	cou	9600
 叉	cha	4854
 拾	shi	4854
 添	tian	4854
 兹	zi	4853
-喷	pen	4853
+喷	pen	9600
 怨	yuan	4853
 浮	fu	4853
 烦	fan	4853
@@ -22719,10 +22719,10 @@
 壶	hu	4852
 窑	yao	4852
 抄	chao	4851
-残	can	4851
+残	can	9000
 笅	jiao	4851
 周末	zhou mo	4850
-囊	nang	4850
+囊	nang	9600
 犹	you	4850
 祀	si	4850
 虾	xia	4850
@@ -22970,7 +22970,7 @@
 一望无际	yi wang wu ji	4843
 寮	liao	4843
 磷	lin	4843
-惨	can	4842
+惨	can	9300
 披	pi	4842
 薇	wei	4842
 返	fan	4842
@@ -22980,7 +22980,7 @@
 赋	fu	4838
 扭	niu	4835
 揪	jiu	4835
-敏	min	4835
+敏	min	9000
 阶	jie	4835
 傛	yong	4834
 蕲	qi	4833
@@ -22994,18 +22994,18 @@
 茎	jing	4826
 辈	bei	4826
 溪	xi	4825
-候	hou	4824
+候	hou	9000
 彼	bi	4824
 滩	tan	4824
 瀛	ying	4824
-判	pan	4823
+判	pan	9300
 杈	cha	4822
 逆	ni	4822
 炕	kang	4821
 丽	li	4820
 掘	jue	4820
 泰	tai	4820
-舱	cang	4820
+舱	cang	9000
 菲	fei	4820
 达到	da dao	4818
 袍	pao	4818
@@ -23014,16 +23014,16 @@
 搂	lou	4817
 氧	yang	4817
 绮	qi	4817
-刮	gua	4816
+刮	gua	9300
 趋	qu	4815
 钦	qin	4815
 淑	shu	4814
 矮	ai	4813
 实行	shi xing	4810
-淮	huai	4810
+淮	huai	9000
 思想	si xiang	4809
 弗	fu	4809
-晕	yun	4809
+晕	yun	9000
 猴	hou	4809
 姐	jie	4808
 廷	ting	4808
@@ -23283,27 +23283,27 @@
 兑	dui	4805
 尝	chang	4805
 焦	jiao	4805
-宣	xuan	4802
+宣	xuan	9300
 翼	yi	4802
 爪	zhao	4801
 蹲	dun	4801
 加油	jia you	4800
 劫	jie	4800
-戳	chuo	4800
+戳	chuo	9600
 池	chi	4800
 耐	nai	4800
 实现	shi xian	4799
 舌	she	4799
-帅	shuai	4798
+帅	shuai	9300
 挣	zheng	4798
 播	bo	4798
-秘	mi	4798
+秘	mi	9000
 邀	yao	4798
 键	jian	4798
 启	qi	4797
 岱	dai	4797
-杭	hang	4797
-垮	kua	4796
+杭	hang	9000
+垮	kua	9000
 窄	zhai	4796
 导	dao	4795
 甚至	shen zhi	4793
@@ -23312,19 +23312,19 @@
 人民政府	ren min zheng fu	4791
 蜂	feng	4791
 任务	ren wu	4790
-腾	teng	4790
+腾	teng	9000
 选举	xuan ju	4789
 欢	huan	4788
 鸣	ming	4788
 形式	xing shi	4787
-啪	pa	4787
+啪	pa	9000
 恋	lian	4787
 鏂	ou	4787
 丘	qiu	4786
 皱	zhou	4786
-奶	nai	4785
+奶	nai	9300
 卞	bian	4784
-歪	wai	4784
+歪	wai	9300
 齿	chi	4784
 砰	peng	4783
 厮	si	4782
@@ -23335,15 +23335,15 @@
 革	ge	4779
 贤	xian	4778
 原来	yuan lai	4776
-熬	ao	4776
-赔	pei	4776
+熬	ao	9000
+赔	pei	9000
 迪	di	4776
 兆	zhao	4773
 菌	jun	4773
 筒	tong	4772
 嗤	chi	4770
 捣	dao	4768
-闷	men	4768
+闷	men	9000
 有人	you ren	4767
 玄	xuan	4767
 胆	dan	4767
@@ -23593,10 +23593,10 @@
 唯	wei	4765
 巧	qiao	4765
 翘	qiao	4765
-牢	lao	4764
+牢	lao	9000
 不断	bu duan	4763
 湴	ban	4762
-荣	rong	4762
+荣	rong	9300
 谓	wei	4762
 釜	fu	4762
 咱们	zan men	4761
@@ -23605,7 +23605,7 @@
 驴	lv	4761
 良	liang	4760
 谜	mi	4760
-魂	hun	4760
+魂	hun	9000
 侍	shi	4759
 驰	chi	4758
 直接	zhi jie	4756
@@ -23614,8 +23614,8 @@
 荡	dang	4756
 岀	chu	4755
 岳	yue	4755
-掠	lve	4755
-耍	shua	4755
+掠	lve	9300
+耍	shua	9300
 肌	ji	4755
 杰	jie	4754
 玛	ma	4754
@@ -23636,15 +23636,15 @@
 祸	huo	4749
 竖	shu	4748
 战争	zhan zheng	4747
-染	ran	4747
+染	ran	9300
 珍	zhen	4747
-豪	hao	4747
+豪	hao	9000
 可是	ke shi	4746
-摘	zhai	4746
+摘	zhai	9000
 撰	zhuan	4746
 旋	xuan	4746
 棋	qi	4746
-棍	gun	4746
+棍	gun	9300
 鍗	ti	4746
 不知	bu zhi	4745
 愁	chou	4745
@@ -23652,7 +23652,7 @@
 不要	bu yao	4743
 伐	fa	4743
 侠	xia	4743
-劳	lao	4743
+劳	lao	9300
 吵	chao	4743
 恭	gong	4743
 泛	fan	4743
@@ -23678,7 +23678,7 @@
 覆	fu	4731
 坚	jian	4730
 屡	lv	4730
-责	ze	4729
+责	ze	9300
 年代	nian dai	4728
 期间	qi jian	4728
 位于	wei yu	4728
@@ -23941,19 +23941,19 @@
 陀	tuo	4727
 任何	ren he	4726
 疑	yi	4726
-拽	zhuai	4725
+拽	zhuai	9600
 粒	li	4725
 钙	gai	4725
 璁	cong	4724
 焖	men	4722
 仆	pu	4721
-伦	lun	4721
-嚷	rang	4721
+伦	lun	9000
+嚷	rang	9300
 坦	tan	4721
 妹	mei	4721
-屁	pi	4721
-澳	ao	4721
-盾	dun	4721
+屁	pi	9000
+澳	ao	9300
+盾	dun	9000
 诚	cheng	4721
 辑	ji	4721
 龟	gui	4721
@@ -23968,7 +23968,7 @@
 舵	duo	4716
 卿	qing	4714
 域	yu	4714
-窜	cuan	4712
+窜	cuan	9600
 缚	fu	4711
 仔	zai	4710
 医	yi	4710
@@ -23979,12 +23979,12 @@
 苕	shao	4709
 郢	ying	4708
 先生	xian sheng	4707
-吞	tun	4707
+吞	tun	9300
 嗗	wa	4707
 倚	yi	4706
 梨	li	4706
 禾	he	4704
-甩	shuai	4703
+甩	shuai	9000
 序	xu	4702
 炼	lian	4701
 鞑	da	4701
@@ -23997,7 +23997,7 @@
 卦	gua	4698
 悟	wu	4698
 能够	neng gou	4697
-翠	cui	4697
+翠	cui	9000
 咽	yan	4696
 自治区	zi zhi qu	4692
 盒	he	4692
@@ -24255,18 +24255,18 @@
 褰	qian	4687
 侨	qiao	4685
 鳙	yong	4685
-航	hang	4684
+航	hang	9300
 嶆	cao	4683
 予	yu	4682
 兘	shi	4679
-盆	pen	4679
-伞	san	4678
-宅	zhai	4677
-睿	rui	4677
+盆	pen	9300
+伞	san	9000
+宅	zhai	9600
+睿	rui	9300
 韦	wei	4677
 梢	shao	4676
-漏	lou	4675
-训	xun	4675
+漏	lou	9300
+训	xun	9000
 绳	sheng	4674
 隋	sui	4674
 肿	zhong	4672
@@ -24274,7 +24274,7 @@
 鹰	ying	4671
 铸	zhu	4669
 袋	dai	4668
-债	zhai	4666
+债	zhai	9300
 坪	ping	4666
 灾	zai	4666
 珂	ke	4666
@@ -24292,20 +24292,20 @@
 援	yuan	4660
 坊	fang	4659
 英国	ying guo	4658
-洒	sa	4658
+洒	sa	9000
 瓙	dao	4658
 兀	wu	4656
 刃	ren	4656
 宸	chen	4656
 斑	ban	4656
 栋	dong	4655
-桑	sang	4655
-脏	zang	4655
-臀	tun	4655
+桑	sang	9600
+脏	zang	9300
+臀	tun	9600
 袖	xiu	4655
 贱	jian	4655
 预	yu	4655
-妾	qie	4654
+妾	qie	9000
 枯	ku	4654
 沾	zhan	4654
 烫	tang	4654
@@ -24316,7 +24316,7 @@
 社会主义	she hui zhu yi	4652
 剥	bo	4652
 弓	gong	4652
-损	sun	4652
+损	sun	9300
 统一	tong yi	4651
 擅	shan	4651
 欎	yu	4651
@@ -24569,21 +24569,21 @@
 一百名	yi bai ming	4648
 一年到头	yi nian dao tou	4648
 一个点	yi ge dian	4648
-丧	sang	4648
+丧	sang	9300
 匹	pi	4648
 凿	zao	4646
-揉	rou	4646
+揉	rou	9300
 氢	qing	4646
 详	xiang	4646
 投资	tou zi	4645
 后来	hou lai	4644
 串	chuan	4644
-促	cu	4644
+促	cu	9300
 咯	ge	4644
 垫	dian	4644
-捐	juan	4644
+捐	juan	9300
 材	cai	4644
-泽	ze	4644
+泽	ze	9000
 盏	zhan	4644
 莎	sha	4644
 警	jing	4644
@@ -24593,7 +24593,7 @@
 勿	wu	4641
 磕	ke	4641
 虏	lu	4640
-否	fou	4639
+否	fou	9600
 水平	shui ping	4638
 窟	ku	4638
 保护	bao hu	4637
@@ -24610,9 +24610,9 @@
 究	jiu	4630
 舟	zhou	4630
 逢	feng	4630
-偶	ou	4628
+偶	ou	9000
 姝	shu	4628
-恰	qia	4627
+恰	qia	9300
 笛	di	4627
 扮	ban	4626
 关于	guan yu	4624
@@ -24621,9 +24621,9 @@
 宴	yan	4623
 碱	jian	4623
 负责	fu ze	4622
-仓	cang	4622
+仓	cang	9300
 束	shu	4622
-宾	bin	4621
+宾	bin	9600
 惟	wei	4621
 桶	tong	4621
 迈	mai	4621
@@ -24631,7 +24631,7 @@
 捞	lao	4620
 示	shi	4618
 马克思主义	ma ke si zhu yi	4617
-桌	zhuo	4617
+桌	zhuo	9000
 砂	sha	4617
 闂	hong	4616
 闄	yao	4616
@@ -24926,7 +24926,7 @@
 触	chu	4603
 屏	ping	4602
 瑕	xia	4602
-笼	long	4602
+笼	long	9000
 没问题	mei wen ti	4600
 兔	tu	4600
 姬	ji	4600
@@ -24941,7 +24941,7 @@
 鹤	he	4596
 渠	qu	4595
 佣	yong	4594
-逛	guang	4593
+逛	guang	9000
 冻	dong	4591
 醇	chun	4591
 合作	he zuo	4589
@@ -24951,7 +24951,7 @@
 奸	jian	4588
 泼	po	4588
 滃	weng	4588
-镖	biao	4586
+镖	biao	9000
 坝	ba	4585
 熙	xi	4584
 瑰	gui	4584
@@ -24970,31 +24970,31 @@
 膝	xi	4577
 豫	yu	4577
 霳	long	4577
-棱	leng	4575
+棱	leng	9300
 裘	qiu	4574
-憋	bie	4572
+憋	bie	9300
 芯	xin	4572
 铝	lv	4572
 丐	gai	4571
 斡	wo	4571
 痰	tan	4571
-丛	cong	4569
+丛	cong	9300
 午	wu	4569
 潭	tan	4569
 脾	pi	4568
 协	xie	4567
 呗	bei	4567
 哲	zhe	4567
-撮	cuo	4567
+撮	cuo	9300
 斤	jin	4567
 沐	mu	4567
 町	ting	4567
 筹	chou	4567
-纽	niu	4567
-蠢	chun	4567
+纽	niu	9300
+蠢	chun	9000
 遮	zhe	4567
 钠	na	4567
-闽	min	4567
+闽	min	9300
 齐心合力	qi xin he li	4566
 鼠疫	shu yi	4566
 黑潮	hei chao	4566
@@ -25330,21 +25330,21 @@
 羞	xiu	4560
 酥	su	4559
 不敢	bu gan	4556
-夸	kua	4556
+夸	kua	9300
 幸	xing	4556
 循	xun	4556
 恤	xu	4556
 旺	wang	4556
 钛	tai	4556
-寸	cun	4555
-瓜	gua	4555
+寸	cun	9000
+瓜	gua	9000
 閮	ting	4555
 襄阳	xiang yang	4554
 恕	shu	4554
 塘	tang	4553
 煨	wei	4553
 不好意思	bu hao yi si	4550
-凝	ning	4550
+凝	ning	9000
 椒	jiao	4550
 貌	mao	4550
 贪	tan	4550
@@ -25358,30 +25358,30 @@
 那里	na li	4546
 驱	qu	4546
 呦	you	4545
-奈	nai	4545
+奈	nai	9000
 妮	ni	4545
 振	zhen	4545
 检	jian	4545
-笨	ben	4545
+笨	ben	9000
 敕	chi	4544
 蓉	rong	4543
 丸	wan	4542
 嗣	si	4542
 搅	jiao	4542
 芳	fang	4541
-镍	nie	4541
+镍	nie	9000
 公里	gong li	4540
-扛	kang	4540
+扛	kang	9000
 摊	tan	4540
 途	tu	4540
 幼	you	4539
 谏	jian	4539
 鏅	xiu	4539
 谨	jin	4537
-霜	shuang	4536
+霜	shuang	9000
 骞	qian	4536
-凯	kai	4534
-嘿	hei	4534
+凯	kai	9300
+嘿	hei	9300
 汞	gong	4534
 狱	yu	4534
 销	xiao	4534
@@ -25401,7 +25401,7 @@
 烩	hui	4528
 眨	zha	4528
 篃	mei	4528
-裙	qun	4528
+裙	qun	9300
 享	xiang	4527
 鲢	lian	4527
 攀	pan	4526
@@ -25674,20 +25674,20 @@
 三餐	san can	4524
 三叠纪	san die ji	4524
 一折	yi zhe	4524
-乳	ru	4523
+乳	ru	9000
 介	jie	4523
 企	qi	4523
 冤	yuan	4523
-喵	miao	4523
+喵	miao	9000
 涉	she	4523
-滨	bin	4523
+滨	bin	9300
 牧	mu	4523
 艳	yan	4523
 蕾	lei	4523
-踪	zong	4523
+踪	zong	9000
 鲸	jing	4523
 喘	chuan	4522
-戝	zei	4521
+戝	zei	9300
 浑	hun	4521
 傝	tan	4519
 敝	bi	4519
@@ -25699,16 +25699,16 @@
 棵	ke	4516
 寿	shou	4515
 咦	yi	4514
-屯	tun	4514
+屯	tun	9000
 暮	mu	4513
 鍜	xia	4513
 宠	chong	4512
-瑞	rui	4512
-遵	zun	4512
+瑞	rui	9600
+遵	zun	9300
 汁	zhi	4511
 剁	duo	4509
 娑	suo	4506
-伽	ga	4505
+伽	ga	9300
 瑙	nao	4505
 虘	cuo	4505
 衫	shan	4505
@@ -25723,7 +25723,7 @@
 拣	jian	4502
 乞	qi	4501
 咳	ke	4501
-嫂	sao	4501
+嫂	sao	9000
 柯	ke	4501
 申	shen	4501
 盟	meng	4501
@@ -25764,7 +25764,7 @@
 徙	xi	4486
 纱	sha	4486
 菊	ju	4484
-贫	pin	4483
+贫	pin	9000
 公民	gong min	4482
 黑麦	hei mai	4482
 黑市	hei shi	4482
@@ -26101,7 +26101,7 @@
 勯	dan	4460
 帽	mao	4460
 彦	yan	4460
-醋	cu	4460
+醋	cu	9000
 相关	xiang guan	4459
 耙	ba	4459
 膳	shan	4459
@@ -26109,9 +26109,9 @@
 桩	zhuang	4458
 狮	shi	4458
 栏	lan	4457
-框	kuang	4457
+框	kuang	9000
 裤	ku	4457
-赠	zeng	4457
+赠	zeng	9000
 分布	fen bu	4456
 最高	zui gao	4455
 剿	jiao	4453
@@ -26132,10 +26132,10 @@
 暴	bao	4447
 颊	jia	4447
 它们	ta men	4446
-努	nu	4446
+努	nu	9000
 瀵	fen	4446
 痒	yang	4446
-诶	ei	4446
+诶	ei	9600
 颜	yan	4446
 悔	hui	4445
 炎	yan	4444
@@ -26423,7 +26423,7 @@
 铀	you	4436
 匠	jiang	4435
 厄	e	4435
-揍	zou	4435
+揍	zou	9000
 穆	mu	4435
 葛	ge	4435
 诉	su	4435
@@ -26440,15 +26440,15 @@
 塌	ta	4430
 楞	leng	4430
 茅	mao	4429
-捆	kun	4427
+捆	kun	9000
 悉	xi	4426
 罕	han	4425
 鏀	lu	4425
 哆	duo	4424
 嗘	ji	4424
-坎	kan	4424
+坎	kan	9000
 婆	po	4424
-窥	kui	4424
+窥	kui	9300
 贡	gong	4424
 逗	dou	4424
 阅	yue	4424
@@ -26458,7 +26458,7 @@
 彬	bin	4423
 裕	yu	4422
 梯	ti	4419
-葱	cong	4419
+葱	cong	9000
 龄	ling	4419
 捎	shao	4418
 螺	luo	4418
@@ -26469,7 +26469,7 @@
 回来	hui lai	4414
 藩	fan	4414
 咸	xian	4413
-妞	niu	4413
+妞	niu	9000
 汀	ting	4413
 鲨	sha	4413
 鹅	e	4412
@@ -26480,7 +26480,7 @@
 引起	yin qi	4407
 诀	jue	4406
 鐜	dui	4406
-锥	zhui	4406
+锥	zhui	9000
 哀	ai	4405
 涘	si	4405
 琳	lin	4405
@@ -26489,14 +26489,14 @@
 夔	kui	4404
 蒿	hao	4404
 辱	ru	4404
-碟	die	4403
-札	zha	4402
+碟	die	9000
+札	zha	9000
 育	yu	4402
 逊	xun	4402
 鲍	bao	4402
 非常感谢	fei chang gan xie	4400
 怎么样	zen me yang	4400
-挪	nuo	4399
+挪	nuo	9300
 实际	shi ji	4398
 慈	ci	4398
 中央人民政府	zhong yang ren min zheng fu	4397
@@ -26838,18 +26838,18 @@
 庭	ting	4391
 恢	hui	4391
 煌	huang	4391
-瑟	se	4391
+瑟	se	9000
 腊	la	4391
 呛	qiang	4390
 哉	zai	4390
 榻	ta	4390
-拴	shuan	4389
-耕	geng	4389
+拴	shuan	9600
+耕	geng	9000
 脂	zhi	4389
 勤	qin	4388
 巢	chao	4387
 择	ze	4387
-坠	zhui	4384
+坠	zhui	9300
 氮	dan	4383
 不仅	bu jin	4382
 钾	jia	4381
@@ -26868,7 +26868,7 @@
 祐	you	4377
 粪	fen	4377
 诲	hui	4377
-啃	ken	4376
+啃	ken	9300
 娉	ping	4376
 戜	die	4376
 邑	yi	4375
@@ -26876,7 +26876,7 @@
 嬩	yu	4374
 滋	zi	4373
 胈	ba	4373
-芒	mang	4373
+芒	mang	9000
 馔	zhuan	4372
 凹	ao	4371
 敷	fu	4371
@@ -26888,11 +26888,11 @@
 趟	tang	4369
 扳	ban	4368
 鞘	qiao	4368
-拰	nin	4367
+拰	nin	9300
 脆	cui	4367
 虑	lv	4367
 颠	dian	4367
-囧	jiong	4366
+囧	jiong	9600
 庝	tong	4366
 了解	liao jie	4365
 价格	jia ge	4364
@@ -26900,18 +26900,18 @@
 娇	jiao	4364
 饲	si	4364
 庡	yi	4363
-锤	chui	4363
-涅	nie	4361
+锤	chui	9300
+涅	nie	9300
 枢	shu	4359
 缴	jiao	4358
 违	wei	4358
 甚么	shen me	4357
 丞	cheng	4357
-搓	cuo	4357
-绢	juan	4357
+搓	cuo	9000
+绢	juan	9000
 卑	bei	4356
 殷	yin	4355
-拧	ning	4352
+拧	ning	9300
 镶	xiang	4352
 鲜亮	xian liang	4351
 高难度	gao nan du	4351
@@ -27255,7 +27255,7 @@
 犱	ji	4341
 劳动	lao dong	4340
 匪	fei	4339
-乖	guai	4338
+乖	guai	9300
 叛	pan	4337
 陕	shan	4337
 仿	fang	4336
@@ -27282,13 +27282,13 @@
 吟	yin	4326
 眠	mian	4326
 儒	ru	4325
-嘎	ga	4325
+嘎	ga	9600
 涩	se	4325
 渣	zha	4325
 碍	ai	4325
 蕃	fan	4325
 蚁	yi	4325
-蛤	ha	4325
+蛤	ha	9300
 基地	ji di	4324
 农村	nong cun	4323
 溅	jian	4323
@@ -27298,18 +27298,18 @@
 邢	xing	4319
 传统	chuan tong	4318
 檀	tan	4318
-恒	heng	4317
+恒	heng	9000
 受到	shou dao	4316
 浇	jiao	4316
 芥	jie	4316
 蒲	pu	4316
 毙	bi	4314
 污	wu	4314
-猎	lie	4314
+猎	lie	9000
 禹	yu	4314
 轨	gui	4314
 钓	diao	4314
-忒	te	4313
+忒	te	9300
 捻	nian	4313
 耗	hao	4313
 颂	song	4313
@@ -27620,15 +27620,15 @@
 棰	chui	4306
 滀	chu	4306
 铃	ling	4306
-炯	jiong	4304
+炯	jiong	9300
 蛛	zhu	4304
 询	xun	4303
 钧	jun	4303
 镐	gao	4303
 比赛	bi sai	4302
 屈	qu	4302
-昂	ang	4302
-藤	teng	4302
+昂	ang	9600
+藤	teng	9300
 晚安	wan an	4300
 在哪里	zai na li	4300
 军队	jun dui	4300
@@ -27643,9 +27643,9 @@
 焚	fen	4294
 熶	cuan	4294
 祠	ci	4294
-融	rong	4294
+融	rong	9000
 伍	wu	4292
-喽	lou	4292
+喽	lou	9000
 琛	chen	4292
 璋	zhang	4292
 癖	pi	4292
@@ -27664,7 +27664,7 @@
 苔	tai	4287
 呰	zi	4285
 荆州	jing zhou	4284
-梗	geng	4284
+梗	geng	9300
 讳	hui	4284
 眼睛	yan jing	4281
 估	gu	4281
@@ -27675,7 +27675,7 @@
 慧	hui	4279
 楀	yu	4279
 滆	ge	4279
-燃	ran	4279
+燃	ran	9000
 腑	fu	4279
 褪	tui	4279
 鳔	biao	4279
@@ -27696,7 +27696,7 @@
 槎	cha	4271
 掰	bai	4270
 淘	tao	4270
-琼	qiong	4270
+琼	qiong	9300
 舒	shu	4270
 贰	er	4270
 饷	xiang	4270
@@ -28010,10 +28010,10 @@
 一言一行	yi yan yi xing	4261
 一千年	yi qian nian	4261
 一两句	yi liang ju	4261
-扰	rao	4260
+扰	rao	9000
 储	chu	4259
 剃	ti	4259
-咖	ka	4259
+咖	ka	9300
 庑	wu	4259
 彻	che	4259
 拎	lin	4259
@@ -28056,7 +28056,7 @@
 甭	beng	4243
 绗	hang	4243
 鞍	an	4243
-瓮	weng	4242
+瓮	weng	9300
 箣	ce	4242
 帆	fan	4241
 氖	nai	4241
@@ -28066,8 +28066,8 @@
 洁	jie	4237
 蝉	chan	4237
 鲤	li	4237
-揣	chuai	4236
-瞥	pie	4236
+揣	chuai	9300
+瞥	pie	9300
 腐	fu	4236
 洺	ming	4235
 契	qi	4234
@@ -28086,7 +28086,7 @@
 凌	ling	4226
 咒	zhou	4226
 姘	pin	4226
-崩	beng	4226
+崩	beng	9600
 帧	zhen	4226
 惜	xi	4226
 樱	ying	4226
@@ -28411,13 +28411,13 @@
 一举两得	yi ju liang de	4215
 一丝一毫	yi si yi hao	4215
 嘘	xu	4215
-抠	kou	4215
+抠	kou	9000
 桨	jiang	4215
 绞	jiao	4215
 苑	yuan	4215
 囨	pian	4214
 弥	mi	4214
-挠	nao	4214
+挠	nao	9000
 媒	mei	4213
 腮	sai	4213
 益	yi	4212
@@ -28433,7 +28433,7 @@
 懿	yi	4205
 埔	pu	4204
 炖	dun	4204
-虐	nve	4204
+虐	nve	9600
 衡	heng	4204
 只要	zhi yao	4203
 僵	jiang	4203
@@ -28451,7 +28451,7 @@
 办法	ban fa	4196
 顷	qing	4196
 盔	kui	4195
-蹦	beng	4195
+蹦	beng	9300
 雀	que	4195
 棘	ji	4194
 熏	xun	4194
@@ -28478,9 +28478,9 @@
 蜡	la	4183
 蹬	deng	4183
 逝	shi	4183
-鳃	sai	4183
+鳃	sai	9000
 咨	zi	4182
-嚜	me	4182
+嚜	me	9000
 妓	ji	4182
 肆	si	4182
 蛙	wa	4182
@@ -28891,7 +28891,7 @@
 栧	yi	4169
 溃	kui	4169
 萐	sha	4169
-鳖	bie	4169
+鳖	bie	9000
 来说	lai shuo	4168
 佽	ci	4168
 兂	zan	4168
@@ -28903,10 +28903,10 @@
 敛	lian	4166
 寡	gua	4165
 绛	jiang	4165
-蒜	suan	4165
+蒜	suan	9000
 戠	zhi	4163
 灼	zhuo	4163
-蹿	cuan	4163
+蹿	cuan	9000
 接受	jie shou	4162
 啄	zhuo	4162
 泻	xie	4162
@@ -28950,7 +28950,7 @@
 嬶	bi	4148
 瑶	yao	4148
 瓣	ban	4148
-掐	qia	4147
+掐	qia	9000
 斥	chi	4147
 檲	tuan	4147
 玫	mei	4146
@@ -28987,8 +28987,8 @@
 踱	duo	4136
 发言人	fa yan ren	4134
 另外	ling wai	4134
-庞	pang	4132
-撇	pie	4130
+庞	pang	9000
+撇	pie	9600
 疆	jiang	4130
 瞻	zhan	4130
 工人	gong ren	4129
@@ -28998,7 +28998,7 @@
 谅	liang	4129
 狄	di	4127
 褐	he	4127
-踹	chuai	4127
+踹	chuai	9600
 汽车	qi che	4126
 胞	bao	4126
 而是	er shi	4125
@@ -29346,7 +29346,7 @@
 绍	shao	4116
 绫	ling	4116
 诱	you	4116
-蹭	ceng	4116
+蹭	ceng	9000
 蟾	chan	4115
 先后	xian hou	4114
 痕	hen	4113
@@ -29372,7 +29372,7 @@
 酯	zhi	4104
 堰	yan	4103
 概	gai	4103
-硕	shuo	4103
+硕	shuo	9000
 酬	chou	4103
 冶	ye	4101
 奲	duo	4101
@@ -29388,7 +29388,7 @@
 灸	jiu	4098
 肘	zhou	4098
 战略	zhan lve	4097
-括	kuo	4095
+括	kuo	9000
 蜜	mi	4095
 诘	ji	4095
 是否	shi fou	4094
@@ -29414,7 +29414,7 @@
 幌	huang	4088
 桦	hua	4088
 漂	piao	4088
-阮	ruan	4088
+阮	ruan	9300
 报道	bao dao	4087
 程度	cheng du	4087
 国民党	guo min dang	4086
@@ -29435,7 +29435,7 @@
 独立	du li	4079
 戣	kui	4079
 贞	zhen	4079
-肋	le	4077
+肋	le	9000
 窍	qiao	4076
 颐	yi	4076
 注意	zhu yi	4074
@@ -29840,7 +29840,7 @@
 万寿无疆	wan shou wu jiang	4073
 七次	qi ci	4073
 韦小宝	wei xiao bao	4072
-唷	yo	4072
+唷	yo	9300
 婃	cong	4072
 旦	dan	4072
 椋	liang	4072
@@ -29873,7 +29873,7 @@
 采取	cai qu	4060
 夕	xi	4060
 宪	xian	4060
-泵	beng	4060
+泵	beng	9000
 湡	yu	4060
 疗	liao	4060
 钵	bo	4060
@@ -29894,7 +29894,7 @@
 具体	ju ti	4056
 彧	yu	4055
 瑛	ying	4055
-盲	mang	4055
+盲	mang	9300
 纤	xian	4055
 耀	yao	4055
 谌	chen	4054
@@ -29904,7 +29904,7 @@
 磋	cuo	4052
 再见	zai jian	4050
 一会儿	yi hui er	4050
-丨	gun	4050
+丨	gun	9000
 孩	hai	4050
 皂	zao	4050
 干部	gan bu	4047
@@ -29917,7 +29917,7 @@
 淌	tang	4044
 箞	qian	4044
 膏	gao	4044
-迥	jiong	4044
+迥	jiong	9000
 锣	luo	4044
 疲	pi	4042
 穗	sui	4042
@@ -30331,20 +30331,20 @@
 奋	fen	4012
 斐	fei	4012
 舅	jiu	4012
-舜	shun	4012
+舜	shun	9300
 谒	ye	4011
 褚	chu	4009
 撵	nian	4007
 炭	tan	4007
 芸	yun	4007
 馷	pei	4007
-嫖	piao	4006
+嫖	piao	9000
 忆	yi	4006
 祢	mi	4006
 纾	shu	4006
 耻	chi	4006
 锂	li	4006
-魁	kui	4006
+魁	kui	9000
 矾	fan	4005
 楹	ying	4004
 人类	ren lei	4003
@@ -30364,7 +30364,7 @@
 汽	qi	3995
 浴	yu	3995
 衬	chen	3995
-酿	niang	3995
+酿	niang	9300
 昙	tan	3993
 箫	xiao	3993
 鍟	sheng	3993
@@ -30768,7 +30768,7 @@
 氦	hai	3974
 鹊	que	3974
 匈	xiong	3973
-咩	mie	3973
+咩	mie	9300
 矶	ji	3973
 聋	long	3973
 坞	wu	3972
@@ -30844,7 +30844,7 @@
 邺	ye	3936
 镞	zu	3936
 嬮	yan	3934
-攥	zuan	3934
+攥	zuan	9300
 禽	qin	3934
 稽	ji	3934
 邸	di	3934
@@ -30856,7 +30856,7 @@
 缀	zhui	3933
 荃	quan	3933
 褠	gou	3933
-辏	cou	3933
+辏	cou	9300
 行动	xing dong	3932
 保证	bao zheng	3931
 愕	e	3931
@@ -30867,14 +30867,14 @@
 现象	xian xiang	3930
 特点	te dian	3929
 呎	chi	3929
-噶	ga	3929
+噶	ga	9000
 枃	jin	3929
 殴	ou	3929
 沅	yuan	3929
-濒	bin	3929
+濒	bin	9000
 熻	xi	3929
 瞟	piao	3929
-筛	shai	3929
+筛	shai	9300
 綔	hu	3929
 蛹	yong	3929
 现代	xian dai	3927
@@ -31318,7 +31318,7 @@
 介绍	jie shao	3906
 眷	juan	3905
 只见	zhi jian	3903
-恁	nen	3903
+恁	nen	9300
 钊	zhao	3903
 胜利	sheng li	3902
 认识	ren shi	3902
@@ -31395,7 +31395,7 @@
 熼	yi	3874
 皵	que	3874
 聂	nie	3874
-蕊	rui	3874
+蕊	rui	9000
 钑	sa	3874
 阉	yan	3874
 公路	gong lu	3873
@@ -31797,7 +31797,7 @@
 妗	jin	3872
 拄	zhu	3872
 殉	xun	3872
-铿	keng	3872
+铿	keng	9300
 淳	chun	3870
 懡	mo	3868
 玹	xuan	3868
@@ -31832,11 +31832,11 @@
 长期	chang qi	3857
 脓	nong	3857
 栨	ci	3855
-紑	fou	3855
+紑	fou	9000
 蚊	wen	3855
 锑	ti	3855
 一句	yi ju	3854
-嘅	kai	3852
+嘅	kai	9000
 尻	kao	3852
 拷	kao	3852
 甄	zhen	3852
@@ -32315,7 +32315,7 @@
 砷	shen	3808
 钚	bu	3808
 厦	sha	3807
-壤	rang	3807
+壤	rang	9000
 洄	hui	3807
 滤	lv	3807
 炬	ju	3807
@@ -32357,9 +32357,9 @@
 利益	li yi	3796
 然而	ran er	3796
 很大	hen da	3796
-吭	keng	3795
+吭	keng	9000
 晦	hui	3795
-瞬	shun	3795
+瞬	shun	9000
 觑	qu	3795
 雍	yong	3795
 龋	qu	3795
@@ -32398,7 +32398,7 @@
 峞	wei	3781
 硼	peng	3781
 分为	fen wei	3778
-垦	ken	3778
+垦	ken	9000
 晁	chao	3778
 氽	tun	3778
 箐	qing	3778
@@ -32841,7 +32841,7 @@
 讽	feng	3764
 锻	duan	3764
 脸上	lian shang	3763
-剖	pou	3763
+剖	pou	9600
 垛	duo	3763
 潹	chan	3763
 磐	pan	3763
@@ -32889,7 +32889,7 @@
 可能	ke neng	3750
 换句话说	huan ju hua shuo	3750
 咕	gu	3748
-鸾	luan	3748
+鸾	luan	9000
 愶	xie	3746
 扼	e	3746
 栅	zha	3746
@@ -32952,7 +32952,7 @@
 臻	zhen	3720
 铎	duo	3720
 铯	se	3720
-隼	sun	3720
+隼	sun	9000
 飙	biao	3720
 监督	jian du	3719
 帜	zhi	3719
@@ -33349,7 +33349,7 @@
 喧	xuan	3711
 悍	han	3711
 憳	tan	3711
-糯	nuo	3711
+糯	nuo	9000
 缉	ji	3711
 鍢	fu	3711
 髯	ran	3711
@@ -33393,7 +33393,7 @@
 钮	niu	3698
 坃	xun	3697
 搠	shuo	3697
-鐞	nou	3697
+鐞	nou	9000
 佟	tong	3695
 濅	jin	3695
 玺	xi	3695
@@ -33416,8 +33416,8 @@
 烃	ting	3689
 虻	meng	3689
 娱	yu	3687
-涮	shuan	3687
-缪	mou	3687
+涮	shuan	9300
+缪	mou	9000
 蓟	ji	3687
 鲔	wei	3687
 考试	kao shi	3686
@@ -33915,7 +33915,7 @@
 洖	wu	3654
 濈	ji	3654
 炳	bing	3654
-讷	ne	3654
+讷	ne	9300
 蹈	dao	3654
 骏	jun	3654
 所谓	suo wei	3652
@@ -33924,7 +33924,7 @@
 宀	mian	3651
 忚	xi	3651
 悊	zhe	3651
-盎	ang	3651
+盎	ang	9000
 豢	huan	3651
 赡	shan	3651
 髻	ji	3651
@@ -33939,7 +33939,7 @@
 簺	sai	3645
 谶	chen	3645
 叻	le	3643
-樽	zun	3643
+樽	zun	9000
 欸	ai	3643
 毯	tan	3643
 瘸	que	3643
@@ -33994,7 +33994,7 @@
 弁	bian	3627
 畲	she	3627
 筏	fa	3627
-纂	zuan	3627
+纂	zuan	9000
 儚	meng	3624
 噬	shi	3624
 擂	lei	3624
@@ -34011,9 +34011,9 @@
 啧	ze	3621
 堥	mao	3621
 宕	dang	3621
-摁	en	3621
+摁	en	9300
 渭	wei	3621
-闰	run	3621
+闰	run	9300
 其它	qi ta	3618
 莽	mang	3618
 问道	wen dao	3614
@@ -34029,7 +34029,7 @@
 冩	xie	3611
 庨	xiao	3611
 榆	yu	3611
-湍	tuan	3611
+湍	tuan	9000
 睢	sui	3611
 冉	ran	3610
 匙	shi	3610
@@ -34516,7 +34516,7 @@
 桔	ju	3588
 畴	chou	3588
 秆	gan	3588
-肮	ang	3588
+肮	ang	9300
 腚	ding	3588
 蔚	wei	3588
 衅	xin	3588
@@ -34542,7 +34542,7 @@
 皨	xing	3579
 繛	chuo	3579
 隽	juan	3579
-乜	mie	3577
+乜	mie	9000
 壊	huai	3577
 巿	fu	3577
 橡	xiang	3577
@@ -34555,7 +34555,7 @@
 彀	gou	3572
 斫	zhuo	3572
 笈	ji	3572
-绰	chuo	3572
+绰	chuo	9300
 诫	jie	3572
 闳	hong	3572
 男人	nan ren	3571
@@ -35121,18 +35121,18 @@
 冧	lin	3526
 沓	da	3526
 烷	wan	3526
-辍	chuo	3526
+辍	chuo	9000
 颅	lu	3526
 进攻	jin gong	3525
 偃	yan	3523
 僮	tong	3523
-唰	shua	3523
+唰	shua	9000
 辔	pei	3523
 常委会	chang wei hui	3522
 机械	ji xie	3522
 嘢	ye	3522
 崭	zhan	3522
-栓	shuan	3522
+栓	shuan	9000
 灿	can	3522
 璜	huang	3522
 芮	rui	3522
@@ -35209,7 +35209,7 @@
 掑	qi	3497
 撼	han	3497
 曦	xi	3497
-谬	miu	3497
+谬	miu	9600
 魑	chi	3497
 厷	gong	3493
 嵈	huan	3493
@@ -35685,7 +35685,7 @@
 栭	er	3481
 炆	wen	3481
 磺	huang	3481
-篡	cuan	3481
+篡	cuan	9300
 蜕	tui	3481
 觥	gong	3481
 酋	qiu	3481
@@ -35752,7 +35752,7 @@
 还要	hai yao	3453
 相信	xiang xin	3453
 吆	yao	3453
-嚓	ca	3453
+嚓	ca	9300
 埆	que	3453
 岫	xiu	3453
 帙	zhi	3453
@@ -36993,7 +36993,7 @@
 畿	ji	3346
 腓	fei	3346
 谤	bang	3346
-钕	nv	3346
+钕	nv	9300
 闱	wei	3346
 魉	liang	3346
 娈	luan	3343
@@ -37053,7 +37053,7 @@
 铵	an	3324
 镓	jia	3324
 颓	tui	3324
-黒	hei	3324
+黒	hei	9000
 有限公司	you xian gong si	3323
 真的	zhen de	3323
 痔	zhi	3323
@@ -37651,7 +37651,7 @@
 蚜	ya	3282
 蹋	ta	3282
 镌	juan	3282
-馕	nang	3282
+馕	nang	9300
 大臣	da chen	3281
 高度	gao du	3281
 复杂	fu za	3280
@@ -37661,7 +37661,7 @@
 晤	wu	3280
 泷	long	3280
 畑	tian	3280
-薮	sou	3280
+薮	sou	9000
 鹘	gu	3280
 身子	shen zi	3278
 回到	hui dao	3277
@@ -37675,7 +37675,7 @@
 畬	she	3277
 畾	lei	3277
 缢	yi	3277
-艮	gen	3277
+艮	gen	9000
 谄	chan	3277
 媒体	mei ti	3276
 俄罗斯	e luo si	3275
@@ -38335,7 +38335,7 @@
 菁	jing	3214
 贻	yi	3214
 鳅	qiu	3214
-鹟	weng	3214
+鹟	weng	9000
 亚洲	ya zhou	3210
 正常	zheng chang	3209
 女子	nv zi	3209
@@ -38391,13 +38391,13 @@
 明确	ming que	3196
 优势	you shi	3195
 伕	fu	3192
-啜	chuai	3192
+啜	chuai	9000
 嗝	ge	3192
 噌	ceng	3192
 尬	ga	3192
 泯	min	3192
 湮	yan	3192
-疃	tuan	3192
+疃	tuan	9300
 纮	hong	3192
 绶	shou	3192
 荀	xun	3192
@@ -41006,7 +41006,7 @@
 琵	pi	3148
 萘	nai	3148
 轫	ren	3148
-锕	a	3148
+锕	a	9000
 阪	ban	3148
 肠子	chang zi	3147
 纵然	zong ran	3147
@@ -41077,7 +41077,7 @@
 举动	ju dong	3137
 吡	bi	3137
 奄	yan	3137
-崴	wai	3137
+崴	wai	9000
 柚	you	3137
 梿	lian	3137
 泓	hong	3137
@@ -41110,7 +41110,7 @@
 牍	du	3133
 瘛	chi	3133
 砽	yong	3133
-穹	qiong	3133
+穹	qiong	9000
 翱	ao	3133
 藜	li	3133
 蜃	shen	3133
@@ -41150,8 +41150,8 @@
 猩	xing	3126
 獬	xie	3126
 畦	qi	3126
-缶	fou	3126
-苤	pie	3126
+缶	fou	9300
+苤	pie	9000
 覚	jue	3126
 辙	zhe	3126
 阗	tian	3126
@@ -41906,7 +41906,7 @@
 死去	si qu	3083
 专政	zhuan zheng	3083
 倶	ju	3082
-岑	cen	3082
+岑	cen	9600
 廪	lin	3082
 晞	xi	3082
 殆	dai	3082
@@ -42837,7 +42837,7 @@
 辗	nian	3016
 迺	nai	3016
 醺	xun	3016
-铪	ha	3016
+铪	ha	9000
 饧	tang	3016
 髼	peng	3016
 鲽	die	3016
@@ -43632,7 +43632,7 @@
 潦	lao	2972
 绎	yi	2972
 罽	ji	2972
-衄	nv	2972
+衄	nv	9000
 郷	xiang	2972
 鐡	tie	2972
 铈	shi	2972
@@ -43798,7 +43798,7 @@
 阅读	yue du	2939
 儫	hao	2939
 唴	qiang	2939
-嬲	niao	2939
+嬲	niao	9000
 帑	tang	2939
 庾	yu	2939
 慵	yong	2939
@@ -44659,7 +44659,7 @@
 一同	yi tong	2885
 网站	wang zhan	2884
 唵	an	2884
-嚒	me	2884
+嚒	me	9300
 孪	luan	2884
 暧	ai	2884
 氚	chuan	2884
@@ -44677,7 +44677,7 @@
 一贯	yi guan	2883
 喳	zha	2882
 姛	dong	2882
-搡	sang	2882
+搡	sang	9000
 搷	tian	2882
 狎	xia	2882
 疵	ci	2882
@@ -44824,11 +44824,11 @@
 遑	huang	2862
 郾	yan	2862
 鏊	ao	2862
-锊	lve	2862
+锊	lve	9000
 镳	biao	2862
 阒	qu	2862
 颎	jiong	2862
-髋	kuan	2862
+髋	kuan	9000
 鲻	zi	2862
 鸲	qu	2862
 鹛	mei	2862
@@ -45716,7 +45716,7 @@
 焱	yan	2809
 猗	yi	2809
 疋	pi	2809
-疟	nve	2809
+疟	nve	9300
 穸	xi	2809
 窨	xun	2809
 筟	fu	2809
@@ -46665,7 +46665,7 @@
 枧	jian	2752
 橛	jue	2752
 浍	hui	2752
-湓	pen	2752
+湓	pen	9000
 烬	jin	2752
 燮	xie	2752
 轸	zhen	2752
@@ -46735,7 +46735,7 @@
 呔	dai	2741
 崞	guo	2741
 崮	gu	2741
-曩	nang	2741
+曩	nang	9000
 柘	zhe	2741
 殂	cu	2741
 氙	xian	2741
@@ -46834,7 +46834,7 @@
 矍	jue	2730
 祔	fu	2730
 翳	yi	2730
-耨	nou	2730
+耨	nou	9600
 蒟	ju	2730
 靼	da	2730
 鲿	chang	2730
@@ -47862,7 +47862,7 @@
 祉	zhi	2664
 肼	jing	2664
 虺	hui	2664
-馁	nei	2664
+馁	nei	9300
 离去	li qu	2663
 痕迹	hen ji	2663
 尺寸	chi cun	2663
@@ -47915,7 +47915,7 @@
 垩	e	2653
 媪	ao	2653
 岜	ba	2653
-朊	ruan	2653
+朊	ruan	9000
 渫	xie	2653
 爨	cuan	2653
 筱	xiao	2653
@@ -48837,7 +48837,7 @@
 菔	fu	2609
 蒾	mi	2609
 譬	pi	2609
-逡	qun	2609
+逡	qun	9000
 邾	zhu	2609
 锲	qie	2609
 颡	sang	2609
@@ -48956,7 +48956,7 @@
 孙子	sun zi	2588
 教学	jiao xue	2587
 㭴	jian	2587
-偌	ruo	2587
+偌	ruo	9000
 抉	jue	2587
 滘	jiao	2587
 瑚	hu	2587
@@ -48969,7 +48969,7 @@
 苊	e	2587
 荞	qiao	2587
 荠	ji	2587
-蒽	en	2587
+蒽	en	9000
 蚺	ran	2587
 觇	chan	2587
 跏	jia	2587
@@ -49048,7 +49048,7 @@
 艸	cao	2576
 蠛	mie	2576
 襞	bi	2576
-谆	zhun	2576
+谆	zhun	9300
 镝	di	2576
 鹂	li	2576
 长征	chang zheng	2575
@@ -49087,7 +49087,7 @@
 犮	ba	2570
 甠	qing	2570
 礋	ze	2570
-簻	zhua	2570
+簻	zhua	9300
 羔	gao	2570
 羪	yang	2570
 芉	gan	2570
@@ -49291,7 +49291,7 @@
 疡	yang	2543
 胴	dong	2543
 藁	gao	2543
-跩	zhuai	2543
+跩	zhuai	9300
 轼	shi	2543
 铒	er	2543
 飏	yang	2543
@@ -50416,7 +50416,7 @@
 禔	zhi	2477
 耧	lou	2477
 蓓	bei	2477
-螣	te	2477
+螣	te	9000
 邃	sui	2477
 陟	zhi	2477
 髪	fa	2477
@@ -51756,7 +51756,7 @@
 䜣	xin	2378
 嚩	mo	2378
 堍	tu	2378
-嬢	niang	2378
+嬢	niang	9000
 杷	pa	2378
 杻	chou	2378
 沆	hang	2378
@@ -52932,7 +52932,7 @@
 褊	bian	2312
 觊	ji	2312
 觋	xi	2312
-谮	zen	2312
+谮	zen	9300
 镛	yong	2312
 立场	li chang	2311
 禁地	jin di	2310
@@ -52982,7 +52982,7 @@
 加深	jia shen	2301
 亻	ren	2301
 俐	li	2301
-凖	zhun	2301
+凖	zhun	9000
 呑	tun	2301
 扱	xi	2301
 沬	mei	2301
@@ -53064,7 +53064,7 @@
 伢	ya	2290
 倮	luo	2290
 刳	ku	2290
-囖	lo	2290
+囖	lo	9600
 嫄	yuan	2290
 岈	ya	2290
 昫	xu	2290
@@ -53073,7 +53073,7 @@
 湣	min	2290
 璩	qu	2290
 畤	zhi	2290
-礽	reng	2290
+礽	reng	9000
 簠	fu	2290
 舨	ban	2290
 薏	yi	2290
@@ -53992,7 +53992,7 @@
 迕	wu	2268
 邙	mang	2268
 鑋	qing	2268
-铥	diu	2268
+铥	diu	9300
 锬	tan	2268
 阝	fu	2268
 鞻	lou	2268
@@ -54216,14 +54216,14 @@
 卺	jin	2235
 唁	yan	2235
 埒	lie	2235
-挼	rua	2235
+挼	rua	9600
 桲	po	2235
 漥	wa	2235
 秅	cha	2235
 筰	zuo	2235
 腴	yu	2235
 萸	yu	2235
-裒	pou	2235
+裒	pou	9300
 觌	di	2235
 阚	han	2235
 鲦	tiao	2235
@@ -55810,7 +55810,7 @@
 朓	tiao	2114
 珽	ting	2114
 甗	yan	2114
-礤	ca	2114
+礤	ca	9000
 舄	xi	2114
 蕯	long	2114
 蜘	zhi	2114
@@ -56931,7 +56931,7 @@
 慜	min	2081
 柽	cheng	2081
 槙	dian	2081
-煖	nuan	2081
+煖	nuan	9300
 犭	quan	2081
 瓩	qian	2081
 硏	yan	2081
@@ -57344,7 +57344,7 @@
 塭	wen	2026
 墬	di	2026
 拠	ju	2026
-掊	pou	2026
+掊	pou	9000
 桕	jiu	2026
 狷	juan	2026
 玝	wu	2026
@@ -60105,7 +60105,7 @@
 聤	ting	1896
 肙	yuan	1896
 腄	chui	1896
-腠	cou	1896
+腠	cou	9000
 衯	fen	1896
 襜	chan	1896
 誯	chang	1896
@@ -60122,7 +60122,7 @@
 孭	mie	1894
 岍	qian	1894
 憺	dan	1894
-扥	den	1894
+扥	den	9600
 枠	hua	1894
 潩	yi	1894
 燠	yu	1894
@@ -61593,7 +61593,7 @@
 忄	xin	1817
 敳	ai	1817
 旼	min	1817
-梣	cen	1817
+梣	cen	9000
 氿	gui	1817
 湲	yuan	1817
 漷	huo	1817
@@ -61766,7 +61766,7 @@
 棇	cong	1797
 椇	ju	1797
 榸	zhai	1797
-檽	nou	1797
+檽	nou	9300
 櫕	cuan	1797
 漅	chao	1797
 焪	qiong	1797
@@ -63362,7 +63362,7 @@
 羼	chan	1707
 赒	zhou	1707
 锱	zi	1707
-鲗	zei	1707
+鲗	zei	9000
 黩	du	1707
 院里	yuan li	1706
 聘请	pin qing	1706
@@ -65641,7 +65641,7 @@
 撙	zun	1553
 斠	jiao	1553
 暪	men	1553
-欻	chua	1553
+欻	chua	9600
 殪	yi	1553
 琣	beng	1553
 瑝	huang	1553
@@ -67294,7 +67294,7 @@
 硠	lang	1487
 虩	xi	1487
 馿	lv	1487
-驲	ri	1487
+驲	ri	9300
 鸤	shi	1487
 长剑	chang jian	1485
 庄严	zhuang yan	1485
@@ -67534,7 +67534,7 @@
 裀	yin	1454
 踭	zheng	1454
 蹯	fan	1454
-酾	shai	1454
+酾	shai	9000
 鉏	chu	1454
 霪	yin	1454
 鳘	min	1454
@@ -67609,7 +67609,7 @@
 皣	ye	1450
 皪	li	1450
 矡	jue	1450
-硸	nve	1450
+硸	nve	9000
 磭	chuo	1450
 祵	kun	1450
 縖	xia	1450
@@ -67752,7 +67752,7 @@
 汉口	han kou	1432
 宣告	xuan gao	1432
 东汉	dong han	1432
-仏	fo	1432
+仏	fo	9600
 倂	bing	1432
 冝	yi	1432
 嬎	fan	1432
@@ -67775,7 +67775,7 @@
 稞	ke	1432
 笵	fan	1432
 鄅	yu	1432
-鈤	ri	1432
+鈤	ri	9000
 隞	ao	1432
 混乱	hun luan	1431
 列入	lie ru	1431
@@ -69826,7 +69826,7 @@
 躅	zhu	1333
 躏	lin	1333
 迆	yi	1333
-鞥	eng	1333
+鞥	eng	9600
 馂	jun	1333
 龘	da	1333
 藏族	zang zu	1332
@@ -76868,7 +76868,7 @@
 耣	lun	906
 聢	ding	906
 肞	cha	906
-脌	nin	906
+脌	nin	9000
 膅	tang	906
 臌	gu	906
 葖	tu	906
@@ -76912,7 +76912,7 @@
 飊	biao	906
 飐	zhan	906
 駮	bo	906
-髽	zhua	906
+髽	zhua	9000
 鮌	gun	906
 鯈	tiao	906
 鲡	li	906
@@ -82058,7 +82058,7 @@
 檾	qing	645
 櫹	xiao	645
 欆	shuang	645
-歘	chua	645
+歘	chua	9300
 殝	zhen	645
 毝	cai	645
 毤	tuo	645
@@ -88389,7 +88389,7 @@
 㐸	qian	120
 㐹	yi	120
 㐺	yin	120
-㐻	nei	120
+㐻	nei	9000
 㐼	cheng	120
 㐽	feng	120
 㑁	zhuo	120
@@ -88541,7 +88541,7 @@
 㔆	zan	120
 㔊	zhan	120
 㔌	zou	120
-㔍	chua	120
+㔍	chua	9000
 㔎	xie	120
 㔏	li	120
 㔑	chi	120
@@ -88621,7 +88621,7 @@
 㕬	gong	120
 㕭	ao	120
 㕮	fu	120
-㕯	ne	120
+㕯	ne	9000
 㕰	xue	120
 㕱	you	120
 㕲	hua	120
@@ -88954,7 +88954,7 @@
 㜘	ju	120
 㜙	lu	120
 㜚	su	120
-㜛	nen	120
+㜛	nen	9000
 㜜	ao	120
 㜝	an	120
 㜞	qian	120
@@ -89160,7 +89160,7 @@
 㠅	fu	120
 㠆	dan	120
 㠇	jiu	120
-㠈	run	120
+㠈	run	9000
 㠉	tong	120
 㠊	qu	120
 㠋	e	120
@@ -89652,7 +89652,7 @@
 㩌	fei	120
 㩍	ce	120
 㩎	ye	120
-㩐	den	120
+㩐	den	9300
 㩒	qin	120
 㩓	hui	120
 㩔	tun	120
@@ -90118,7 +90118,7 @@
 㲉	que	120
 㲊	rui	120
 㲋	chuo	120
-㲌	neng	120
+㲌	neng	9300
 㲍	zhi	120
 㲎	lou	120
 㲏	pao	120
@@ -90250,7 +90250,7 @@
 㴭	yao	120
 㴮	xie	120
 㴯	zhi	120
-㴰	neng	120
+㴰	neng	9000
 㴲	si	120
 㴳	long	120
 㴴	chen	120
@@ -90607,7 +90607,7 @@
 㻲	lv	120
 㻵	zhan	120
 㻷	ji	120
-㻸	zen	120
+㻸	zen	9000
 㻹	xuan	120
 㻺	li	120
 㻽	sui	120
@@ -91868,7 +91868,7 @@
 䒌	ming	120
 䒍	pang	120
 䒎	mang	120
-䒏	seng	120
+䒏	seng	9300
 䒐	meng	120
 䒑	cao	120
 䒒	tiao	120
@@ -94402,7 +94402,7 @@
 坣	tang	120
 坬	gua	120
 坱	yang	120
-坲	fo	120
+坲	fo	9300
 坴	lu	120
 坸	gou	120
 坺	ba	120
@@ -94538,7 +94538,7 @@
 奰	bi	120
 奵	ding	120
 奺	jiu	120
-奻	nuan	120
+奻	nuan	9000
 奾	xian	120
 奿	fan	120
 妀	ji	120
@@ -95087,7 +95087,7 @@
 扷	ao	120
 扸	xi	120
 扻	zhi	120
-扽	den	120
+扽	den	9000
 抂	kuang	120
 抈	yue	120
 抋	qin	120
@@ -95474,7 +95474,7 @@
 梬	ying	120
 梸	li	120
 梹	bin	120
-梻	fo	120
+梻	fo	9000
 棃	li	120
 棈	qian	120
 棎	chan	120
@@ -95490,7 +95490,7 @@
 椣	dian	120
 椨	fu	120
 椬	yi	120
-椮	sen	120
+椮	sen	9300
 椱	fu	120
 椳	wei	120
 椵	jia	120
@@ -98161,7 +98161,7 @@
 褾	biao	120
 褿	cao	120
 襁	qiang	120
-襂	sen	120
+襂	sen	9000
 襅	bi	120
 襈	zhuan	120
 襊	cui	120
@@ -99548,7 +99548,7 @@
 鬔	peng	120
 鬕	ma	120
 鬗	man	120
-鬙	seng	120
+鬙	seng	9000
 鬛	lie	120
 鬜	qian	120
 鬝	qian	120

@@ -512,14 +512,19 @@ class DictionaryDbHelper private constructor(private val appContext: Context) :
                         val curFreq = c.getInt(1)
                         val curSource = c.getString(2)
                         val newSource = if (source == WordEntry.SOURCE_USER) WordEntry.SOURCE_USER else curSource
+                        val promotedFreq = if (source == WordEntry.SOURCE_USER) {
+                            clampFreq(maxOf(curFreq, 9200) + boost)
+                        } else {
+                            clampFreq(curFreq + boost)
+                        }
                         val cv = ContentValues().apply {
-                            put("freq", clampFreq(curFreq + boost))
+                            put("freq", promotedFreq)
                             put("source", newSource)
                             put("updated_at", now)
                         }
                         db.update("user_words", cv, "_id = ?", arrayOf(id.toString()))
                     } else {
-                        val initFreq = clampFreq(500 + boost)
+                        val initFreq = clampFreq(9200 + boost)
                         val cv = ContentValues().apply {
                             put("word", cleanWord)
                             put("pinyin", cleanPinyin)
@@ -1200,7 +1205,7 @@ class DictionaryDbHelper private constructor(private val appContext: Context) :
         private const val DB_NAME = "ime_local_dict.db"
         private const val DB_VERSION = 4
         private const val META_BASE_DICT_VERSION = "base_dict_version"
-        private const val CURRENT_BASE_DICT_VERSION = 6
+        private const val CURRENT_BASE_DICT_VERSION = 7
 
         const val MAX_IMPORT_BYTES = 5 * 1024 * 1024
         const val MAX_IMPORT_ENTRIES = 50_000
