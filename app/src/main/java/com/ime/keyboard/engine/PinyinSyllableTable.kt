@@ -3,9 +3,13 @@ package com.ime.keyboard.engine
 import java.util.Locale
 
 /**
- * Standard Mandarin Pinyin syllable set and segmentation helper.
- * Respects user-typed apostrophe (') syllable separators and uses DP-backed
- * segmentation to minimize syllable count and invalid fragments.
+ * Standard Mandarin Pinyin syllable set and DP segmentation helper.
+ * Supports:
+ * - Full pinyin ("zhongguo" -> ["zhong", "guo"])
+ * - Pure initials / 简拼 ("nh" -> ["n", "h"], "zg" -> ["z", "g"], "zhg" -> ["zh", "g"])
+ * - Mixed pinyin ("zguo" -> ["z", "guo"], "zhongg" -> ["zhong", "g"], "nhao" -> ["n", "hao"])
+ * - Manual apostrophe separators ("xi'an" -> ["xi", "an"])
+ * - lue/nue -> lve/nve normalization
  */
 object PinyinSyllableTable {
 
@@ -45,6 +49,14 @@ object PinyinSyllableTable {
         set
     }
 
+    private val TWO_CHAR_INITIALS = setOf("zh", "ch", "sh")
+
+    fun normalizeToken(token: String): String = when (token) {
+        "lue" -> "lve"
+        "nue" -> "nve"
+        else -> token
+    }
+
     /**
      * Segments raw pinyin input into syllables.
      * Explicit apostrophes (') are treated as hard syllable boundaries.
@@ -56,7 +68,7 @@ object PinyinSyllableTable {
         for (chunk in chunks) {
             val clean = chunk.filter { it in 'a'..'z' }
             if (clean.isNotEmpty()) {
-                all.addAll(segmentContinuousDp(clean))
+                all.addAll(segmentContinuousDp(clean).map(::normalizeToken))
             }
         }
         return all
@@ -65,7 +77,9 @@ object PinyinSyllableTable {
     /**
      * Dynamic programming segmentation minimizing cost:
      * - Full valid syllable: cost 10
-     * - Valid partial prefix (for incomplete typing or initials): cost 25
+     * - Two-char initial (zh/ch/sh) or valid 2-char prefix: cost 22
+     * - Single valid consonant/vowel initial: cost 24
+     * - Valid 3-char incomplete prefix at end of string (e.g. "zho", "chu"): cost 26
      * - Single unknown char fallback: cost 40
      */
     private fun segmentContinuousDp(s: String): List<String> {
@@ -80,9 +94,13 @@ object PinyinSyllableTable {
             val maxLen = minOf(6, n - i)
             for (len in 1..maxLen) {
                 val sub = s.substring(i, i + len)
+                val normalized = normalizeToken(sub)
+                val isAtEnd = (i + len == n)
                 val stepCost = when {
-                    sub in VALID_SYLLABLES -> 10
-                    len <= 2 && sub in VALID_PREFIXES -> 25
+                    normalized in VALID_SYLLABLES -> 10
+                    sub in TWO_CHAR_INITIALS -> 22
+                    len <= 2 && sub in VALID_PREFIXES -> 24
+                    isAtEnd && len in 3..5 && sub in VALID_PREFIXES -> 26
                     len == 1 -> 40
                     else -> continue
                 }
@@ -107,9 +125,36 @@ object PinyinSyllableTable {
     }
 
     /**
-     * Computes how many raw characters (including any leading/trailing apostrophes)
-     * correspond to consuming [letterCount] lowercase letters from [rawInput].
+     * Extracts the 1-letter-per-syllable initials key from segmented tokens.
+     * E.g. ["zh", "g"] -> "zg", ["zhong", "g"] -> "zg", ["z", "guo"] -> "zg", ["n", "hao"] -> "nh".
      */
+    fun extractInitialsFromSegments(segments: List<String>): String {
+        return segments.filter { it.isNotEmpty() }.joinToString("") { it.first().toString() }
+    }
+
+    /**
+     * Builds a SQL LIKE pattern against space-separated `pinyin` column for mixed full+initial input.
+     * E.g.:
+     * - ["zhong", "g"] -> "zhong g%"
+     * - ["z", "guo"] -> "z% guo%"
+     * - ["zh", "g"] -> "zh% g%"
+     * - ["n", "hao"] -> "n% hao%"
+     * - ["bei", "j"] -> "bei j%"
+     */
+    fun buildMixedPinyinLikePattern(segments: List<String>): String {
+        if (segments.isEmpty()) return ""
+        return segments.mapIndexed { idx, seg ->
+            val isLast = idx == segments.lastIndex
+            if (isLast) {
+                "$seg%"
+            } else if (seg in VALID_SYLLABLES && seg.length > 1) {
+                seg
+            } else {
+                "$seg%"
+            }
+        }.joinToString(" ")
+    }
+
     fun rawLengthForLetters(rawInput: String, letterCount: Int): Int {
         if (letterCount <= 0) return 0
         var lettersSeen = 0

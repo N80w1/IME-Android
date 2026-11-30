@@ -49,6 +49,7 @@ class DictionaryDbHelper private constructor(private val appContext: Context) :
         db.execSQL("CREATE INDEX IF NOT EXISTS idx_words_initials ON user_words(initials, freq DESC)")
         db.execSQL("CREATE INDEX IF NOT EXISTS idx_words_source ON user_words(source)")
         db.execSQL("CREATE INDEX IF NOT EXISTS idx_words_origin ON user_words(origin_source)")
+        db.execSQL("CREATE INDEX IF NOT EXISTS idx_words_word ON user_words(word, freq DESC)")
 
         db.execSQL(
             """
@@ -120,9 +121,13 @@ class DictionaryDbHelper private constructor(private val appContext: Context) :
                 // Force versioned base dictionary merge & origin_source backfill on next load
                 db.execSQL("DELETE FROM meta_state WHERE meta_key = 'base_dict_version'")
             }
-        } else {
-            onCreate(db)
         }
+        if (oldVersion < 5) {
+            runCatching {
+                db.execSQL("CREATE INDEX IF NOT EXISTS idx_words_word ON user_words(word, freq DESC)")
+            }
+        }
+        onCreate(db)
     }
 
     private fun getMetaInt(db: SQLiteDatabase, key: String, defaultVal: Int = 0): Int {
@@ -433,7 +438,7 @@ class DictionaryDbHelper private constructor(private val appContext: Context) :
     fun queryByInitials(
         initialsSet: Collection<String>,
         includePersonal: Boolean = true,
-        limit: Int = 20
+        limit: Int = 30
     ): List<WordEntry> {
         ensureBaseDictionariesLoaded()
         if (initialsSet.isEmpty()) return emptyList()
@@ -449,7 +454,6 @@ class DictionaryDbHelper private constructor(private val appContext: Context) :
             WHERE initials IN ($initPlaceholders)
               AND source IN ($sourcePlaceholders)
             ORDER BY
-              CASE WHEN pinyin_compact = ? THEN 0 ELSE 1 END,
               CASE source WHEN 'user' THEN 0 WHEN 'imported' THEN 1 ELSE 2 END,
               freq DESC
             LIMIT ?
@@ -460,9 +464,90 @@ class DictionaryDbHelper private constructor(private val appContext: Context) :
             FROM user_words
             WHERE initials IN ($initPlaceholders)
               AND origin_source IN ($sourcePlaceholders)
+            ORDER BY origin_freq DESC
+            LIMIT ?
+            """.trimIndent()
+        }
+
+        return readWordEntries(sql, args)
+    }
+
+    fun queryByInitialsPrefix(
+        initialPrefixes: Collection<String>,
+        includePersonal: Boolean = true,
+        limit: Int = 20
+    ): List<WordEntry> {
+        ensureBaseDictionariesLoaded()
+        if (initialPrefixes.isEmpty()) return emptyList()
+        val sources = getEnabledSources(includePersonal)
+        val sourcePlaceholders = sources.joinToString(",") { "?" }
+        val likeClauses = initialPrefixes.joinToString(" OR ") { "initials LIKE ? ESCAPE '\\'" }
+        val args = (initialPrefixes.map { "${escapeLike(it)}%" } + sources + limit.toString()).toTypedArray()
+
+        val sql = if (includePersonal) {
+            """
+            SELECT _id, word, pinyin, pinyin_compact, initials, freq, source, updated_at
+            FROM user_words
+            WHERE ($likeClauses)
+              AND source IN ($sourcePlaceholders)
             ORDER BY
-              CASE WHEN pinyin_compact = ? THEN 0 ELSE 1 END,
-              origin_freq DESC
+              CASE source WHEN 'user' THEN 0 WHEN 'imported' THEN 1 ELSE 2 END,
+              LENGTH(initials) ASC,
+              freq DESC
+            LIMIT ?
+            """.trimIndent()
+        } else {
+            """
+            SELECT _id, word, pinyin, pinyin_compact, initials, origin_freq, origin_source, updated_at
+            FROM user_words
+            WHERE ($likeClauses)
+              AND origin_source IN ($sourcePlaceholders)
+            ORDER BY LENGTH(initials) ASC, origin_freq DESC
+            LIMIT ?
+            """.trimIndent()
+        }
+
+        return readWordEntries(sql, args)
+    }
+
+    /**
+     * Fast indexed mixed-pinyin query: uses idx_words_initials to narrow candidate set,
+     * then matches space-separated `pinyin` column against LIKE patterns (e.g. "zhong g%", "z% guo%", "zh% g%").
+     */
+    fun queryMixedPinyin(
+        initialsSet: Collection<String>,
+        pinyinPatterns: Collection<String>,
+        includePersonal: Boolean = true,
+        limit: Int = 50
+    ): List<WordEntry> {
+        ensureBaseDictionariesLoaded()
+        if (initialsSet.isEmpty() || pinyinPatterns.isEmpty()) return emptyList()
+        val sources = getEnabledSources(includePersonal)
+        val initPlaceholders = initialsSet.joinToString(",") { "?" }
+        val sourcePlaceholders = sources.joinToString(",") { "?" }
+        val patternClauses = pinyinPatterns.joinToString(" OR ") { "pinyin LIKE ?" }
+        val args = (initialsSet.toList() + pinyinPatterns.toList() + sources + limit.toString()).toTypedArray()
+
+        val sql = if (includePersonal) {
+            """
+            SELECT _id, word, pinyin, pinyin_compact, initials, freq, source, updated_at
+            FROM user_words
+            WHERE initials IN ($initPlaceholders)
+              AND ($patternClauses)
+              AND source IN ($sourcePlaceholders)
+            ORDER BY
+              CASE source WHEN 'user' THEN 0 WHEN 'imported' THEN 1 ELSE 2 END,
+              freq DESC
+            LIMIT ?
+            """.trimIndent()
+        } else {
+            """
+            SELECT _id, word, pinyin, pinyin_compact, initials, origin_freq, origin_source, updated_at
+            FROM user_words
+            WHERE initials IN ($initPlaceholders)
+              AND ($patternClauses)
+              AND origin_source IN ($sourcePlaceholders)
+            ORDER BY origin_freq DESC
             LIMIT ?
             """.trimIndent()
         }
@@ -703,6 +788,80 @@ class DictionaryDbHelper private constructor(private val appContext: Context) :
                     )
                 )
             }
+        }
+        return result
+    }
+
+    /**
+     * Feelime-style offline Chinese association: queries 100k dictionary for words starting with
+     * [prevWord] (using idx_words_word prefix scan) and returns the follow-up suffix candidates.
+     */
+    fun getOfflineWordAssociations(
+        prevWord: String,
+        includePersonal: Boolean = true,
+        limit: Int = 18
+    ): List<CandidateItem> {
+        ensureBaseDictionariesLoaded()
+        val cleanPrev = prevWord.trim()
+        if (cleanPrev.isEmpty() || cleanPrev.length > 4) return emptyList()
+        val sources = getEnabledSources(includePersonal)
+        val sourcePlaceholders = sources.joinToString(",") { "?" }
+        val fetchLimit = (limit * 2).coerceAtLeast(24)
+        val args = (listOf("${escapeLike(cleanPrev)}%", cleanPrev) + sources + fetchLimit.toString()).toTypedArray()
+
+        val sql = if (includePersonal) {
+            """
+            SELECT word, pinyin, freq, source FROM user_words
+            WHERE word LIKE ? ESCAPE '\'
+              AND LENGTH(word) > LENGTH(?)
+              AND source IN ($sourcePlaceholders)
+            ORDER BY
+              CASE source WHEN 'user' THEN 0 WHEN 'imported' THEN 1 ELSE 2 END,
+              LENGTH(word) ASC,
+              freq DESC
+            LIMIT ?
+            """.trimIndent()
+        } else {
+            """
+            SELECT word, pinyin, origin_freq, origin_source FROM user_words
+            WHERE word LIKE ? ESCAPE '\'
+              AND LENGTH(word) > LENGTH(?)
+              AND origin_source IN ($sourcePlaceholders)
+            ORDER BY LENGTH(word) ASC, origin_freq DESC
+            LIMIT ?
+            """.trimIndent()
+        }
+
+        val seen = LinkedHashSet<String>()
+        val result = mutableListOf<CandidateItem>()
+        readableDatabase.rawQuery(sql, args).use { c ->
+            while (c.moveToNext() && result.size < limit) {
+                val fullWord = c.getString(0)
+                if (!fullWord.startsWith(cleanPrev)) continue
+                val suffix = fullWord.substring(cleanPrev.length)
+                if (suffix.isEmpty() || !seen.add(suffix)) continue
+                val fullPinyinParts = c.getString(1).split(" ").filter { it.isNotEmpty() }
+                val suffixPinyin = if (fullPinyinParts.size == fullWord.length) {
+                    fullPinyinParts.drop(cleanPrev.length).joinToString(" ")
+                } else {
+                    ""
+                }
+                val freq = c.getInt(2)
+                val src = c.getString(3)
+                result.add(
+                    CandidateItem(
+                        text = suffix,
+                        pinyin = suffixPinyin,
+                        score = freq.toDouble(),
+                        isPrediction = true,
+                        source = src,
+                        consumedLength = 0
+                    )
+                )
+            }
+        }
+        if (result.isEmpty() && cleanPrev.length > 1) {
+            return getOfflineWordAssociations(cleanPrev.takeLast(1), includePersonal, limit)
         }
         return result
     }
@@ -1133,9 +1292,7 @@ class DictionaryDbHelper private constructor(private val appContext: Context) :
             WHERE LENGTH(word_lower) BETWEEN ? AND ?
               AND (SUBSTR(word_lower, 1, 1) = ? OR SUBSTR(word_lower, 1, 1) = ? OR word_lower LIKE ? ESCAPE '\')
               AND origin_source = 'base'
-            ORDER BY
-              CASE WHEN pinyin_compact = ? THEN 0 ELSE 1 END,
-              origin_freq DESC
+            ORDER BY origin_freq DESC
             LIMIT ?
             """.trimIndent()
         }
@@ -1203,7 +1360,7 @@ class DictionaryDbHelper private constructor(private val appContext: Context) :
 
     companion object {
         private const val DB_NAME = "ime_local_dict.db"
-        private const val DB_VERSION = 4
+        private const val DB_VERSION = 5
         private const val META_BASE_DICT_VERSION = "base_dict_version"
         private const val CURRENT_BASE_DICT_VERSION = 7
 

@@ -407,9 +407,14 @@ class SmartInputMethodService : InputMethodService(),
                 candidateBar?.setComposingText("")
             }
 
-            if (allowPersonalizedLearning) {
+            if (!suppressSuggestions) {
                 lastCommittedChineseWord = item.text
                 lastCommittedChinesePinyin = committedPinyin
+            } else {
+                resetChineseContext()
+            }
+
+            if (allowPersonalizedLearning) {
                 serviceScope.launch(Dispatchers.IO) {
                     if (committedPinyin.isNotBlank()) {
                         db.recordUserWord(item.text, committedPinyin, boost = 40)
@@ -418,13 +423,9 @@ class SmartInputMethodService : InputMethodService(),
                         db.recordWordCombination(prevWord, prevPinyin, item.text, committedPinyin)
                     }
                 }
-            } else {
-                resetChineseContext()
             }
 
-            if (remaining.isNotEmpty()) {
-                refreshCandidatesAsync()
-            } else if (allowPersonalizedLearning) {
+            if (remaining.isNotEmpty() || !suppressSuggestions) {
                 refreshCandidatesAsync()
             } else {
                 clearCandidates()
@@ -748,7 +749,7 @@ class SmartInputMethodService : InputMethodService(),
         }
 
         val gen = ++queryGeneration
-        val prevWordSnapshot = if (allowPersonalizedLearning) lastCommittedChineseWord else ""
+        val prevWordSnapshot = if (!suppressSuggestions) lastCommittedChineseWord else ""
         val includePersonal = allowPersonalizedLearning
 
         queryJob?.cancel()
@@ -760,7 +761,7 @@ class SmartInputMethodService : InputMethodService(),
                         pinyinEngine.queryCandidates(
                             rawInput = snapshot,
                             prevWord = prevWordSnapshot,
-                            allowPredictions = includePersonal,
+                            allowPredictions = !suppressSuggestions,
                             includePersonal = includePersonal
                         )
                     AntiMistouchKeyboardView.KeyboardMode.ENGLISH ->

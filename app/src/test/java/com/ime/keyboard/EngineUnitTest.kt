@@ -18,7 +18,27 @@ class EngineUnitTest {
         assertEquals(listOf("ni", "hao"), PinyinSyllableTable.segment("nihao"))
         assertEquals(listOf("xi", "an"), PinyinSyllableTable.segment("xi'an"))
         assertEquals(listOf("z", "g"), PinyinSyllableTable.segment("zg"))
+        assertEquals(listOf("n", "h"), PinyinSyllableTable.segment("nh"))
+        assertEquals(listOf("zh", "g"), PinyinSyllableTable.segment("zhg"))
+        assertEquals(listOf("zhong", "g"), PinyinSyllableTable.segment("zhongg"))
+        assertEquals(listOf("z", "guo"), PinyinSyllableTable.segment("zguo"))
+        assertEquals(listOf("n", "hao"), PinyinSyllableTable.segment("nhao"))
+        assertEquals(listOf("lve"), PinyinSyllableTable.segment("lue"))
+        assertEquals(listOf("nve"), PinyinSyllableTable.segment("nue"))
         assertEquals("zhong'guo", PinyinSyllableTable.formatDisplay("zhongguo"))
+    }
+
+    @Test
+    fun testInitialsAndMixedPinyinPattern() {
+        assertEquals("zg", PinyinSyllableTable.extractInitialsFromSegments(listOf("zh", "g")))
+        assertEquals("zg", PinyinSyllableTable.extractInitialsFromSegments(listOf("zhong", "g")))
+        assertEquals("zg", PinyinSyllableTable.extractInitialsFromSegments(listOf("z", "guo")))
+        assertEquals("nh", PinyinSyllableTable.extractInitialsFromSegments(listOf("n", "hao")))
+
+        assertEquals("zhong g%", PinyinSyllableTable.buildMixedPinyinLikePattern(listOf("zhong", "g")))
+        assertEquals("z% guo%", PinyinSyllableTable.buildMixedPinyinLikePattern(listOf("z", "guo")))
+        assertEquals("zh% g%", PinyinSyllableTable.buildMixedPinyinLikePattern(listOf("zh", "g")))
+        assertEquals("n% hao%", PinyinSyllableTable.buildMixedPinyinLikePattern(listOf("n", "hao")))
     }
 
     @Test
