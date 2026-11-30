@@ -77,7 +77,7 @@ class CandidateBarView @JvmOverloads constructor(
             gravity = Gravity.CENTER_VERTICAL
         }
         editBtn = makeToolbarChip("编辑") { listener?.onToggleEditMode() }
-        expandBtn = makeToolbarChip("⌄") { listener?.onToggleCandidateExpand() }.apply {
+        expandBtn = makeToolbarChip("候选") { listener?.onToggleCandidateExpand() }.apply {
             visibility = View.GONE
         }
         settingsBtn = makeToolbarChip("设置") { listener?.onOpenSettings() }
@@ -143,9 +143,9 @@ class CandidateBarView @JvmOverloads constructor(
             return
         }
 
-        // With candidates on screen, collapse settings/hide so the candidate strip gets the width.
+        // With candidates on screen, collapse edit/settings/hide so the candidate strip gets the width.
         toolbarContainer.visibility = View.VISIBLE
-        editBtn.visibility = View.VISIBLE
+        editBtn.visibility = View.GONE
         expandBtn.visibility = View.VISIBLE
         settingsBtn.visibility = View.GONE
         hideBtn.visibility = View.GONE
